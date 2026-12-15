@@ -24,6 +24,18 @@ The second check uses [anonymous group sizes](partition_hist.json) for 1,916 row
 | [phrase_order.py](phrase_order.py) | V603 grouping. Receives slot values, not sentence offsets. |
 | [capacity.py](capacity.py) | Independently computes the structural coverage counts from local TRAIN and DEV CoNLL-U files. |
 
+## Open vocabulary and event binding · V614–625
+
+[Korean study](../../docs/2026-12-15/open.md) · [Anonymized counts](open_counts.json) · [Checks](verify_open.py)
+
+Run `python -B studies/event-web/verify_open.py` from the repository root. It uses the standard library to verify digests, resample documents, check intervention counts and exercise small constructed trees. Only the spelling readout received parameter updates. It retains recoverable orthography, adding 384 bytes per supplemented word. V615 stopped at preflight. V616 used its lexical module with a corrected worker import.
+
+- V614 counts numeric collisions within matched groups. V616 groups include 13 rows with no lexical items. The long subset overlaps other strata. The document indices are anonymous and sorted numerically for paired resampling.
+- Authored comparisons in `controls_ed_v615` and `contrasts_ed_v617/619/621` are correlated development probes. The metadata describes intended readings. The generators do not run inside the decoder. The 619 panel has 216 documents, including 12 pairs of sentences.
+- The three suffixes 0/1/2 in 617 and 619 refer to V616/V617/V618. For 620 and 621 they denote V616/V618/V620. For 622 they denote V616/V620/V622. The 622 correction uses lemma counts from TRAIN. It is exploratory. The relative-clause score alone can miss a displaced object.
+- V623 scores the object, number, addressee and relative pronoun together. Suffix 0 denotes V622. Suffixes 1–4 denote neither change, determiner only, object transfer only and both. This intervention is restricted to the top predicate. V624 fronts a relative object within a unique subtree. `delta` isolates this adjustment directly on V616 and repeats the initial edge check. In V625 suffix 0 keeps the event time in the lower clause and 1 moves it up. Alternative readings are diagnostics and are never selected against the reference for a headline result.
+- The local reruns include complete predicted trees and weights. This release contains aggregate evidence, selected source modules and authored probes only. The EWT annotation attribution below applies to the new aggregated counts.
+
 ## Variable graphs and currency interventions · V604–613
 
 [Study and interpretation in Korean](../../docs/2026-12-15/graph.md) · [Counts](graph_counts.json) · [Verifier](verify_graph.py)

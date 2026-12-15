@@ -14,14 +14,20 @@ Can a decoder preserve who did what to whom when wording and word order change? 
 | V604–610 · web English | Ordered lexical sequence and question flag, variable graph | 460 / 1,929 |
 | V604–610 · web English | Same output plus full coverage and correct initial labeled links | 320 / 1,929 |
 | V604–610 · longer web English | Over 24 lexical units, surface / with initial links | 1 / 199 · 0 / 199 |
+| V616 · added spelling features | Ordered lexical sequence and question flag | 718 / 1,929 |
+| V624 · relative pronoun order | Same output / with correct initial links and coverage | 720 / 1,929 · 466 / 1,929 |
+| V624 · longer web English | Over 24 lexical units, surface / with initial links | 7 / 199 · 0 / 199 |
+
+[최신 연구 · 철자 복원과 사건의 결합](docs/2026-12-15/open.md) · [Paired checks](studies/event-web/verify_open.py)
 
 [한국어 후속 논문 · 어휘, 절 연결, 금액과 의미 보존](docs/2026-12-15/graph.md) · [Aggregate checks](studies/event-web/verify_graph.py)
 
-The synthetic and web scores use different targets. In the web study, a correct main clause can still lose a second event, time or quantity. The latest controlled amount probes preserve numeric values more often than the full clause. Open vocabulary and long-clause binding remain unresolved. Exact copying and diffusion were off throughout this series.
+The synthetic and web scores use different targets. In the web study, a correct main clause can still lose a second event, time or quantity. The latest controlled amount probes preserve numeric values more often than the full clause. The new spelling channel preserves word form explicitly. Clause attachment and temporal scope remain open. Exact copying and diffusion were off throughout this series.
 
 ```sh
 python -B studies/event-web/verify.py
 python -B studies/event-web/verify_graph.py
+python -B studies/event-web/verify_open.py
 ```
 
 ---
