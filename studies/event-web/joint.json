@@ -1,0 +1,4858 @@
+{
+ "627": {
+  "ci": {
+   "all/far/mix": [
+    318,
+    5000,
+    0.3718745176724805,
+    2.845528455284553
+   ],
+   "all/far/old": [
+    318,
+    5000,
+    6.315691766545076,
+    13.777833965444584
+   ],
+   "all/full/old": [
+    318,
+    5000,
+    0.7997993664202747,
+    3.253266824308039
+   ],
+   "all/hard/mix": [
+    318,
+    5000,
+    0.9478367090569455,
+    3.2094636951394726
+   ],
+   "all/hard/old": [
+    318,
+    5000,
+    4.3720803151607575,
+    9.001044777543484
+   ],
+   "all/iobj/mix": [
+    318,
+    5000,
+    0.0,
+    0.0
+   ],
+   "all/iobj/old": [
+    318,
+    5000,
+    1.5625,
+    12.79144305307095
+   ],
+   "all/joint/old": [
+    318,
+    5000,
+    0.30612244897959184,
+    2.002087304879991
+   ],
+   "all/link/mix": [
+    318,
+    5000,
+    0.5388585157432879,
+    0.8233219960568371
+   ],
+   "all/link/old": [
+    318,
+    5000,
+    1.9226723068247789,
+    2.694003398915714
+   ],
+   "all/role_ok/old": [
+    318,
+    5000,
+    2.95577527272479,
+    5.803450546649294
+   ],
+   "all/word/old": [
+    318,
+    5000,
+    2.6464924145951567,
+    5.281090289608177
+   ],
+   "long/far/mix": [
+    92,
+    5000,
+    0.0,
+    4.918032786885246
+   ],
+   "long/far/old": [
+    92,
+    5000,
+    3.6744850749588505,
+    14.07196603859729
+   ],
+   "long/full/old": [
+    92,
+    5000,
+    0.0,
+    2.6741561727330176
+   ],
+   "long/hard/mix": [
+    92,
+    5000,
+    -0.2604166666666667,
+    3.4482758620689653
+   ],
+   "long/hard/old": [
+    92,
+    5000,
+    2.280107092810676,
+    11.940385892551294
+   ],
+   "long/iobj/mix": [
+    92,
+    5000,
+    0.0,
+    0.0
+   ],
+   "long/iobj/old": [
+    92,
+    5000,
+    0.0,
+    23.80952380952381
+   ],
+   "long/joint/old": [
+    92,
+    5000,
+    0.0,
+    0.0
+   ],
+   "long/link/mix": [
+    92,
+    5000,
+    0.24822259364712668,
+    0.9520956268569725
+   ],
+   "long/link/old": [
+    92,
+    5000,
+    2.061307539922025,
+    3.7171642141160284
+   ],
+   "long/role_ok/old": [
+    92,
+    5000,
+    2.5531372123317415,
+    10.556089743589736
+   ],
+   "long/word/old": [
+    92,
+    5000,
+    -0.9570528156054472,
+    5.2356020942408374
+   ]
+  },
+  "epoch_ce": [
+   1.3169872923849189,
+   0.6888136397809627,
+   0.6035269004701428,
+   0.5586850266043591,
+   0.5252524627614956,
+   0.4981284795462021,
+   0.4723551167574312,
+   0.4490378712967979
+  ],
+  "run": {
+   "calls": {
+    "control": 279,
+    "infer": 3213,
+    "language": 80,
+    "probe": 198,
+    "reader": 158,
+    "writer": 5
+   },
+   "exposure": 100352,
+   "plan_SHA": "42ede774a4a654c44522f15ece2676ecafc3a9667e48a7f2009874bc18a0064b",
+   "route_sha": "41cf98eeccd36144ca7d19dfd418b3d986038502d6baf0cba0f0a9f4c1638e4c",
+   "seconds": 81.60246992111206,
+   "state_sha256": "8a67810c6c8614b3f822a57f624bfd18809b406b7b9c361cf18e71e2061cb67b",
+   "updates": 1568
+  },
+  "stats": {
+   "all/change": {
+    "full_gain": 85,
+    "full_loss": 46,
+    "joint_gain": 49,
+    "joint_loss": 27,
+    "link_gain": 1086,
+    "link_loss": 590,
+    "role_ok_gain": 130,
+    "role_ok_loss": 46,
+    "word_gain": 121,
+    "word_loss": 44
+   },
+   "all/mix": {
+    "both": 17036,
+    "coverage": 1594,
+    "full": 642,
+    "hard_n": 725,
+    "hard_ok": 319,
+    "head": 18256,
+    "head_only": 1381,
+    "label": 18417,
+    "label_only": 1220,
+    "n": 21478,
+    "neither": 1841,
+    "role_n": 1901,
+    "role_ok": 1019,
+    "rows": 1929
+   },
+   "all/new": {
+    "bag": 1604,
+    "bag_reorder": 794,
+    "both": 17183,
+    "coverage": 1594,
+    "full": 657,
+    "goodtext_wrongtree": 264,
+    "goodtree_wrongtext": 169,
+    "hard_n": 725,
+    "hard_ok": 332,
+    "head": 18256,
+    "head_only": 1236,
+    "joint": 488,
+    "label": 18419,
+    "label_only": 1073,
+    "missing": 324,
+    "n": 21478,
+    "neither": 1986,
+    "off": 498,
+    "role_n": 1901,
+    "role_ok": 1047,
+    "rows": 1929,
+    "word": 797
+   },
+   "all/old": {
+    "bag": 1604,
+    "bag_reorder": 871,
+    "both": 16687,
+    "coverage": 1594,
+    "full": 618,
+    "goodtext_wrongtree": 229,
+    "goodtree_wrongtext": 152,
+    "hard_n": 725,
+    "hard_ok": 286,
+    "head": 18015,
+    "head_only": 1547,
+    "joint": 466,
+    "label": 18234,
+    "label_only": 1328,
+    "missing": 325,
+    "n": 21478,
+    "neither": 1916,
+    "off": 460,
+    "role_n": 1901,
+    "role_ok": 963,
+    "rows": 1929,
+    "word": 720
+   },
+   "hard/change": {
+    "link_gain": 127,
+    "link_loss": 51
+   },
+   "long/change": {
+    "full_gain": 2,
+    "full_loss": 0,
+    "joint_gain": 0,
+    "joint_loss": 0,
+    "link_gain": 410,
+    "link_loss": 229,
+    "role_ok_gain": 12,
+    "role_ok_loss": 0,
+    "word_gain": 6,
+    "word_loss": 2
+   },
+   "long/mix": {
+    "both": 4752,
+    "coverage": 139,
+    "full": 0,
+    "hard_n": 172,
+    "hard_ok": 43,
+    "head": 5125,
+    "head_only": 532,
+    "label": 5284,
+    "label_only": 373,
+    "n": 6259,
+    "neither": 602,
+    "role_n": 199,
+    "role_ok": 10,
+    "rows": 199
+   },
+   "long/new": {
+    "bag": 140,
+    "bag_reorder": 129,
+    "both": 4790,
+    "coverage": 139,
+    "full": 2,
+    "goodtext_wrongtree": 10,
+    "goodtree_wrongtext": 2,
+    "hard_n": 172,
+    "hard_ok": 45,
+    "head": 5125,
+    "head_only": 470,
+    "joint": 0,
+    "label": 5260,
+    "label_only": 335,
+    "missing": 59,
+    "n": 6259,
+    "neither": 664,
+    "off": 1,
+    "role_n": 199,
+    "role_ok": 15,
+    "rows": 199,
+    "word": 11
+   },
+   "long/old": {
+    "bag": 140,
+    "bag_reorder": 133,
+    "both": 4609,
+    "coverage": 139,
+    "full": 0,
+    "goodtext_wrongtree": 7,
+    "goodtree_wrongtext": 0,
+    "hard_n": 172,
+    "hard_ok": 32,
+    "head": 5046,
+    "head_only": 586,
+    "joint": 0,
+    "label": 5195,
+    "label_only": 437,
+    "missing": 59,
+    "n": 6259,
+    "neither": 627,
+    "off": 1,
+    "role_n": 199,
+    "role_ok": 3,
+    "rows": 199,
+    "word": 7
+   },
+   "short/change": {
+    "full_gain": 83,
+    "full_loss": 46,
+    "joint_gain": 49,
+    "joint_loss": 27,
+    "link_gain": 676,
+    "link_loss": 361,
+    "role_ok_gain": 118,
+    "role_ok_loss": 46,
+    "word_gain": 115,
+    "word_loss": 42
+   },
+   "short/mix": {
+    "both": 12284,
+    "coverage": 1455,
+    "full": 642,
+    "hard_n": 553,
+    "hard_ok": 276,
+    "head": 13131,
+    "head_only": 849,
+    "label": 13133,
+    "label_only": 847,
+    "n": 15219,
+    "neither": 1239,
+    "role_n": 1702,
+    "role_ok": 1009,
+    "rows": 1730
+   },
+   "short/new": {
+    "bag": 1464,
+    "bag_reorder": 665,
+    "both": 12393,
+    "coverage": 1455,
+    "full": 655,
+    "goodtext_wrongtree": 254,
+    "goodtree_wrongtext": 167,
+    "hard_n": 553,
+    "hard_ok": 287,
+    "head": 13131,
+    "head_only": 766,
+    "joint": 488,
+    "label": 13159,
+    "label_only": 738,
+    "missing": 265,
+    "n": 15219,
+    "neither": 1322,
+    "off": 497,
+    "role_n": 1702,
+    "role_ok": 1032,
+    "rows": 1730,
+    "word": 786
+   },
+   "short/old": {
+    "bag": 1464,
+    "bag_reorder": 738,
+    "both": 12078,
+    "coverage": 1455,
+    "full": 618,
+    "goodtext_wrongtree": 222,
+    "goodtree_wrongtext": 152,
+    "hard_n": 553,
+    "hard_ok": 254,
+    "head": 12969,
+    "head_only": 961,
+    "joint": 466,
+    "label": 13039,
+    "label_only": 891,
+    "missing": 266,
+    "n": 15219,
+    "neither": 1289,
+    "off": 459,
+    "role_n": 1702,
+    "role_ok": 960,
+    "rows": 1730,
+    "word": 713
+   }
+  }
+ },
+ "629": {
+  "ci": {
+   "all/far/mix": [
+    318,
+    5000,
+    0.7862925992971266,
+    2.7472737186477643
+   ],
+   "all/far/old": [
+    318,
+    5000,
+    8.818425196850395,
+    15.24481768231768
+   ],
+   "all/full/old": [
+    318,
+    5000,
+    1.9148990014744869,
+    4.162233577895738
+   ],
+   "all/hard/mix": [
+    318,
+    5000,
+    0.7393666544999581,
+    2.780096705377507
+   ],
+   "all/hard/old": [
+    318,
+    5000,
+    4.571908962833758,
+    9.441718938320912
+   ],
+   "all/iobj/mix": [
+    318,
+    5000,
+    0.0,
+    0.0
+   ],
+   "all/iobj/old": [
+    318,
+    5000,
+    -2.3255813953488373,
+    8.335526315789442
+   ],
+   "all/joint/old": [
+    318,
+    5000,
+    0.6403390719956664,
+    2.196080566460855
+   ],
+   "all/link/mix": [
+    318,
+    5000,
+    0.4428421758710373,
+    0.7148529241737336
+   ],
+   "all/link/old": [
+    318,
+    5000,
+    2.5929683084487487,
+    3.3969692720998186
+   ],
+   "all/role_ok/old": [
+    318,
+    5000,
+    3.227510252647139,
+    5.9145790934864175
+   ],
+   "all/word/old": [
+    318,
+    5000,
+    3.0966415200586193,
+    5.5100987223384275
+   ],
+   "long/far/mix": [
+    92,
+    5000,
+    0.5115089514066496,
+    3.393679926278605
+   ],
+   "long/far/old": [
+    92,
+    5000,
+    5.193801044316508,
+    13.5899433427762
+   ],
+   "long/full/old": [
+    92,
+    5000,
+    0.0,
+    1.6853932584269662
+   ],
+   "long/hard/mix": [
+    92,
+    5000,
+    0.0,
+    3.4632570399897125
+   ],
+   "long/hard/old": [
+    92,
+    5000,
+    2.640046899426785,
+    11.924424748226256
+   ],
+   "long/iobj/mix": [
+    92,
+    5000,
+    0.0,
+    0.0
+   ],
+   "long/iobj/old": [
+    92,
+    5000,
+    0.0,
+    19.23076923076923
+   ],
+   "long/joint/old": [
+    92,
+    5000,
+    0.0,
+    0.0
+   ],
+   "long/link/mix": [
+    92,
+    5000,
+    0.4509133192244096,
+    0.9885353900462259
+   ],
+   "long/link/old": [
+    92,
+    5000,
+    2.9857242195902414,
+    4.692346292631743
+   ],
+   "long/role_ok/old": [
+    92,
+    5000,
+    3.0487031075894517,
+    9.62566844919786
+   ],
+   "long/word/old": [
+    92,
+    5000,
+    0.0,
+    5.288461538461538
+   ]
+  },
+  "epoch_ce": [
+   0.42901500892274236,
+   0.38666959046101085,
+   0.37286110442815995,
+   0.38979760698061816
+  ],
+  "run": {
+   "calls": {
+    "control": 301,
+    "infer": 475,
+    "language": 82,
+    "probe": 204,
+    "reader": 161,
+    "writer": 5
+   },
+   "exposure": 13328,
+   "plan_SHA": "2f8f91ff388f37fef59964d23f059b7f906d5ea5839723a4570e916b36ca8898",
+   "route_sha": "28de12850e97fe25fb7f67cfeb9e76d6dec8c1b31b9858e37b356058e31ddabf",
+   "seconds": 27.10735058784485,
+   "state_sha256": "2dc3c340e200cd3ef53824bbc7b3231ea10ec6d60d71777412612f5fa2687596",
+   "updates": 196
+  },
+  "stats": {
+   "all/change": {
+    "full_gain": 96,
+    "full_loss": 37,
+    "joint_gain": 47,
+    "joint_loss": 20,
+    "link_gain": 1192,
+    "link_loss": 545,
+    "role_ok_gain": 131,
+    "role_ok_loss": 42,
+    "word_gain": 127,
+    "word_loss": 44
+   },
+   "all/mix": {
+    "both": 17209,
+    "coverage": 1594,
+    "full": 665,
+    "hard_n": 725,
+    "hard_ok": 331,
+    "head": 18327,
+    "head_only": 1342,
+    "label": 18551,
+    "label_only": 1118,
+    "n": 21478,
+    "neither": 1809,
+    "role_n": 1901,
+    "role_ok": 1032,
+    "rows": 1929
+   },
+   "all/new": {
+    "bag": 1602,
+    "bag_reorder": 786,
+    "both": 17334,
+    "coverage": 1594,
+    "full": 677,
+    "goodtext_wrongtree": 272,
+    "goodtree_wrongtext": 184,
+    "hard_n": 725,
+    "hard_ok": 345,
+    "head": 18327,
+    "head_only": 1194,
+    "joint": 493,
+    "label": 18528,
+    "label_only": 993,
+    "missing": 326,
+    "n": 21478,
+    "neither": 1957,
+    "off": 496,
+    "role_n": 1901,
+    "role_ok": 1052,
+    "rows": 1929,
+    "word": 803
+   },
+   "all/old": {
+    "bag": 1604,
+    "bag_reorder": 871,
+    "both": 16687,
+    "coverage": 1594,
+    "full": 618,
+    "goodtext_wrongtree": 229,
+    "goodtree_wrongtext": 152,
+    "hard_n": 725,
+    "hard_ok": 286,
+    "head": 18015,
+    "head_only": 1547,
+    "joint": 466,
+    "label": 18234,
+    "label_only": 1328,
+    "missing": 325,
+    "n": 21478,
+    "neither": 1916,
+    "off": 460,
+    "role_n": 1901,
+    "role_ok": 963,
+    "rows": 1929,
+    "word": 720
+   },
+   "hard/change": {
+    "link_gain": 133,
+    "link_loss": 54
+   },
+   "long/change": {
+    "full_gain": 1,
+    "full_loss": 0,
+    "joint_gain": 0,
+    "joint_loss": 0,
+    "link_gain": 440,
+    "link_loss": 198,
+    "role_ok_gain": 12,
+    "role_ok_loss": 0,
+    "word_gain": 8,
+    "word_loss": 3
+   },
+   "long/mix": {
+    "both": 4806,
+    "coverage": 139,
+    "full": 1,
+    "hard_n": 172,
+    "hard_ok": 46,
+    "head": 5144,
+    "head_only": 539,
+    "label": 5345,
+    "label_only": 338,
+    "n": 6259,
+    "neither": 576,
+    "role_n": 199,
+    "role_ok": 13,
+    "rows": 199
+   },
+   "long/new": {
+    "bag": 139,
+    "bag_reorder": 127,
+    "both": 4851,
+    "coverage": 139,
+    "full": 1,
+    "goodtext_wrongtree": 11,
+    "goodtree_wrongtext": 1,
+    "hard_n": 172,
+    "hard_ok": 51,
+    "head": 5144,
+    "head_only": 467,
+    "joint": 0,
+    "label": 5318,
+    "label_only": 293,
+    "missing": 60,
+    "n": 6259,
+    "neither": 648,
+    "off": 2,
+    "role_n": 199,
+    "role_ok": 15,
+    "rows": 199,
+    "word": 12
+   },
+   "long/old": {
+    "bag": 140,
+    "bag_reorder": 133,
+    "both": 4609,
+    "coverage": 139,
+    "full": 0,
+    "goodtext_wrongtree": 7,
+    "goodtree_wrongtext": 0,
+    "hard_n": 172,
+    "hard_ok": 32,
+    "head": 5046,
+    "head_only": 586,
+    "joint": 0,
+    "label": 5195,
+    "label_only": 437,
+    "missing": 59,
+    "n": 6259,
+    "neither": 627,
+    "off": 1,
+    "role_n": 199,
+    "role_ok": 3,
+    "rows": 199,
+    "word": 7
+   },
+   "short/change": {
+    "full_gain": 95,
+    "full_loss": 37,
+    "joint_gain": 47,
+    "joint_loss": 20,
+    "link_gain": 752,
+    "link_loss": 347,
+    "role_ok_gain": 119,
+    "role_ok_loss": 42,
+    "word_gain": 119,
+    "word_loss": 41
+   },
+   "short/mix": {
+    "both": 12403,
+    "coverage": 1455,
+    "full": 664,
+    "hard_n": 553,
+    "hard_ok": 285,
+    "head": 13183,
+    "head_only": 803,
+    "label": 13206,
+    "label_only": 780,
+    "n": 15219,
+    "neither": 1233,
+    "role_n": 1702,
+    "role_ok": 1019,
+    "rows": 1730
+   },
+   "short/new": {
+    "bag": 1463,
+    "bag_reorder": 659,
+    "both": 12483,
+    "coverage": 1455,
+    "full": 676,
+    "goodtext_wrongtree": 261,
+    "goodtree_wrongtext": 183,
+    "hard_n": 553,
+    "hard_ok": 294,
+    "head": 13183,
+    "head_only": 727,
+    "joint": 493,
+    "label": 13210,
+    "label_only": 700,
+    "missing": 266,
+    "n": 15219,
+    "neither": 1309,
+    "off": 494,
+    "role_n": 1702,
+    "role_ok": 1037,
+    "rows": 1730,
+    "word": 791
+   },
+   "short/old": {
+    "bag": 1464,
+    "bag_reorder": 738,
+    "both": 12078,
+    "coverage": 1455,
+    "full": 618,
+    "goodtext_wrongtree": 222,
+    "goodtree_wrongtext": 152,
+    "hard_n": 553,
+    "hard_ok": 254,
+    "head": 12969,
+    "head_only": 961,
+    "joint": 466,
+    "label": 13039,
+    "label_only": 891,
+    "missing": 266,
+    "n": 15219,
+    "neither": 1289,
+    "off": 459,
+    "role_n": 1702,
+    "role_ok": 960,
+    "rows": 1730,
+    "word": 713
+   }
+  }
+ },
+ "630": {
+  "cases": {
+   "fresh/boundary": {
+    "core": 21,
+    "count": 24,
+    "doc_joint": 9,
+    "documents": 12,
+    "item": 24,
+    "joint": 21,
+    "n": 24,
+    "off": 0,
+    "polarity": 24,
+    "raw": 22,
+    "recipient": 23,
+    "root": 24,
+    "scope": 24,
+    "speaker": 22,
+    "text": 22,
+    "time": 24
+   },
+   "fresh/content": {
+    "actor": 12,
+    "content": 12,
+    "core": 12,
+    "count": 12,
+    "doc_joint": 12,
+    "documents": 12,
+    "item": 12,
+    "joint": 12,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 12,
+    "time": 12
+   },
+   "fresh/dative": {
+    "core": 12,
+    "count": 12,
+    "doc_joint": 12,
+    "documents": 12,
+    "item": 12,
+    "joint": 12,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 12,
+    "recipient": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 12,
+    "time": 12
+   },
+   "fresh/doc": {
+    "joint": 101,
+    "n": 120
+   },
+   "fresh/long": {
+    "actor": 12,
+    "at_end": 0,
+    "content": 12,
+    "core": 0,
+    "count": 12,
+    "doc_joint": 0,
+    "documents": 12,
+    "item": 12,
+    "joint": 0,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 0,
+    "recipient": 12,
+    "relative": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "street": 0,
+    "text": 0,
+    "time": 12,
+    "workplace": 12
+   },
+   "fresh/negative": {
+    "core": 12,
+    "count": 12,
+    "doc_joint": 12,
+    "documents": 12,
+    "item": 12,
+    "joint": 12,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 12,
+    "recipient": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 12,
+    "time": 12
+   },
+   "fresh/quantity": {
+    "core": 12,
+    "count": 12,
+    "doc_joint": 12,
+    "documents": 12,
+    "item": 12,
+    "joint": 12,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 12,
+    "recipient": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 12,
+    "time": 12
+   },
+   "fresh/relative": {
+    "actor": 12,
+    "core": 12,
+    "doc_joint": 12,
+    "documents": 12,
+    "gap": 12,
+    "joint": 12,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 0,
+    "recipient": 12,
+    "relative": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 12,
+    "time": 12
+   },
+   "fresh/reverse": {
+    "core": 8,
+    "count": 12,
+    "doc_joint": 8,
+    "documents": 12,
+    "item": 12,
+    "joint": 8,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 12,
+    "recipient": 11,
+    "root": 12,
+    "scope": 12,
+    "speaker": 9,
+    "text": 12,
+    "time": 11
+   },
+   "fresh/simple": {
+    "core": 12,
+    "count": 12,
+    "doc_joint": 12,
+    "documents": 12,
+    "item": 12,
+    "joint": 12,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 12,
+    "recipient": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 12,
+    "time": 12
+   },
+   "fresh/swap": {
+    "both": 20,
+    "changed": 20,
+    "joint": 20,
+    "n": 24
+   },
+   "fresh/time": {
+    "core": 12,
+    "count": 12,
+    "doc_joint": 12,
+    "documents": 12,
+    "item": 12,
+    "joint": 12,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 12,
+    "recipient": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 12,
+    "time": 12
+   },
+   "held/baseline/dative": {
+    "both_recipient": 0,
+    "edges": 0,
+    "joint": 0,
+    "n": 32,
+    "paired": 0,
+    "pairs": 16,
+    "recipient": 0,
+    "words": 9
+   },
+   "held/baseline/lent": {
+    "both_recipient": 6,
+    "edges": 8,
+    "joint": 8,
+    "n": 48,
+    "paired": 0,
+    "pairs": 24,
+    "recipient": 15,
+    "swap": 8,
+    "words": 26
+   },
+   "held/baseline/modifier": {
+    "both_recipient": 0,
+    "edges": 7,
+    "joint": 7,
+    "n": 32,
+    "paired": 0,
+    "pairs": 16,
+    "words": 32
+   },
+   "held/baseline/negative": {
+    "both_recipient": 13,
+    "edges": 9,
+    "joint": 9,
+    "n": 32,
+    "paired": 0,
+    "pairs": 16,
+    "recipient": 29,
+    "swap": 9,
+    "words": 29
+   },
+   "held/baseline/other": {
+    "both_recipient": 0,
+    "edges": 29,
+    "joint": 29,
+    "n": 64,
+    "paired": 11,
+    "pairs": 32,
+    "words": 64
+   },
+   "held/baseline/relative": {
+    "both_recipient": 0,
+    "edges": 22,
+    "joint": 22,
+    "n": 32,
+    "paired": 11,
+    "pairs": 16,
+    "words": 32
+   },
+   "held/baseline/sold": {
+    "both_recipient": 14,
+    "edges": 6,
+    "joint": 6,
+    "n": 48,
+    "paired": 0,
+    "pairs": 24,
+    "recipient": 29,
+    "swap": 6,
+    "words": 32
+   },
+   "held/baseline/to": {
+    "both_recipient": 7,
+    "edges": 5,
+    "joint": 5,
+    "n": 32,
+    "paired": 0,
+    "pairs": 16,
+    "recipient": 15,
+    "swap": 5,
+    "words": 20
+   },
+   "held/baseline/total": {
+    "both_recipient": 20,
+    "edges": 43,
+    "joint": 43,
+    "n": 160,
+    "paired": 11,
+    "pairs": 80,
+    "recipient": 44,
+    "swap": 14,
+    "words": 122
+   },
+   "held/transfer/dative": {
+    "both_recipient": 10,
+    "edges": 19,
+    "joint": 19,
+    "n": 32,
+    "paired": 9,
+    "pairs": 16,
+    "recipient": 21,
+    "words": 24
+   },
+   "held/transfer/lent": {
+    "both_recipient": 17,
+    "edges": 32,
+    "joint": 30,
+    "n": 48,
+    "paired": 15,
+    "pairs": 24,
+    "recipient": 34,
+    "swap": 22,
+    "words": 36
+   },
+   "held/transfer/modifier": {
+    "both_recipient": 0,
+    "edges": 18,
+    "joint": 18,
+    "n": 32,
+    "paired": 4,
+    "pairs": 16,
+    "words": 32
+   },
+   "held/transfer/negative": {
+    "both_recipient": 16,
+    "edges": 30,
+    "joint": 30,
+    "n": 32,
+    "paired": 15,
+    "pairs": 16,
+    "recipient": 32,
+    "swap": 30,
+    "words": 32
+   },
+   "held/transfer/other": {
+    "both_recipient": 0,
+    "edges": 40,
+    "joint": 40,
+    "n": 64,
+    "paired": 15,
+    "pairs": 32,
+    "words": 64
+   },
+   "held/transfer/relative": {
+    "both_recipient": 0,
+    "edges": 22,
+    "joint": 22,
+    "n": 32,
+    "paired": 11,
+    "pairs": 16,
+    "words": 32
+   },
+   "held/transfer/sold": {
+    "both_recipient": 22,
+    "edges": 39,
+    "joint": 39,
+    "n": 48,
+    "paired": 19,
+    "pairs": 24,
+    "recipient": 45,
+    "swap": 28,
+    "words": 47
+   },
+   "held/transfer/to": {
+    "both_recipient": 13,
+    "edges": 22,
+    "joint": 20,
+    "n": 32,
+    "paired": 10,
+    "pairs": 16,
+    "recipient": 26,
+    "swap": 20,
+    "words": 27
+   },
+   "held/transfer/total": {
+    "both_recipient": 39,
+    "edges": 111,
+    "joint": 109,
+    "n": 160,
+    "paired": 49,
+    "pairs": 80,
+    "recipient": 79,
+    "swap": 50,
+    "words": 147
+   },
+   "legacy/new/raw/clause": {
+    "core": 14,
+    "joint": 12,
+    "n": 100,
+    "word": 56
+   },
+   "legacy/new/raw/gaps": {
+    "core": 0,
+    "joint": 0,
+    "n": 20,
+    "word": 19
+   },
+   "legacy/new/rule/clause": {
+    "core": 99,
+    "joint": 99,
+    "n": 100,
+    "word": 100
+   },
+   "legacy/new/rule/gaps": {
+    "core": 20,
+    "joint": 0,
+    "n": 20,
+    "word": 0
+   },
+   "legacy/old/raw/clause": {
+    "core": 10,
+    "joint": 9,
+    "n": 100,
+    "word": 41
+   },
+   "legacy/old/raw/gaps": {
+    "core": 0,
+    "joint": 0,
+    "n": 20,
+    "word": 11
+   },
+   "legacy/old/rule/clause": {
+    "core": 89,
+    "joint": 89,
+    "n": 100,
+    "word": 91
+   },
+   "legacy/old/rule/gaps": {
+    "core": 20,
+    "joint": 0,
+    "n": 20,
+    "word": 0
+   },
+   "web/all": {
+    "base": 803,
+    "different": 1,
+    "empty": 13,
+    "gain": 0,
+    "graph_diff": 0,
+    "hit": 799,
+    "loss": 0,
+    "order": 674,
+    "rule": 803,
+    "structure": 116,
+    "unread": 326,
+    "words_diff": 1
+   },
+   "web/long": {
+    "base": 12,
+    "gain": 0,
+    "graph_diff": 0,
+    "hit": 12,
+    "loss": 0,
+    "order": 84,
+    "rule": 12,
+    "structure": 43,
+    "unread": 60,
+    "words_diff": 1
+   },
+   "web/short": {
+    "base": 791,
+    "different": 1,
+    "empty": 13,
+    "gain": 0,
+    "graph_diff": 0,
+    "hit": 787,
+    "loss": 0,
+    "order": 590,
+    "rule": 791,
+    "structure": 73,
+    "unread": 266,
+    "words_diff": 0
+   }
+  }
+ },
+ "631": {
+  "ci": {
+   "all/far/mix": [
+    318,
+    5000,
+    1.2294453384290456,
+    3.089925395674761
+   ],
+   "all/far/old": [
+    318,
+    5000,
+    8.75170650606039,
+    15.264914097039563
+   ],
+   "all/full/old": [
+    318,
+    5000,
+    2.1866305931321537,
+    4.3216300052960275
+   ],
+   "all/hard/mix": [
+    318,
+    5000,
+    1.0548199064246897,
+    2.990033222591362
+   ],
+   "all/hard/old": [
+    318,
+    5000,
+    4.829208466045351,
+    9.610823430523531
+   ],
+   "all/iobj/mix": [
+    318,
+    5000,
+    0.0,
+    0.0
+   ],
+   "all/iobj/old": [
+    318,
+    5000,
+    0.0,
+    4.705882352941177
+   ],
+   "all/joint/old": [
+    318,
+    5000,
+    0.6961278938062877,
+    2.271437470210989
+   ],
+   "all/link/mix": [
+    318,
+    5000,
+    0.4575966037456914,
+    0.7168837093499114
+   ],
+   "all/link/old": [
+    318,
+    5000,
+    2.6528013649646724,
+    3.425165152812011
+   ],
+   "all/role_ok/old": [
+    318,
+    5000,
+    2.8375123748316216,
+    5.510221223606983
+   ],
+   "all/word/old": [
+    318,
+    5000,
+    2.706811882422111,
+    5.039811433387176
+   ],
+   "long/far/mix": [
+    92,
+    5000,
+    1.1763843367258928,
+    3.875968992248062
+   ],
+   "long/far/old": [
+    92,
+    5000,
+    5.588092518560822,
+    14.323625349487418
+   ],
+   "long/full/old": [
+    92,
+    5000,
+    0.0,
+    2.7472527472527473
+   ],
+   "long/hard/mix": [
+    92,
+    5000,
+    0.6153374233128834,
+    3.5444535989813475
+   ],
+   "long/hard/old": [
+    92,
+    5000,
+    3.409021787215218,
+    12.34286284664118
+   ],
+   "long/iobj/mix": [
+    92,
+    5000,
+    0.0,
+    0.0
+   ],
+   "long/iobj/old": [
+    92,
+    5000,
+    0.0,
+    12.903225806451612
+   ],
+   "long/joint/old": [
+    92,
+    5000,
+    0.0,
+    0.0
+   ],
+   "long/link/mix": [
+    92,
+    5000,
+    0.4616756003567576,
+    0.9742642726992752
+   ],
+   "long/link/old": [
+    92,
+    5000,
+    2.9715191613770786,
+    4.54328574391313
+   ],
+   "long/role_ok/old": [
+    92,
+    5000,
+    3.430954088952654,
+    10.326086956521738
+   ],
+   "long/word/old": [
+    92,
+    5000,
+    0.0,
+    5.853658536585366
+   ]
+  },
+  "epoch_ce": [
+   0.4187306287052224,
+   0.39214270265430823,
+   0.3777528770876174,
+   0.39624016169382603
+  ],
+  "run": {
+   "calls": {
+    "control": 295,
+    "infer": 472,
+    "language": 82,
+    "probe": 201,
+    "reader": 161,
+    "writer": 5
+   },
+   "exposure": 13328,
+   "plan_SHA": "22b59a44edb6dbb189f3444fd44590e51d1c7cc5daa0057f7159b0dee06938dd",
+   "route_sha": "65d138db37e65f1191b27d3bec66d31b02cfd04057805a1845d63c2e2b13008d",
+   "seconds": 27.803777933120728,
+   "state_sha256": "66970699b81de0598c69d7b8a48c362a04ff19efb99b073493feab49ca4f0198",
+   "updates": 196
+  },
+  "stats": {
+   "all/change": {
+    "full_gain": 97,
+    "full_loss": 34,
+    "joint_gain": 46,
+    "joint_loss": 18,
+    "link_gain": 1180,
+    "link_loss": 526,
+    "role_ok_gain": 124,
+    "role_ok_loss": 43,
+    "word_gain": 125,
+    "word_loss": 50
+   },
+   "all/mix": {
+    "both": 17215,
+    "coverage": 1594,
+    "full": 673,
+    "hard_n": 725,
+    "hard_ok": 331,
+    "head": 18321,
+    "head_only": 1357,
+    "label": 18572,
+    "label_only": 1106,
+    "n": 21478,
+    "neither": 1800,
+    "role_n": 1901,
+    "role_ok": 1027,
+    "rows": 1929
+   },
+   "all/new": {
+    "bag": 1602,
+    "bag_reorder": 794,
+    "both": 17341,
+    "coverage": 1594,
+    "full": 681,
+    "goodtext_wrongtree": 260,
+    "goodtree_wrongtext": 187,
+    "hard_n": 725,
+    "hard_ok": 346,
+    "head": 18321,
+    "head_only": 1206,
+    "joint": 494,
+    "label": 18547,
+    "label_only": 980,
+    "missing": 326,
+    "n": 21478,
+    "neither": 1951,
+    "off": 497,
+    "role_n": 1901,
+    "role_ok": 1044,
+    "rows": 1929,
+    "word": 795
+   },
+   "all/old": {
+    "bag": 1604,
+    "bag_reorder": 871,
+    "both": 16687,
+    "coverage": 1594,
+    "full": 618,
+    "goodtext_wrongtree": 229,
+    "goodtree_wrongtext": 152,
+    "hard_n": 725,
+    "hard_ok": 286,
+    "head": 18015,
+    "head_only": 1547,
+    "joint": 466,
+    "label": 18234,
+    "label_only": 1328,
+    "missing": 325,
+    "n": 21478,
+    "neither": 1916,
+    "off": 460,
+    "role_n": 1901,
+    "role_ok": 963,
+    "rows": 1929,
+    "word": 720
+   },
+   "hard/change": {
+    "link_gain": 134,
+    "link_loss": 52
+   },
+   "long/change": {
+    "full_gain": 2,
+    "full_loss": 0,
+    "joint_gain": 0,
+    "joint_loss": 0,
+    "link_gain": 434,
+    "link_loss": 198,
+    "role_ok_gain": 13,
+    "role_ok_loss": 0,
+    "word_gain": 9,
+    "word_loss": 3
+   },
+   "long/mix": {
+    "both": 4800,
+    "coverage": 139,
+    "full": 2,
+    "hard_n": 172,
+    "hard_ok": 48,
+    "head": 5137,
+    "head_only": 547,
+    "label": 5347,
+    "label_only": 337,
+    "n": 6259,
+    "neither": 575,
+    "role_n": 199,
+    "role_ok": 13,
+    "rows": 199
+   },
+   "long/new": {
+    "bag": 139,
+    "bag_reorder": 126,
+    "both": 4845,
+    "coverage": 139,
+    "full": 2,
+    "goodtext_wrongtree": 12,
+    "goodtree_wrongtext": 2,
+    "hard_n": 172,
+    "hard_ok": 53,
+    "head": 5137,
+    "head_only": 469,
+    "joint": 0,
+    "label": 5314,
+    "label_only": 292,
+    "missing": 60,
+    "n": 6259,
+    "neither": 653,
+    "off": 2,
+    "role_n": 199,
+    "role_ok": 16,
+    "rows": 199,
+    "word": 13
+   },
+   "long/old": {
+    "bag": 140,
+    "bag_reorder": 133,
+    "both": 4609,
+    "coverage": 139,
+    "full": 0,
+    "goodtext_wrongtree": 7,
+    "goodtree_wrongtext": 0,
+    "hard_n": 172,
+    "hard_ok": 32,
+    "head": 5046,
+    "head_only": 586,
+    "joint": 0,
+    "label": 5195,
+    "label_only": 437,
+    "missing": 59,
+    "n": 6259,
+    "neither": 627,
+    "off": 1,
+    "role_n": 199,
+    "role_ok": 3,
+    "rows": 199,
+    "word": 7
+   },
+   "short/change": {
+    "full_gain": 95,
+    "full_loss": 34,
+    "joint_gain": 46,
+    "joint_loss": 18,
+    "link_gain": 746,
+    "link_loss": 328,
+    "role_ok_gain": 111,
+    "role_ok_loss": 43,
+    "word_gain": 116,
+    "word_loss": 47
+   },
+   "short/mix": {
+    "both": 12415,
+    "coverage": 1455,
+    "full": 671,
+    "hard_n": 553,
+    "hard_ok": 283,
+    "head": 13184,
+    "head_only": 810,
+    "label": 13225,
+    "label_only": 769,
+    "n": 15219,
+    "neither": 1225,
+    "role_n": 1702,
+    "role_ok": 1014,
+    "rows": 1730
+   },
+   "short/new": {
+    "bag": 1463,
+    "bag_reorder": 668,
+    "both": 12496,
+    "coverage": 1455,
+    "full": 679,
+    "goodtext_wrongtree": 248,
+    "goodtree_wrongtext": 185,
+    "hard_n": 553,
+    "hard_ok": 293,
+    "head": 13184,
+    "head_only": 737,
+    "joint": 494,
+    "label": 13233,
+    "label_only": 688,
+    "missing": 266,
+    "n": 15219,
+    "neither": 1298,
+    "off": 495,
+    "role_n": 1702,
+    "role_ok": 1028,
+    "rows": 1730,
+    "word": 782
+   },
+   "short/old": {
+    "bag": 1464,
+    "bag_reorder": 738,
+    "both": 12078,
+    "coverage": 1455,
+    "full": 618,
+    "goodtext_wrongtree": 222,
+    "goodtree_wrongtext": 152,
+    "hard_n": 553,
+    "hard_ok": 254,
+    "head": 12969,
+    "head_only": 961,
+    "joint": 466,
+    "label": 13039,
+    "label_only": 891,
+    "missing": 266,
+    "n": 15219,
+    "neither": 1289,
+    "off": 459,
+    "role_n": 1702,
+    "role_ok": 960,
+    "rows": 1730,
+    "word": 713
+   }
+  }
+ },
+ "632": {
+  "cases": {
+   "fresh/boundary": {
+    "core": 12,
+    "count": 24,
+    "doc_joint": 2,
+    "documents": 12,
+    "item": 24,
+    "joint": 12,
+    "n": 24,
+    "off": 0,
+    "polarity": 24,
+    "raw": 17,
+    "recipient": 14,
+    "root": 24,
+    "scope": 24,
+    "speaker": 21,
+    "text": 17,
+    "time": 23
+   },
+   "fresh/content": {
+    "actor": 12,
+    "content": 12,
+    "core": 12,
+    "count": 12,
+    "doc_joint": 12,
+    "documents": 12,
+    "item": 12,
+    "joint": 12,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 12,
+    "time": 12
+   },
+   "fresh/dative": {
+    "core": 0,
+    "count": 12,
+    "doc_joint": 0,
+    "documents": 12,
+    "item": 12,
+    "joint": 0,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 3,
+    "recipient": 0,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 3,
+    "time": 12
+   },
+   "fresh/doc": {
+    "joint": 48,
+    "n": 120
+   },
+   "fresh/long": {
+    "actor": 12,
+    "at_end": 4,
+    "content": 12,
+    "core": 0,
+    "count": 12,
+    "doc_joint": 0,
+    "documents": 12,
+    "item": 12,
+    "joint": 0,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 0,
+    "recipient": 3,
+    "relative": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "street": 4,
+    "text": 0,
+    "time": 12,
+    "workplace": 12
+   },
+   "fresh/negative": {
+    "core": 7,
+    "count": 12,
+    "doc_joint": 7,
+    "documents": 12,
+    "item": 12,
+    "joint": 7,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 9,
+    "recipient": 7,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 9,
+    "time": 12
+   },
+   "fresh/quantity": {
+    "core": 4,
+    "count": 12,
+    "doc_joint": 4,
+    "documents": 12,
+    "item": 12,
+    "joint": 4,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 9,
+    "recipient": 4,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 9,
+    "time": 12
+   },
+   "fresh/relative": {
+    "actor": 9,
+    "core": 9,
+    "doc_joint": 9,
+    "documents": 12,
+    "gap": 12,
+    "joint": 9,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 0,
+    "recipient": 12,
+    "relative": 12,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 9,
+    "time": 12
+   },
+   "fresh/reverse": {
+    "core": 1,
+    "count": 12,
+    "doc_joint": 1,
+    "documents": 12,
+    "item": 12,
+    "joint": 1,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 6,
+    "recipient": 1,
+    "root": 12,
+    "scope": 12,
+    "speaker": 9,
+    "text": 6,
+    "time": 11
+   },
+   "fresh/simple": {
+    "core": 5,
+    "count": 12,
+    "doc_joint": 5,
+    "documents": 12,
+    "item": 12,
+    "joint": 5,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 9,
+    "recipient": 5,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 9,
+    "time": 12
+   },
+   "fresh/swap": {
+    "both": 6,
+    "changed": 6,
+    "joint": 6,
+    "n": 24
+   },
+   "fresh/time": {
+    "core": 8,
+    "count": 12,
+    "doc_joint": 8,
+    "documents": 12,
+    "item": 12,
+    "joint": 8,
+    "n": 12,
+    "off": 0,
+    "polarity": 12,
+    "raw": 11,
+    "recipient": 8,
+    "root": 12,
+    "scope": 12,
+    "speaker": 12,
+    "text": 11,
+    "time": 12
+   },
+   "held/transfer/dative": {
+    "both_recipient": 0,
+    "edges": 0,
+    "joint": 0,
+    "n": 32,
+    "paired": 0,
+    "pairs": 16,
+    "recipient": 0,
+    "words": 13
+   },
+   "held/transfer/lent": {
+    "both_recipient": 5,
+    "edges": 9,
+    "joint": 9,
+    "n": 48,
+    "paired": 2,
+    "pairs": 24,
+    "recipient": 13,
+    "swap": 9,
+    "words": 30
+   },
+   "held/transfer/modifier": {
+    "both_recipient": 0,
+    "edges": 21,
+    "joint": 21,
+    "n": 32,
+    "paired": 6,
+    "pairs": 16,
+    "words": 32
+   },
+   "held/transfer/negative": {
+    "both_recipient": 11,
+    "edges": 13,
+    "joint": 13,
+    "n": 32,
+    "paired": 1,
+    "pairs": 16,
+    "recipient": 26,
+    "swap": 13,
+    "words": 26
+   },
+   "held/transfer/other": {
+    "both_recipient": 0,
+    "edges": 43,
+    "joint": 43,
+    "n": 64,
+    "paired": 17,
+    "pairs": 32,
+    "words": 64
+   },
+   "held/transfer/relative": {
+    "both_recipient": 0,
+    "edges": 22,
+    "joint": 22,
+    "n": 32,
+    "paired": 11,
+    "pairs": 16,
+    "words": 32
+   },
+   "held/transfer/sold": {
+    "both_recipient": 11,
+    "edges": 10,
+    "joint": 10,
+    "n": 48,
+    "paired": 0,
+    "pairs": 24,
+    "recipient": 26,
+    "swap": 10,
+    "words": 29
+   },
+   "held/transfer/to": {
+    "both_recipient": 5,
+    "edges": 6,
+    "joint": 6,
+    "n": 32,
+    "paired": 1,
+    "pairs": 16,
+    "recipient": 13,
+    "swap": 6,
+    "words": 20
+   },
+   "held/transfer/total": {
+    "both_recipient": 16,
+    "edges": 62,
+    "joint": 62,
+    "n": 160,
+    "paired": 19,
+    "pairs": 80,
+    "recipient": 39,
+    "swap": 19,
+    "words": 123
+   },
+   "legacy/new/raw/clause": {
+    "core": 13,
+    "joint": 11,
+    "n": 100,
+    "word": 58
+   },
+   "legacy/new/raw/gaps": {
+    "core": 0,
+    "joint": 0,
+    "n": 20,
+    "word": 20
+   },
+   "legacy/new/rule/clause": {
+    "core": 98,
+    "joint": 97,
+    "n": 100,
+    "word": 99
+   },
+   "legacy/new/rule/gaps": {
+    "core": 20,
+    "joint": 0,
+    "n": 20,
+    "word": 0
+   },
+   "legacy/old/raw/clause": {
+    "core": 10,
+    "joint": 9,
+    "n": 100,
+    "word": 41
+   },
+   "legacy/old/raw/gaps": {
+    "core": 0,
+    "joint": 0,
+    "n": 20,
+    "word": 11
+   },
+   "legacy/old/rule/clause": {
+    "core": 89,
+    "joint": 89,
+    "n": 100,
+    "word": 91
+   },
+   "legacy/old/rule/gaps": {
+    "core": 20,
+    "joint": 0,
+    "n": 20,
+    "word": 0
+   },
+   "web/all": {
+    "base": 795,
+    "different": 1,
+    "empty": 13,
+    "gain": 0,
+    "graph_diff": 0,
+    "hit": 790,
+    "loss": 0,
+    "order": 684,
+    "rule": 795,
+    "structure": 115,
+    "unread": 326,
+    "words_diff": 1
+   },
+   "web/long": {
+    "base": 13,
+    "gain": 0,
+    "graph_diff": 0,
+    "hit": 13,
+    "loss": 0,
+    "order": 87,
+    "rule": 13,
+    "structure": 39,
+    "unread": 60,
+    "words_diff": 1
+   },
+   "web/short": {
+    "base": 782,
+    "different": 1,
+    "empty": 13,
+    "gain": 0,
+    "graph_diff": 0,
+    "hit": 777,
+    "loss": 0,
+    "order": 597,
+    "rule": 782,
+    "structure": 76,
+    "unread": 266,
+    "words_diff": 0
+   }
+  }
+ },
+ "633": {
+  "blocks": {
+   "0": {
+    "control": 4,
+    "control_corpus": 10,
+    "control_edges": 4,
+    "control_text": 7,
+    "treated": 7,
+    "treated_corpus": 10,
+    "treated_edges": 9,
+    "treated_text": 8
+   },
+   "1": {
+    "control": 2,
+    "control_corpus": 10,
+    "control_edges": 2,
+    "control_text": 9,
+    "treated": 6,
+    "treated_corpus": 10,
+    "treated_edges": 6,
+    "treated_text": 10
+   },
+   "10": {
+    "control": 5,
+    "control_corpus": 10,
+    "control_edges": 5,
+    "control_text": 7,
+    "treated": 10,
+    "treated_corpus": 10,
+    "treated_edges": 10,
+    "treated_text": 10
+   },
+   "11": {
+    "control": 3,
+    "control_corpus": 10,
+    "control_edges": 3,
+    "control_text": 7,
+    "treated": 8,
+    "treated_corpus": 10,
+    "treated_edges": 8,
+    "treated_text": 10
+   },
+   "12": {
+    "control": 3,
+    "control_corpus": 10,
+    "control_edges": 3,
+    "control_text": 9,
+    "treated": 5,
+    "treated_corpus": 10,
+    "treated_edges": 5,
+    "treated_text": 8
+   },
+   "13": {
+    "control": 6,
+    "control_corpus": 10,
+    "control_edges": 6,
+    "control_text": 10,
+    "treated": 9,
+    "treated_corpus": 10,
+    "treated_edges": 9,
+    "treated_text": 10
+   },
+   "14": {
+    "control": 8,
+    "control_corpus": 10,
+    "control_edges": 8,
+    "control_text": 9,
+    "treated": 9,
+    "treated_corpus": 10,
+    "treated_edges": 9,
+    "treated_text": 10
+   },
+   "15": {
+    "control": 3,
+    "control_corpus": 10,
+    "control_edges": 3,
+    "control_text": 6,
+    "treated": 7,
+    "treated_corpus": 10,
+    "treated_edges": 7,
+    "treated_text": 10
+   },
+   "2": {
+    "control": 4,
+    "control_corpus": 10,
+    "control_edges": 4,
+    "control_text": 6,
+    "treated": 5,
+    "treated_corpus": 10,
+    "treated_edges": 5,
+    "treated_text": 6
+   },
+   "3": {
+    "control": 4,
+    "control_corpus": 10,
+    "control_edges": 4,
+    "control_text": 8,
+    "treated": 8,
+    "treated_corpus": 10,
+    "treated_edges": 8,
+    "treated_text": 10
+   },
+   "4": {
+    "control": 5,
+    "control_corpus": 10,
+    "control_edges": 5,
+    "control_text": 10,
+    "treated": 6,
+    "treated_corpus": 10,
+    "treated_edges": 6,
+    "treated_text": 8
+   },
+   "5": {
+    "control": 5,
+    "control_corpus": 10,
+    "control_edges": 5,
+    "control_text": 6,
+    "treated": 9,
+    "treated_corpus": 10,
+    "treated_edges": 9,
+    "treated_text": 10
+   },
+   "6": {
+    "control": 1,
+    "control_corpus": 10,
+    "control_edges": 1,
+    "control_text": 5,
+    "treated": 3,
+    "treated_corpus": 10,
+    "treated_edges": 3,
+    "treated_text": 8
+   },
+   "7": {
+    "control": 0,
+    "control_corpus": 10,
+    "control_edges": 0,
+    "control_text": 8,
+    "treated": 0,
+    "treated_corpus": 10,
+    "treated_edges": 0,
+    "treated_text": 10
+   },
+   "8": {
+    "control": 4,
+    "control_corpus": 10,
+    "control_edges": 4,
+    "control_text": 9,
+    "treated": 9,
+    "treated_corpus": 10,
+    "treated_edges": 9,
+    "treated_text": 10
+   },
+   "9": {
+    "control": 5,
+    "control_corpus": 10,
+    "control_edges": 5,
+    "control_text": 7,
+    "treated": 8,
+    "treated_corpus": 10,
+    "treated_edges": 8,
+    "treated_text": 9
+   }
+  },
+  "ci": {
+   "joint": [
+    318,
+    -1,
+    1929,
+    -0.3607945211423896,
+    0.2518891687657431
+   ],
+   "net": [
+    318,
+    -7,
+    21478,
+    -0.16649203127278392,
+    0.10186408473016122
+   ],
+   "paired_blocks": [
+    16,
+    47,
+    160,
+    21.25,
+    36.875
+   ],
+   "word": [
+    318,
+    8,
+    1929,
+    -0.2546117844995077,
+    1.1267982001271282
+   ]
+  }
+ },
+ "634": {
+  "pairs": {
+   "0": {
+    "joint": 28,
+    "n": 40,
+    "scope": 31,
+    "word": 34
+   },
+   "1": {
+    "joint": 28,
+    "n": 40,
+    "scope": 31,
+    "word": 34
+   }
+  },
+  "run": {
+   "calls": {
+    "control": 6,
+    "infer": 4,
+    "language": 4,
+    "probe": 61,
+    "reader": 59,
+    "writer": 1
+   },
+   "exposure": 0,
+   "plan_SHA": "adba33d83d26aeadb30164ee14947046cdef4fe6ffc88ec5d8320eb06274452b",
+   "route_sha": "d0a7665f36bf8ba6a7c02adb637e488f6acb86e2eefbbf05212547e068c77b82",
+   "seconds": 11.258879661560059,
+   "updates": 0
+  },
+  "stats": {
+   "new/all": {
+    "action": 120,
+    "actor": 119,
+    "changed": 0,
+    "core": 100,
+    "count": 120,
+    "home": 120,
+    "joint": 87,
+    "n": 120,
+    "object": 120,
+    "polarity": 120,
+    "relative": 119,
+    "report": 112,
+    "scope": 108,
+    "time": 120,
+    "word": 98,
+    "workplace": 119
+   },
+   "new/early": {
+    "action": 20,
+    "actor": 20,
+    "changed": 0,
+    "core": 17,
+    "count": 20,
+    "home": 20,
+    "joint": 17,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 19,
+    "time": 20,
+    "word": 19,
+    "workplace": 20
+   },
+   "new/forced_early": {
+    "action": 20,
+    "actor": 20,
+    "changed": 0,
+    "core": 15,
+    "count": 20,
+    "home": 20,
+    "joint": 3,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 17,
+    "time": 20,
+    "word": 5,
+    "workplace": 20
+   },
+   "new/late": {
+    "action": 20,
+    "actor": 20,
+    "changed": 0,
+    "core": 12,
+    "count": 20,
+    "home": 20,
+    "joint": 11,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 14,
+    "time": 20,
+    "word": 15,
+    "workplace": 20
+   },
+   "new/no_place": {
+    "action": 20,
+    "actor": 19,
+    "changed": 0,
+    "core": 18,
+    "count": 20,
+    "home": 20,
+    "joint": 18,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 19,
+    "report": 18,
+    "scope": 20,
+    "time": 20,
+    "word": 19,
+    "workplace": 19
+   },
+   "new/simple_early": {
+    "action": 20,
+    "actor": 20,
+    "changed": 0,
+    "core": 20,
+    "count": 20,
+    "home": 20,
+    "joint": 20,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 20,
+    "report": 20,
+    "scope": 20,
+    "time": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "new/simple_late": {
+    "action": 20,
+    "actor": 20,
+    "changed": 0,
+    "core": 18,
+    "count": 20,
+    "home": 20,
+    "joint": 18,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 20,
+    "report": 20,
+    "scope": 18,
+    "time": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "nominal/all": {
+    "action": 120,
+    "actor": 119,
+    "changed": 0,
+    "core": 100,
+    "count": 120,
+    "home": 120,
+    "joint": 87,
+    "n": 120,
+    "object": 120,
+    "polarity": 120,
+    "relative": 119,
+    "report": 112,
+    "scope": 108,
+    "time": 120,
+    "word": 98,
+    "workplace": 119
+   },
+   "nominal/early": {
+    "action": 20,
+    "actor": 20,
+    "changed": 0,
+    "core": 17,
+    "count": 20,
+    "home": 20,
+    "joint": 17,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 19,
+    "time": 20,
+    "word": 19,
+    "workplace": 20
+   },
+   "nominal/forced_early": {
+    "action": 20,
+    "actor": 20,
+    "changed": 0,
+    "core": 15,
+    "count": 20,
+    "home": 20,
+    "joint": 3,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 17,
+    "time": 20,
+    "word": 5,
+    "workplace": 20
+   },
+   "nominal/late": {
+    "action": 20,
+    "actor": 20,
+    "changed": 0,
+    "core": 12,
+    "count": 20,
+    "home": 20,
+    "joint": 11,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 14,
+    "time": 20,
+    "word": 15,
+    "workplace": 20
+   },
+   "nominal/no_place": {
+    "action": 20,
+    "actor": 19,
+    "changed": 0,
+    "core": 18,
+    "count": 20,
+    "home": 20,
+    "joint": 18,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 19,
+    "report": 18,
+    "scope": 20,
+    "time": 20,
+    "word": 19,
+    "workplace": 19
+   },
+   "nominal/simple_early": {
+    "action": 20,
+    "actor": 20,
+    "changed": 0,
+    "core": 20,
+    "count": 20,
+    "home": 20,
+    "joint": 20,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 20,
+    "report": 20,
+    "scope": 20,
+    "time": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "nominal/simple_late": {
+    "action": 20,
+    "actor": 20,
+    "changed": 0,
+    "core": 18,
+    "count": 20,
+    "home": 20,
+    "joint": 18,
+    "n": 20,
+    "object": 20,
+    "polarity": 20,
+    "relative": 20,
+    "report": 20,
+    "scope": 18,
+    "time": 20,
+    "word": 20,
+    "workplace": 20
+   }
+  }
+ },
+ "635": {
+  "paired": {
+   "0": {
+    "joint": 28,
+    "n": 40,
+    "scope": 31,
+    "word": 34
+   },
+   "1": {
+    "joint": 35,
+    "n": 40,
+    "scope": 37,
+    "word": 39
+   }
+  },
+  "stats": {
+   "after/all": {
+    "action": 120,
+    "actor": 119,
+    "attach": 96,
+    "case": 100,
+    "changed": 22,
+    "core": 106,
+    "count": 120,
+    "determiner": 100,
+    "home": 120,
+    "home_case": 120,
+    "joint": 106,
+    "locdet": 120,
+    "n": 120,
+    "object": 120,
+    "one_subject": 115,
+    "park": 25,
+    "past": 120,
+    "polarity": 120,
+    "rel_actor": 120,
+    "relative": 119,
+    "report": 112,
+    "scope": 114,
+    "subjdet": 120,
+    "time": 120,
+    "time_bare": 120,
+    "word": 115,
+    "work_in": 120,
+    "workplace": 119
+   },
+   "after/early": {
+    "action": 20,
+    "actor": 20,
+    "attach": 19,
+    "case": 20,
+    "changed": 0,
+    "core": 17,
+    "count": 20,
+    "determiner": 20,
+    "home": 20,
+    "home_case": 20,
+    "joint": 17,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 19,
+    "park": 5,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 19,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 20,
+    "word": 19,
+    "work_in": 20,
+    "workplace": 20
+   },
+   "after/forced_early": {
+    "action": 20,
+    "actor": 20,
+    "attach": 17,
+    "case": 20,
+    "changed": 14,
+    "core": 15,
+    "count": 20,
+    "determiner": 20,
+    "home": 20,
+    "home_case": 20,
+    "joint": 15,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 17,
+    "park": 5,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 17,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 20,
+    "word": 17,
+    "work_in": 20,
+    "workplace": 20
+   },
+   "after/late": {
+    "action": 20,
+    "actor": 20,
+    "attach": 20,
+    "case": 20,
+    "changed": 8,
+    "core": 18,
+    "count": 20,
+    "determiner": 20,
+    "home": 20,
+    "home_case": 20,
+    "joint": 18,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 20,
+    "park": 5,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 20,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 20,
+    "word": 20,
+    "work_in": 20,
+    "workplace": 20
+   },
+   "after/no_place": {
+    "action": 20,
+    "actor": 19,
+    "changed": 0,
+    "core": 18,
+    "count": 20,
+    "home": 20,
+    "home_case": 20,
+    "joint": 18,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 19,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 19,
+    "report": 18,
+    "scope": 20,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 20,
+    "word": 19,
+    "work_in": 20,
+    "workplace": 19
+   },
+   "after/simple_early": {
+    "action": 20,
+    "actor": 20,
+    "attach": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "count": 20,
+    "determiner": 20,
+    "home": 20,
+    "home_case": 20,
+    "joint": 20,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 20,
+    "park": 5,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 20,
+    "report": 20,
+    "scope": 20,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 20,
+    "word": 20,
+    "work_in": 20,
+    "workplace": 20
+   },
+   "after/simple_late": {
+    "action": 20,
+    "actor": 20,
+    "attach": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 18,
+    "count": 20,
+    "determiner": 20,
+    "home": 20,
+    "home_case": 20,
+    "joint": 18,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 20,
+    "park": 5,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 20,
+    "report": 20,
+    "scope": 18,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 20,
+    "word": 20,
+    "work_in": 20,
+    "workplace": 20
+   },
+   "before/all": {
+    "action": 120,
+    "actor": 119,
+    "attach": 90,
+    "case": 100,
+    "changed": 22,
+    "core": 87,
+    "count": 120,
+    "determiner": 95,
+    "home": 120,
+    "home_case": 106,
+    "joint": 87,
+    "locdet": 120,
+    "n": 120,
+    "object": 120,
+    "one_subject": 115,
+    "park": 25,
+    "past": 120,
+    "polarity": 120,
+    "rel_actor": 120,
+    "relative": 119,
+    "report": 112,
+    "scope": 108,
+    "subjdet": 120,
+    "time": 120,
+    "time_bare": 98,
+    "word": 98,
+    "work_in": 120,
+    "workplace": 119
+   },
+   "before/early": {
+    "action": 20,
+    "actor": 20,
+    "attach": 19,
+    "case": 20,
+    "changed": 0,
+    "core": 17,
+    "count": 20,
+    "determiner": 20,
+    "home": 20,
+    "home_case": 20,
+    "joint": 17,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 19,
+    "park": 5,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 19,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 20,
+    "word": 19,
+    "work_in": 20,
+    "workplace": 20
+   },
+   "before/forced_early": {
+    "action": 20,
+    "actor": 20,
+    "attach": 17,
+    "case": 20,
+    "changed": 14,
+    "core": 3,
+    "count": 20,
+    "determiner": 20,
+    "home": 20,
+    "home_case": 6,
+    "joint": 3,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 17,
+    "park": 5,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 17,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 6,
+    "word": 5,
+    "work_in": 20,
+    "workplace": 20
+   },
+   "before/late": {
+    "action": 20,
+    "actor": 20,
+    "attach": 14,
+    "case": 20,
+    "changed": 8,
+    "core": 11,
+    "count": 20,
+    "determiner": 15,
+    "home": 20,
+    "home_case": 20,
+    "joint": 11,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 20,
+    "park": 5,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 20,
+    "report": 18,
+    "scope": 14,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 12,
+    "word": 15,
+    "work_in": 20,
+    "workplace": 20
+   },
+   "before/no_place": {
+    "action": 20,
+    "actor": 19,
+    "changed": 0,
+    "core": 18,
+    "count": 20,
+    "home": 20,
+    "home_case": 20,
+    "joint": 18,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 19,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 19,
+    "report": 18,
+    "scope": 20,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 20,
+    "word": 19,
+    "work_in": 20,
+    "workplace": 19
+   },
+   "before/simple_early": {
+    "action": 20,
+    "actor": 20,
+    "attach": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "count": 20,
+    "determiner": 20,
+    "home": 20,
+    "home_case": 20,
+    "joint": 20,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 20,
+    "park": 5,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 20,
+    "report": 20,
+    "scope": 20,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 20,
+    "word": 20,
+    "work_in": 20,
+    "workplace": 20
+   },
+   "before/simple_late": {
+    "action": 20,
+    "actor": 20,
+    "attach": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 18,
+    "count": 20,
+    "determiner": 20,
+    "home": 20,
+    "home_case": 20,
+    "joint": 18,
+    "locdet": 20,
+    "n": 20,
+    "object": 20,
+    "one_subject": 20,
+    "park": 5,
+    "past": 20,
+    "polarity": 20,
+    "rel_actor": 20,
+    "relative": 20,
+    "report": 20,
+    "scope": 18,
+    "subjdet": 20,
+    "time": 20,
+    "time_bare": 20,
+    "word": 20,
+    "work_in": 20,
+    "workplace": 20
+   }
+  }
+ },
+ "636": {
+  "diff": {
+   "core": {
+    "down": 0,
+    "up": 1
+   },
+   "joint": {
+    "down": 0,
+    "up": 1
+   },
+   "word": {
+    "down": 0,
+    "up": 1
+   }
+  },
+  "run": {
+   "calls": {
+    "control": 6,
+    "infer": 4,
+    "language": 4,
+    "probe": 61,
+    "reader": 59,
+    "writer": 1
+   },
+   "exposure": 0,
+   "plan_SHA": "4161c1aeae9e84b5dfa6f528236a4ee5fd45597bf4d99b9e8d3943434e619318",
+   "route_sha": "d0a7665f36bf8ba6a7c02adb637e488f6acb86e2eefbbf05212547e068c77b82",
+   "seconds": 10.81015920639038,
+   "updates": 0
+  },
+  "stats": {
+   "after/all": {
+    "action": 120,
+    "actor": 120,
+    "actor_det": 120,
+    "bare_date": 115,
+    "case": 115,
+    "changed": 1,
+    "core": 115,
+    "day": 120,
+    "item": 120,
+    "joint": 115,
+    "loc_det": 115,
+    "marker": 120,
+    "n": 120,
+    "neg": 120,
+    "number": 120,
+    "past": 120,
+    "place": 115,
+    "relative": 120,
+    "report": 120,
+    "sitecase": 120,
+    "sitedet": 120,
+    "who": 120,
+    "word": 120,
+    "workplace": 120
+   },
+   "after/bare": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "day": 20,
+    "item": 20,
+    "joint": 20,
+    "loc_det": 20,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 20,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "after/double": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "day": 20,
+    "item": 20,
+    "joint": 20,
+    "loc_det": 20,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 20,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "after/past": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 15,
+    "case": 15,
+    "changed": 1,
+    "core": 15,
+    "day": 20,
+    "item": 20,
+    "joint": 15,
+    "loc_det": 15,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 15,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "after/present": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "day": 20,
+    "item": 20,
+    "joint": 20,
+    "loc_det": 20,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 20,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "after/since": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "day": 20,
+    "item": 20,
+    "joint": 20,
+    "loc_det": 20,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 20,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "after/until": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "day": 20,
+    "item": 20,
+    "joint": 20,
+    "loc_det": 20,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 20,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "before/all": {
+    "action": 120,
+    "actor": 120,
+    "actor_det": 120,
+    "bare_date": 114,
+    "case": 114,
+    "changed": 1,
+    "core": 114,
+    "day": 120,
+    "item": 120,
+    "joint": 114,
+    "loc_det": 114,
+    "marker": 120,
+    "n": 120,
+    "neg": 120,
+    "number": 120,
+    "past": 120,
+    "place": 114,
+    "relative": 120,
+    "report": 120,
+    "sitecase": 120,
+    "sitedet": 120,
+    "who": 120,
+    "word": 119,
+    "workplace": 120
+   },
+   "before/bare": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "day": 20,
+    "item": 20,
+    "joint": 20,
+    "loc_det": 20,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 20,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "before/double": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "day": 20,
+    "item": 20,
+    "joint": 20,
+    "loc_det": 20,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 20,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "before/past": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 14,
+    "case": 14,
+    "changed": 1,
+    "core": 14,
+    "day": 20,
+    "item": 20,
+    "joint": 14,
+    "loc_det": 14,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 14,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 19,
+    "workplace": 20
+   },
+   "before/present": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "day": 20,
+    "item": 20,
+    "joint": 20,
+    "loc_det": 20,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 20,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "before/since": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "day": 20,
+    "item": 20,
+    "joint": 20,
+    "loc_det": 20,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 20,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   },
+   "before/until": {
+    "action": 20,
+    "actor": 20,
+    "actor_det": 20,
+    "bare_date": 20,
+    "case": 20,
+    "changed": 0,
+    "core": 20,
+    "day": 20,
+    "item": 20,
+    "joint": 20,
+    "loc_det": 20,
+    "marker": 20,
+    "n": 20,
+    "neg": 20,
+    "number": 20,
+    "past": 20,
+    "place": 20,
+    "relative": 20,
+    "report": 20,
+    "sitecase": 20,
+    "sitedet": 20,
+    "who": 20,
+    "word": 20,
+    "workplace": 20
+   }
+  }
+ },
+ "637": {
+  "stats": {
+   "all": {
+    "both": 493,
+    "different": 1,
+    "empty": 13,
+    "n": 1929,
+    "order": 670,
+    "pass_text": 803,
+    "structure": 116,
+    "unread": 326
+   },
+   "errors": {
+    "both": 0,
+    "n": 917,
+    "order": 435,
+    "pass_text": 272,
+    "structure": 92,
+    "unread": 118
+   },
+   "linked": {
+    "both": 493,
+    "n": 677,
+    "order": 147,
+    "pass_text": 493,
+    "structure": 4,
+    "unread": 33
+   },
+   "long": {
+    "both": 0,
+    "n": 199,
+    "order": 84,
+    "pass_text": 12,
+    "structure": 43,
+    "unread": 60
+   },
+   "partial": {
+    "both": 0,
+    "different": 1,
+    "empty": 13,
+    "n": 335,
+    "order": 88,
+    "pass_text": 38,
+    "structure": 20,
+    "unread": 175
+   },
+   "tag_intervention": {
+    "gain": 3,
+    "gold": 495,
+    "loss": 1,
+    "n": 644,
+    "orig": 493,
+    "same_tags_miss": 126,
+    "tag_errors": 92,
+    "tie": 45,
+    "tie_miss": 33
+   }
+  },
+  "ties": {
+   "advmod": 20,
+   "amod": 14,
+   "aux": 3,
+   "case": 1,
+   "conj": 4,
+   "cop": 1
+  }
+ },
+ "638": {
+  "ci": {
+   "alljoint": [
+    1.0665023358423604,
+    2.309289042964309
+   ],
+   "allword": [
+    2.753716788563709,
+    4.83702227699364
+   ],
+   "tiejoint": [
+    -0.05482606591946386,
+    0.4058044581770028
+   ],
+   "tieword": [
+    0.1095890410958904,
+    1.134620103028861
+   ]
+  },
+  "stats": {
+   "all/long": {
+    "down": 0,
+    "edits": 73,
+    "joint": 0,
+    "joint_down": 0,
+    "joint_up": 0,
+    "n": 199,
+    "up": 4,
+    "word": 16
+   },
+   "all/short": {
+    "down": 9,
+    "edits": 229,
+    "joint": 525,
+    "joint_down": 2,
+    "joint_up": 34,
+    "n": 1730,
+    "up": 77,
+    "word": 859
+   },
+   "all/total": {
+    "down": 9,
+    "edits": 302,
+    "joint": 525,
+    "joint_down": 2,
+    "joint_up": 34,
+    "n": 1929,
+    "up": 81,
+    "word": 875
+   },
+   "off/long": {
+    "down": 0,
+    "edits": 0,
+    "joint": 0,
+    "joint_down": 0,
+    "joint_up": 0,
+    "n": 199,
+    "up": 0,
+    "word": 12
+   },
+   "off/short": {
+    "down": 0,
+    "edits": 0,
+    "joint": 493,
+    "joint_down": 0,
+    "joint_up": 0,
+    "n": 1730,
+    "up": 0,
+    "word": 791
+   },
+   "off/total": {
+    "down": 0,
+    "edits": 0,
+    "joint": 493,
+    "joint_down": 0,
+    "joint_up": 0,
+    "n": 1929,
+    "up": 0,
+    "word": 803
+   },
+   "tie/long": {
+    "down": 0,
+    "edits": 25,
+    "joint": 0,
+    "joint_down": 0,
+    "joint_up": 0,
+    "n": 199,
+    "up": 1,
+    "word": 13
+   },
+   "tie/short": {
+    "down": 3,
+    "edits": 46,
+    "joint": 496,
+    "joint_down": 1,
+    "joint_up": 4,
+    "n": 1730,
+    "up": 13,
+    "word": 801
+   },
+   "tie/total": {
+    "down": 3,
+    "edits": 71,
+    "joint": 496,
+    "joint_down": 1,
+    "joint_up": 4,
+    "n": 1929,
+    "up": 14,
+    "word": 814
+   }
+  }
+ },
+ "639": {
+  "ci": [
+   [
+    0.07656019835192883,
+    3.7663625360836472
+   ],
+   [
+    0.6865081016110763,
+    5.8920775043366485
+   ]
+  ],
+  "fit": 9659,
+  "seen": 100,
+  "stats": {
+   "all/any": {
+    "gain": 131,
+    "hit": 1115,
+    "loss": 17,
+    "n": 2399
+   },
+   "all/long": {
+    "gain": 16,
+    "hit": 52,
+    "loss": 1,
+    "n": 417
+   },
+   "all/short": {
+    "gain": 115,
+    "hit": 1063,
+    "loss": 16,
+    "n": 1982
+   },
+   "off/any": {
+    "gain": 0,
+    "hit": 1001,
+    "loss": 0,
+    "n": 2399
+   },
+   "off/long": {
+    "gain": 0,
+    "hit": 37,
+    "loss": 0,
+    "n": 417
+   },
+   "off/short": {
+    "gain": 0,
+    "hit": 964,
+    "loss": 0,
+    "n": 1982
+   },
+   "tie/any": {
+    "gain": 12,
+    "hit": 1010,
+    "loss": 3,
+    "n": 2399
+   },
+   "tie/long": {
+    "gain": 1,
+    "hit": 38,
+    "loss": 0,
+    "n": 417
+   },
+   "tie/short": {
+    "gain": 11,
+    "hit": 972,
+    "loss": 3,
+    "n": 1982
+   }
+  },
+  "test": 2885,
+  "uncovered": 386
+ },
+ "640": {
+  "counts": {
+   "*": {
+    "after": 17339,
+    "before": 17334,
+    "changed": 14,
+    "down": 4,
+    "n": 21478,
+    "up": 9
+   },
+   "acl": {
+    "after": 92,
+    "before": 92,
+    "changed": 0,
+    "down": 0,
+    "n": 163,
+    "up": 0
+   },
+   "acl:relcl": {
+    "after": 126,
+    "before": 126,
+    "changed": 0,
+    "down": 0,
+    "n": 215,
+    "up": 0
+   },
+   "advcl": {
+    "after": 197,
+    "before": 197,
+    "changed": 0,
+    "down": 0,
+    "n": 370,
+    "up": 0
+   },
+   "advmod": {
+    "after": 858,
+    "before": 858,
+    "changed": 0,
+    "down": 0,
+    "n": 1141,
+    "up": 0
+   },
+   "allrows": {
+    "down": 0,
+    "full": 677,
+    "full2": 679,
+    "joint": 525,
+    "joint2": 526,
+    "n": 1929,
+    "up": 1,
+    "words": 875,
+    "words2": 875
+   },
+   "amod": {
+    "after": 1104,
+    "before": 1104,
+    "changed": 0,
+    "down": 0,
+    "n": 1310,
+    "up": 0
+   },
+   "appos": {
+    "after": 71,
+    "before": 71,
+    "changed": 0,
+    "down": 0,
+    "n": 152,
+    "up": 0
+   },
+   "aux": {
+    "after": 681,
+    "before": 681,
+    "changed": 0,
+    "down": 0,
+    "n": 725,
+    "up": 0
+   },
+   "aux:pass": {
+    "after": 136,
+    "before": 136,
+    "changed": 0,
+    "down": 0,
+    "n": 159,
+    "up": 0
+   },
+   "case": {
+    "after": 1781,
+    "before": 1781,
+    "changed": 0,
+    "down": 0,
+    "n": 1971,
+    "up": 0
+   },
+   "cc": {
+    "after": 654,
+    "before": 654,
+    "changed": 0,
+    "down": 0,
+    "n": 761,
+    "up": 0
+   },
+   "ccomp": {
+    "after": 140,
+    "before": 140,
+    "changed": 0,
+    "down": 0,
+    "n": 197,
+    "up": 0
+   },
+   "compound": {
+    "after": 643,
+    "before": 643,
+    "changed": 0,
+    "down": 0,
+    "n": 863,
+    "up": 0
+   },
+   "compound:prt": {
+    "after": 53,
+    "before": 53,
+    "changed": 0,
+    "down": 0,
+    "n": 73,
+    "up": 0
+   },
+   "conj": {
+    "after": 624,
+    "before": 624,
+    "changed": 0,
+    "down": 0,
+    "n": 903,
+    "up": 0
+   },
+   "cop": {
+    "after": 513,
+    "before": 513,
+    "changed": 0,
+    "down": 0,
+    "n": 595,
+    "up": 0
+   },
+   "csubj": {
+    "after": 15,
+    "before": 15,
+    "changed": 0,
+    "down": 0,
+    "n": 36,
+    "up": 0
+   },
+   "dep": {
+    "after": 0,
+    "before": 0,
+    "changed": 0,
+    "down": 0,
+    "n": 2,
+    "up": 0
+   },
+   "det": {
+    "after": 1716,
+    "before": 1716,
+    "changed": 0,
+    "down": 0,
+    "n": 1823,
+    "up": 0
+   },
+   "discourse": {
+    "after": 60,
+    "before": 60,
+    "changed": 0,
+    "down": 0,
+    "n": 109,
+    "up": 0
+   },
+   "dislocated": {
+    "after": 0,
+    "before": 0,
+    "changed": 0,
+    "down": 0,
+    "n": 1,
+    "up": 0
+   },
+   "expl": {
+    "after": 63,
+    "before": 63,
+    "changed": 0,
+    "down": 0,
+    "n": 86,
+    "up": 0
+   },
+   "fixed": {
+    "after": 37,
+    "before": 37,
+    "changed": 0,
+    "down": 0,
+    "n": 57,
+    "up": 0
+   },
+   "flat": {
+    "after": 163,
+    "before": 163,
+    "changed": 0,
+    "down": 0,
+    "n": 261,
+    "up": 0
+   },
+   "goeswith": {
+    "after": 5,
+    "before": 5,
+    "changed": 0,
+    "down": 0,
+    "n": 26,
+    "up": 0
+   },
+   "iobj": {
+    "after": 40,
+    "before": 40,
+    "changed": 0,
+    "down": 0,
+    "n": 74,
+    "up": 0
+   },
+   "list": {
+    "after": 35,
+    "before": 35,
+    "changed": 0,
+    "down": 0,
+    "n": 95,
+    "up": 0
+   },
+   "longrows": {
+    "down": 0,
+    "full": 1,
+    "full2": 1,
+    "joint": 0,
+    "joint2": 0,
+    "n": 199,
+    "up": 0,
+    "words": 16,
+    "words2": 16
+   },
+   "mark": {
+    "after": 653,
+    "before": 653,
+    "changed": 0,
+    "down": 0,
+    "n": 750,
+    "up": 0
+   },
+   "neg": {
+    "after": 167,
+    "before": 167,
+    "changed": 0,
+    "down": 0,
+    "n": 185,
+    "up": 0
+   },
+   "nmod": {
+    "after": 569,
+    "before": 569,
+    "changed": 0,
+    "down": 0,
+    "n": 822,
+    "up": 0
+   },
+   "nmod:poss": {
+    "after": 337,
+    "before": 337,
+    "changed": 0,
+    "down": 0,
+    "n": 373,
+    "up": 0
+   },
+   "nmod:unmarked": {
+    "after": 64,
+    "before": 64,
+    "changed": 0,
+    "down": 0,
+    "n": 114,
+    "up": 0
+   },
+   "nsubj": {
+    "after": 1687,
+    "before": 1691,
+    "changed": 5,
+    "down": 4,
+    "n": 1930,
+    "up": 0
+   },
+   "nsubj:pass": {
+    "after": 116,
+    "before": 107,
+    "changed": 9,
+    "down": 0,
+    "n": 151,
+    "up": 9
+   },
+   "nummod": {
+    "after": 110,
+    "before": 110,
+    "changed": 0,
+    "down": 0,
+    "n": 126,
+    "up": 0
+   },
+   "obj": {
+    "after": 1005,
+    "before": 1005,
+    "changed": 0,
+    "down": 0,
+    "n": 1185,
+    "up": 0
+   },
+   "obl": {
+    "after": 713,
+    "before": 713,
+    "changed": 0,
+    "down": 0,
+    "n": 995,
+    "up": 0
+   },
+   "obl:agent": {
+    "after": 6,
+    "before": 6,
+    "changed": 0,
+    "down": 0,
+    "n": 28,
+    "up": 0
+   },
+   "obl:unmarked": {
+    "after": 37,
+    "before": 37,
+    "changed": 0,
+    "down": 0,
+    "n": 109,
+    "up": 0
+   },
+   "orphan": {
+    "after": 0,
+    "before": 0,
+    "changed": 0,
+    "down": 0,
+    "n": 2,
+    "up": 0
+   },
+   "parataxis": {
+    "after": 83,
+    "before": 83,
+    "changed": 0,
+    "down": 0,
+    "n": 241,
+    "up": 0
+   },
+   "reparandum": {
+    "after": 0,
+    "before": 0,
+    "changed": 0,
+    "down": 0,
+    "n": 9,
+    "up": 0
+   },
+   "root": {
+    "after": 1680,
+    "before": 1680,
+    "changed": 0,
+    "down": 0,
+    "n": 1894,
+    "up": 0
+   },
+   "shortrows": {
+    "down": 0,
+    "full": 676,
+    "full2": 678,
+    "joint": 525,
+    "joint2": 526,
+    "n": 1730,
+    "up": 1,
+    "words": 859,
+    "words2": 859
+   },
+   "vocative": {
+    "after": 9,
+    "before": 9,
+    "changed": 0,
+    "down": 0,
+    "n": 23,
+    "up": 0
+   },
+   "xcomp": {
+    "after": 296,
+    "before": 296,
+    "changed": 0,
+    "down": 0,
+    "n": 373,
+    "up": 0
+   }
+  },
+  "neg_error_rank_le3": 15,
+  "train": {
+   "nsubj": 9,
+   "nsubj:pass": 1144
+  }
+ },
+ "641": {
+  "run": {
+   "calls": {
+    "control": 6,
+    "infer": 4,
+    "language": 2,
+    "probe": 61,
+    "reader": 59,
+    "writer": 1
+   },
+   "exposure": 0,
+   "plan_SHA": "8d41a69a6baa373c395809ce6af01deb25e98e2192cc8f4685e615f8b8759333",
+   "route_sha": "d0a7665f36bf8ba6a7c02adb637e488f6acb86e2eefbbf05212547e068c77b82",
+   "seconds": 11.158777713775635,
+   "updates": 0
+  },
+  "stats": {
+   "all/active": {
+    "joint": 3,
+    "n": 20,
+    "slots": 3,
+    "word": 19
+   },
+   "all/inner": {
+    "joint": 19,
+    "n": 20,
+    "slots": 19,
+    "word": 20
+   },
+   "all/intent_first": {
+    "joint": 0,
+    "n": 20,
+    "slots": 14,
+    "word": 0
+   },
+   "all/not_first": {
+    "joint": 15,
+    "n": 20,
+    "slots": 15,
+    "word": 17
+   },
+   "all/outer": {
+    "joint": 19,
+    "n": 20,
+    "slots": 19,
+    "word": 19
+   },
+   "all/passive": {
+    "joint": 15,
+    "n": 20,
+    "slots": 15,
+    "word": 15
+   },
+   "focus": {
+    "all_both": 0,
+    "all_equal": 20,
+    "all_joint": 0,
+    "both_slots": 14,
+    "equal_words": 20,
+    "graph_equal": 17,
+    "n": 20,
+    "off_both": 0,
+    "off_equal": 20,
+    "off_joint": 0,
+    "packet_equal": 17,
+    "without_KC_equal": 17
+   },
+   "off/active": {
+    "joint": 3,
+    "n": 20,
+    "slots": 3,
+    "word": 19
+   },
+   "off/inner": {
+    "joint": 19,
+    "n": 20,
+    "slots": 19,
+    "word": 20
+   },
+   "off/intent_first": {
+    "joint": 0,
+    "n": 20,
+    "slots": 14,
+    "word": 0
+   },
+   "off/not_first": {
+    "joint": 15,
+    "n": 20,
+    "slots": 15,
+    "word": 17
+   },
+   "off/outer": {
+    "joint": 19,
+    "n": 20,
+    "slots": 19,
+    "word": 19
+   },
+   "off/passive": {
+    "joint": 15,
+    "n": 20,
+    "slots": 15,
+    "word": 15
+   },
+   "scope": {
+    "all_both": 19,
+    "all_equal": 0,
+    "all_joint": 19,
+    "both_slots": 19,
+    "equal_words": 0,
+    "graph_equal": 0,
+    "n": 20,
+    "off_both": 19,
+    "off_equal": 0,
+    "off_joint": 19,
+    "packet_equal": 0,
+    "without_KC_equal": 0
+   },
+   "voice": {
+    "all_both": 14,
+    "all_equal": 0,
+    "all_joint": 3,
+    "both_slots": 3,
+    "equal_words": 0,
+    "graph_equal": 0,
+    "n": 20,
+    "off_both": 14,
+    "off_equal": 0,
+    "off_joint": 3,
+    "packet_equal": 0,
+    "without_KC_equal": 0
+   }
+  }
+ },
+ "642": {
+  "run": {
+   "calls": {
+    "control": 6,
+    "infer": 4,
+    "language": 2,
+    "probe": 61,
+    "reader": 59,
+    "writer": 1
+   },
+   "exposure": 0,
+   "plan_SHA": "08da8dda81536406f26ec26ca7b29e2e5cd503fc74220a3dcd8a22605bce4026",
+   "route_sha": "d0a7665f36bf8ba6a7c02adb637e488f6acb86e2eefbbf05212547e068c77b82",
+   "seconds": 10.818950414657593,
+   "updates": 0
+  },
+  "stats": {
+   "controls": {
+    "active": 0,
+    "changed": 0,
+    "edges": 79,
+    "flip": 80,
+    "joint": 79,
+    "n": 80,
+    "off": 80,
+    "on": 80,
+    "op_ok": 80
+   },
+   "deliberately": {
+    "active": 10,
+    "changed": 5,
+    "edges": 10,
+    "flip": 0,
+    "joint": 10,
+    "n": 10,
+    "off": 5,
+    "on": 10,
+    "op_ok": 10
+   },
+   "focus": {
+    "active": 39,
+    "changed": 19,
+    "edges": 38,
+    "flip": 0,
+    "joint": 38,
+    "n": 40,
+    "off": 20,
+    "on": 39,
+    "op_ok": 39
+   },
+   "intentionally": {
+    "active": 10,
+    "changed": 5,
+    "edges": 9,
+    "flip": 0,
+    "joint": 9,
+    "n": 10,
+    "off": 5,
+    "on": 10,
+    "op_ok": 10
+   },
+   "knowingly": {
+    "active": 9,
+    "changed": 4,
+    "edges": 9,
+    "flip": 0,
+    "joint": 9,
+    "n": 10,
+    "off": 5,
+    "on": 9,
+    "op_ok": 9
+   },
+   "lower": {
+    "active": 0,
+    "changed": 0,
+    "edges": 20,
+    "flip": 20,
+    "joint": 20,
+    "n": 20,
+    "off": 20,
+    "on": 20,
+    "op_ok": 20
+   },
+   "narrow": {
+    "active": 20,
+    "changed": 0,
+    "edges": 19,
+    "flip": 0,
+    "joint": 19,
+    "n": 20,
+    "off": 20,
+    "on": 20,
+    "op_ok": 20
+   },
+   "neg": {
+    "active": 0,
+    "changed": 0,
+    "edges": 20,
+    "flip": 20,
+    "joint": 20,
+    "n": 20,
+    "off": 20,
+    "on": 20,
+    "op_ok": 20
+   },
+   "pairs": {
+    "both_flip": 0,
+    "both_off": 0,
+    "both_on": 19,
+    "different": 20,
+    "flipped_to_other": 19,
+    "joint": 18,
+    "n": 20,
+    "packet_after": 0,
+    "packet_before": 18
+   },
+   "plain": {
+    "active": 0,
+    "changed": 0,
+    "edges": 19,
+    "flip": 20,
+    "joint": 19,
+    "n": 20,
+    "off": 20,
+    "on": 20,
+    "op_ok": 20
+   },
+   "purposely": {
+    "active": 10,
+    "changed": 5,
+    "edges": 10,
+    "flip": 0,
+    "joint": 10,
+    "n": 10,
+    "off": 5,
+    "on": 10,
+    "op_ok": 10
+   },
+   "upper": {
+    "active": 0,
+    "changed": 0,
+    "edges": 20,
+    "flip": 20,
+    "joint": 20,
+    "n": 20,
+    "off": 20,
+    "on": 20,
+    "op_ok": 20
+   },
+   "wide": {
+    "active": 19,
+    "changed": 19,
+    "edges": 19,
+    "flip": 0,
+    "joint": 19,
+    "n": 20,
+    "off": 0,
+    "on": 19,
+    "op_ok": 19
+   }
+  }
+ },
+ "643": {
+  "counts": {
+   "EWT/next": {
+    "iobj": 41,
+    "obj": 244
+   },
+   "EWT/proper": {
+    "iobj": 58,
+    "obj": 476
+   },
+   "active_patient": {
+    "advmod": 1,
+    "compound:prt": 1,
+    "iobj": 13,
+    "obj": 3,
+    "other": 2
+   },
+   "more/next": {
+    "iobj": 196
+   },
+   "more/proper": {
+    "iobj": 196
+   }
+  },
+  "stats": {
+   "control/iobj/all": {
+    "iobj": 39,
+    "n": 74,
+    "obj": 30,
+    "same": 39
+   },
+   "control/iobj/prop": {
+    "iobj": 1,
+    "n": 7,
+    "obj": 5,
+    "same": 1
+   },
+   "control/obj/all": {
+    "iobj": 13,
+    "n": 1185,
+    "obj": 1041,
+    "same": 1008
+   },
+   "control/obj/prop": {
+    "iobj": 0,
+    "n": 69,
+    "obj": 55,
+    "same": 52
+   },
+   "old/iobj/all": {
+    "iobj": 38,
+    "n": 74,
+    "obj": 30,
+    "same": 38
+   },
+   "old/iobj/prop": {
+    "iobj": 0,
+    "n": 7,
+    "obj": 5,
+    "same": 0
+   },
+   "old/obj/all": {
+    "iobj": 15,
+    "n": 1185,
+    "obj": 1005,
+    "same": 959
+   },
+   "old/obj/prop": {
+    "iobj": 0,
+    "n": 69,
+    "obj": 46,
+    "same": 43
+   },
+   "treated/iobj/all": {
+    "iobj": 40,
+    "n": 74,
+    "obj": 30,
+    "same": 40
+   },
+   "treated/iobj/prop": {
+    "iobj": 1,
+    "n": 7,
+    "obj": 5,
+    "same": 1
+   },
+   "treated/obj/all": {
+    "iobj": 19,
+    "n": 1185,
+    "obj": 1037,
+    "same": 1005
+   },
+   "treated/obj/prop": {
+    "iobj": 7,
+    "n": 69,
+    "obj": 48,
+    "same": 46
+   }
+  }
+ },
+ "644": {
+  "roles": {
+   "iobj": 12,
+   "obj": 424
+  },
+  "stats": {
+   "641/active": {
+    "edited": 13,
+    "new_assessed_joint": 15,
+    "new_word": 19,
+    "old_assessed_joint": 3,
+    "old_word": 19
+   },
+   "641/inner": {
+    "edited": 0,
+    "new_word": 20,
+    "old_word": 20
+   },
+   "641/intent_first": {
+    "edited": 1,
+    "new_word": 0,
+    "old_word": 0
+   },
+   "641/not_first": {
+    "edited": 1,
+    "new_word": 17,
+    "old_word": 17
+   },
+   "641/outer": {
+    "edited": 0,
+    "new_word": 19,
+    "old_word": 19
+   },
+   "641/passive": {
+    "edited": 0,
+    "new_word": 15,
+    "old_word": 15
+   },
+   "642/lower": {
+    "edited": 0,
+    "new_word": 20,
+    "old_word": 20
+   },
+   "642/narrow": {
+    "edited": 1,
+    "new_assessed_joint": 14,
+    "new_word": 14,
+    "old_assessed_joint": 13,
+    "old_word": 14
+   },
+   "642/neg": {
+    "edited": 0,
+    "new_word": 20,
+    "old_word": 20
+   },
+   "642/plain": {
+    "edited": 0,
+    "new_word": 14,
+    "old_word": 14
+   },
+   "642/upper": {
+    "edited": 0,
+    "new_word": 20,
+    "old_word": 20
+   },
+   "642/wide": {
+    "edited": 0,
+    "new_assessed_joint": 13,
+    "new_word": 13,
+    "old_assessed_joint": 13,
+    "old_word": 13
+   },
+   "fresh": {
+    "changes": 0
+   },
+   "legacy": {
+    "changes": 0
+   },
+   "long": {
+    "after": 4852,
+    "before": 4851,
+    "edit": 1,
+    "n": 199,
+    "new": 16,
+    "new_joint": 0,
+    "old": 16,
+    "old_joint": 0
+   },
+   "short": {
+    "after": 12488,
+    "before": 12483,
+    "edit": 7,
+    "n": 1730,
+    "new": 859,
+    "new_joint": 525,
+    "old": 859,
+    "old_joint": 525
+   },
+   "transfer": {
+    "changes": 0
+   },
+   "web": {
+    "after": 17340,
+    "before": 17334,
+    "edit": 8,
+    "n": 1929,
+    "new": 875,
+    "new_joint": 525,
+    "old": 875,
+    "old_joint": 525
+   }
+  }
+ },
+ "645": {
+  "stats": {
+   "641/active": {
+    "assessed_joint": 15,
+    "new": 19,
+    "ref": 19,
+    "rows": 20
+   },
+   "641/inner": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20
+   },
+   "641/intent_first": {
+    "new": 0,
+    "ref": 0,
+    "rows": 20
+   },
+   "641/not_first": {
+    "new": 17,
+    "ref": 17,
+    "rows": 20
+   },
+   "641/outer": {
+    "new": 19,
+    "ref": 19,
+    "rows": 20
+   },
+   "641/passive": {
+    "new": 15,
+    "ref": 15,
+    "rows": 20
+   },
+   "642/lower": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20
+   },
+   "642/narrow": {
+    "assessed_joint": 20,
+    "new": 20,
+    "ref": 14,
+    "rows": 20
+   },
+   "642/neg": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20
+   },
+   "642/plain": {
+    "new": 20,
+    "ref": 14,
+    "rows": 20
+   },
+   "642/upper": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20
+   },
+   "642/wide": {
+    "assessed_joint": 19,
+    "new": 19,
+    "ref": 13,
+    "rows": 20
+   },
+   "long": {
+    "after_edit_joint": 0,
+    "changed": 9,
+    "gain": 0,
+    "joint": 0,
+    "n": 199,
+    "now": 16,
+    "oldjoint": 0,
+    "prior": 16,
+    "regress": 0
+   },
+   "short": {
+    "after_edit_joint": 517,
+    "changed": 30,
+    "gain": 0,
+    "joint": 517,
+    "n": 1730,
+    "now": 847,
+    "oldjoint": 525,
+    "prior": 859,
+    "regress": 12
+   },
+   "web": {
+    "after_edit_joint": 517,
+    "changed": 39,
+    "gain": 0,
+    "joint": 517,
+    "n": 1929,
+    "now": 863,
+    "oldjoint": 525,
+    "prior": 875,
+    "regress": 12
+   }
+  }
+ },
+ "646": {
+  "stats": {
+   "641/active": {
+    "assessed_joint": 15,
+    "new": 19,
+    "ref": 19,
+    "rows": 20
+   },
+   "641/inner": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20
+   },
+   "641/intent_first": {
+    "new": 0,
+    "ref": 0,
+    "rows": 20
+   },
+   "641/not_first": {
+    "new": 17,
+    "ref": 17,
+    "rows": 20
+   },
+   "641/outer": {
+    "new": 19,
+    "ref": 19,
+    "rows": 20
+   },
+   "641/passive": {
+    "new": 15,
+    "ref": 15,
+    "rows": 20
+   },
+   "642/all": {
+    "edited": 0,
+    "hit": 113,
+    "n": 120
+   },
+   "642/lower": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20
+   },
+   "642/narrow": {
+    "assessed_joint": 20,
+    "new": 20,
+    "ref": 20,
+    "rows": 20
+   },
+   "642/neg": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20
+   },
+   "642/plain": {
+    "new": 14,
+    "ref": 14,
+    "rows": 20
+   },
+   "642/upper": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20
+   },
+   "642/wide": {
+    "assessed_joint": 19,
+    "new": 19,
+    "ref": 19,
+    "rows": 20
+   },
+   "long": {
+    "after_edit_joint": 0,
+    "changed": 0,
+    "gain": 0,
+    "joint": 0,
+    "n": 199,
+    "now": 16,
+    "oldjoint": 0,
+    "prior": 16,
+    "regress": 0
+   },
+   "short": {
+    "after_edit_joint": 525,
+    "changed": 4,
+    "gain": 0,
+    "joint": 525,
+    "n": 1730,
+    "now": 858,
+    "oldjoint": 525,
+    "prior": 859,
+    "regress": 1
+   },
+   "web": {
+    "after_edit_joint": 525,
+    "changed": 4,
+    "gain": 0,
+    "joint": 525,
+    "n": 1929,
+    "now": 874,
+    "oldjoint": 525,
+    "prior": 875,
+    "regress": 1
+   }
+  }
+ },
+ "647": {
+  "stats": {
+   "641/active": {
+    "assessed_joint": 15,
+    "new": 19,
+    "ref": 19,
+    "rows": 20,
+    "used": 0
+   },
+   "641/inner": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20,
+    "used": 0
+   },
+   "641/intent_first": {
+    "new": 0,
+    "ref": 0,
+    "rows": 20,
+    "used": 0
+   },
+   "641/not_first": {
+    "new": 17,
+    "ref": 17,
+    "rows": 20,
+    "used": 0
+   },
+   "641/outer": {
+    "new": 19,
+    "ref": 19,
+    "rows": 20,
+    "used": 0
+   },
+   "641/passive": {
+    "new": 15,
+    "ref": 15,
+    "rows": 20,
+    "used": 0
+   },
+   "642/lower": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20,
+    "used": 0
+   },
+   "642/narrow": {
+    "assessed_joint": 20,
+    "new": 20,
+    "ref": 14,
+    "rows": 20,
+    "used": 20
+   },
+   "642/neg": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20,
+    "used": 0
+   },
+   "642/plain": {
+    "new": 14,
+    "ref": 14,
+    "rows": 20,
+    "used": 0
+   },
+   "642/upper": {
+    "new": 20,
+    "ref": 20,
+    "rows": 20,
+    "used": 0
+   },
+   "642/wide": {
+    "assessed_joint": 19,
+    "new": 19,
+    "ref": 13,
+    "rows": 20,
+    "used": 19
+   },
+   "long": {
+    "after_edit_joint": 0,
+    "changed": 0,
+    "gain": 0,
+    "joint": 0,
+    "n": 199,
+    "now": 16,
+    "oldjoint": 0,
+    "prior": 16,
+    "regress": 0
+   },
+   "short": {
+    "after_edit_joint": 525,
+    "changed": 1,
+    "gain": 0,
+    "joint": 525,
+    "n": 1730,
+    "now": 859,
+    "oldjoint": 525,
+    "prior": 859,
+    "regress": 0
+   },
+   "web": {
+    "after_edit_joint": 525,
+    "changed": 1,
+    "gain": 0,
+    "joint": 525,
+    "n": 1929,
+    "now": 875,
+    "oldjoint": 525,
+    "prior": 875,
+    "regress": 0,
+    "used": 1
+   }
+  }
+ }
+}

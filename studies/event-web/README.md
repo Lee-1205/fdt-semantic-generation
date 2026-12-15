@@ -59,6 +59,24 @@ Use an existing, permitted local copy of [UD English EWT release r2.17](https://
 
 Structural coverage excludes 13 rows without lexical content. An extra nonlexical slot can pass the position subset check in capacity.py but fail the exact selection screen in the error analysis. This accounts for 227 versus 226.
 
+## Negation scope and argument assignment · V626–647
+
+[Read the Korean study](../../docs/2026-12-15/joint.md) or run
+`python -B studies/event-web/verify_joint.py` from the repository root with Python 3.10+.
+This checks the arithmetic in [joint.json](joint.json), probes a scope reversal
+on a constructed graph and verifies hashes. Local training states and individual
+web sentences are excluded.
+
+On 1,929 previously observed EWT development sentences, complete labelled links
+and normalized output passed together on 466 baseline sentences, 493 with V629
+and 525 after changing the order model. The last setting passed 0 of 199 sentences
+longer than 24 lexical items. A separate, authored contrast test exposed a collision
+between negation and adverb scope. On a second set, a hand-coded three-state
+signal derived from relative order distinguished 20 of 20 pairs. Both outputs
+matched on 19 pairs, and both outputs and the selected roles and operators
+matched on 18. The signal addresses a narrow construction. Further combined
+rules were examined on these same observations.
+
 ## Scope and attribution
 
 The code excerpts supporting the models require PyTorch. The measured training environment used PyTorch 2.10.0 on CPU. The frozen character encoder, prior weights, training checkpoints, native process logs, and unredacted development records stay local. The public check establishes consistency of the aggregate evidence. It cannot re-run the original training or certify a new generalization result. The earlier November diffusion experiments remain separate.
