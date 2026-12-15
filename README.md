@@ -1,10 +1,32 @@
-# FDT: conditional answer-meaning generation
+# FDT · English event representations and semantic generation
+
+**15 December 2026** · [한국어 논문](docs/2026-12-15/paper-ko.md) · [웹 영어 실험과 오류 분석](docs/2026-12-15/web-english.md) · [Code and evidence](studies/event-web/README.md)
+
+Can a decoder preserve who did what to whom when wording and word order change? The December study tests the language interface before further work on answer generation.
+
+| Study | What was measured | Result |
+| --- | --- | ---: |
+| V574 · synthetic English | All 12 fields and canonical output, balanced anchors | 3,565 / 3,968 |
+| V574 · five expressions of each event | All five correct, balanced → contrastive | 35 → 109 / 256 |
+| V598–600 · web English | Six head positions including absent roles, train overlap excluded | 1,195 → 1,481 / 1,929 |
+| V602–603 · web English | Ordered lexical sequence and question flag, six fields → twenty → grouped | 67 → 112 → 128 / 1,929 |
+| V603 · longer web English | Same output check with more than 24 lexical units | 0 / 199 |
+
+The synthetic and web scores use different targets. In the web study, a correct main clause can still lose a second event, time or quantity. The next experiments focus on linked clauses and the vocabulary boundary. Exact copying and diffusion were off throughout this series.
+
+```sh
+python -B studies/event-web/verify.py
+```
+
+---
+
+## November 2026 archive · conditional answer-meaning generation
 
 Research snapshot through **2026-11-14**, including the language codec,
 three-memory interface, conditional latent diffusion, recovery tests, and
 successful and unsuccessful experiment records.
 
-## Research contract
+### November research contract
 
 ```text
 Language X → frozen encoder E → input representation Zx
@@ -14,11 +36,11 @@ Zx + persistent fuzzy prior K_P + contextual fuzzy snapshot K_C
     → committed answer representation → frozen language realizer D → text
 ```
 
-Only Rθ was trained in the latest controlled trials. E, D, existing memory
+Only Rθ was trained in the November controlled trials. E, D, existing memory
 formation/binding, and all codec buffers remained fixed. The target is E(Y),
 not identity reconstruction E(X). Gold answers, answer length and answer
 lookup are absent from source-only inference. Sixteen denoising steps are not
-sixteen logical reasoning steps. The current D is a parallel byte/EOS realizer,
+sixteen logical reasoning steps. That branch’s D is a parallel byte/EOS realizer,
 not the older V7/Diana autoregressive decoder.
 
 ## Current measured outcome
@@ -45,13 +67,13 @@ neither a general LLM nor proof of independent abstract reasoning, memory
 causality, composition, or lossless semantics. Each trial used a fresh optimizer;
 their loss curves must not be merged into one optimizer trajectory.
 
-Latest trials ran on **CPU**, not GPU. All worker/owner processes were confirmed
+November trials ran on **CPU**, not GPU. All worker/owner processes were confirmed
 terminated before independent saved-data analysis. Historical failures and
 limitations are retained rather than hidden behind the latest result.
 
 ## Start here
 
-- [Latest detailed results: seven reports](evidence/v113/README_RESULTS_KR.md)
+- [November results · seven reports](evidence/v113/README_RESULTS_KR.md)
 - [Semantic evaluation](evidence/v113/05_SEMANTIC_EVALUATION_KR.md)
 - [Next research decision](evidence/v113/07_NEXT_RESEARCH_DECISION_KR.md)
 - [V112 analysis](evidence/v112/RESULT_AND_NEXT_KR.md)
@@ -75,14 +97,14 @@ metadata. It is not a new full-size training/evaluation run. Most historical
 workers require local binary checkpoints and caches omitted from this snapshot.
 **Do not restart closed run profiles or treat old plans as current authorization.**
 Historical `README_LOCAL_KR.md` and setup scripts describe earlier experiments;
-this README and the dated V113 reports take precedence for current claims.
+the V113 reports document the November experiments.
 
 ## Contents and exclusions
 
 `src/`, `research/`, `scripts/`, `tests/`, `configs/`, `archive/`, and `legacy/`
 preserve the project implementation and earlier source branches. `docs/history/`
 retains dated research reports; `evidence/v111` through `v113` retain text results
-and historical plans. The private repository has no new open-source license grant.
+and historical plans. The November snapshot includes no new open-source license grant.
 
 Weights, optimizer/scaler/RNG binary states, raw tensor traces, virtual environments,
 credentials, third-party corpora, final holdouts and evaluation registries are
