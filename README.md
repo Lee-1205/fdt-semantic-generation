@@ -11,11 +11,17 @@ Can a decoder preserve who did what to whom when wording and word order change? 
 | V598–600 · web English | Six head positions including absent roles, train overlap excluded | 1,195 → 1,481 / 1,929 |
 | V602–603 · web English | Ordered lexical sequence and question flag, six fields → twenty → grouped | 67 → 112 → 128 / 1,929 |
 | V603 · longer web English | Same output check with more than 24 lexical units | 0 / 199 |
+| V604–610 · web English | Ordered lexical sequence and question flag, variable graph | 460 / 1,929 |
+| V604–610 · web English | Same output plus full coverage and correct initial labeled links | 320 / 1,929 |
+| V604–610 · longer web English | Over 24 lexical units, surface / with initial links | 1 / 199 · 0 / 199 |
 
-The synthetic and web scores use different targets. In the web study, a correct main clause can still lose a second event, time or quantity. The next experiments focus on linked clauses and the vocabulary boundary. Exact copying and diffusion were off throughout this series.
+[한국어 후속 논문 · 어휘, 절 연결, 금액과 의미 보존](docs/2026-12-15/graph.md) · [Aggregate checks](studies/event-web/verify_graph.py)
+
+The synthetic and web scores use different targets. In the web study, a correct main clause can still lose a second event, time or quantity. The latest controlled amount probes preserve numeric values more often than the full clause. Open vocabulary and long-clause binding remain unresolved. Exact copying and diffusion were off throughout this series.
 
 ```sh
 python -B studies/event-web/verify.py
+python -B studies/event-web/verify_graph.py
 ```
 
 ---

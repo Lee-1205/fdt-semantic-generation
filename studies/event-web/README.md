@@ -24,6 +24,18 @@ The second check uses [anonymous group sizes](partition_hist.json) for 1,916 row
 | [phrase_order.py](phrase_order.py) | V603 grouping. Receives slot values, not sentence offsets. |
 | [capacity.py](capacity.py) | Independently computes the structural coverage counts from local TRAIN and DEV CoNLL-U files. |
 
+## Variable graphs and currency interventions · V604–613
+
+[Study and interpretation in Korean](../../docs/2026-12-15/graph.md) · [Counts](graph_counts.json) · [Verifier](verify_graph.py)
+
+Run `python -B studies/event-web/verify_graph.py` from the repository root. It checks the release hashes, anonymous document totals, disjoint error partitions, link counts, financial controls, and tiny exhaustive examples. No network or training files are required. The arrays in `intervals` give the lower and upper 95% paired document bootstrap limits for 604−603, 605−604, 606−605, 608−606 and 608−603. The public checks do not re-score private text or retrain the encoders.
+
+- `web_ed_v604.py`, `graph_ed_v604.py`, `data_ed_v604.py` contain the learned link predictor, unordered tree, alignment and authored controls. `order_ed_v605.py` scores local order. The label `phrase` denotes V605 in the counts.
+- `type_ed_v607.py` handles signed zero correctly. `partitive_ed_v608.py` edits the lexicalized tree. `graph_bounds.py` is an offline upper-bound diagnostic. It has access to the target for evaluation only. Web `final` and `finalall` use V608 outputs and V604 links. Rows with no lexical items remain in the denominator.
+- `membership_ed_v610.py` tests abstention with the stored fuzzy prior. The 611–613 currency study is a separate branch. `money_ed_v611.py` contracts eligible groups after parsing. `atomic_ed_v612.py` groups bounded nonnegative money before parsing. Its common placeholder is internal to the encoder. `direction_ed_v613.py` reorders paired directional phrases after lexicalization.
+- `controls_ed_v606.py`, `controls_ed_v611.py` and `controls_ed_v612.py` contain authored probes. Keys beginning with `test_` are new development controls, never the official treebank test split. Currency totals count occurrences including repeated values. Numeric masks on negative amounts are omissions, not evidence of content preservation.
+- The source modules are research excerpts. Model-side modules require PyTorch and NumPy, along with the local frozen state. Exact memory and diffusion were off. No sentence-level EWT content or checkpoint is included. EWT-derived summary counts use the attribution and license below.
+
 ## Recompute the structural analysis
 
 Use an existing, permitted local copy of [UD English EWT release r2.17](https://github.com/UniversalDependencies/UD_English-EWT/tree/r2.17). Place only the two files below under `research/artifacts/ed_ewt_r217_dec15/` relative to the repository root. Then run `python -B studies/event-web/capacity.py`. The script reads local files only.
