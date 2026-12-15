@@ -1,14 +1,17 @@
 # Rechecking the event and web experiments
 
-[한국어 논문](../../docs/2026-12-15/paper-ko.md) · [웹 영어 오류 분석](../../docs/2026-12-15/web-english.md)
+[한국어 논문](../../docs/2026-12-15/paper-ko.md) · [웹 영어 오류 분석](../../docs/2026-12-15/web-english.md) · [퍼지 벡터 손실 분석](../../docs/2026-12-15/packet-loss.md)
 
 Run from the repository root with Python 3.10 or later. This check uses the standard library, no model downloads or network access.
 
 ```sh
 python -B studies/event-web/verify.py
+python -B studies/event-web/check_partition.py
 ```
 
 The check recomputes both paper tables, intersections across event groups and the context swap counts. It also sums paired counts across 318 documents, checks the diagnostic partition and verifies SHA-256 hashes of the study files after normalizing CRLF to LF.
+
+The second check uses [anonymous group sizes](partition_hist.json) for 1,916 rows with lexical targets. For each representation, an entry [[3,1],2] means two groups each with three occurrences of one target and one occurrence of another. The unavoidable error count for that entry is 2 × (4 − 3). [check_partition.py](check_partition.py) computes bounds from these counts. The histograms cannot recover the underlying vectors or test their semantics. The exact FP32 grouping, number masking and paired context comparisons were audited locally on the stored V602 tensors. No additional optimizer steps were taken. Scoring requires the predicted question flag to agree with the target.
 
 | File | Contents |
 | --- | --- |

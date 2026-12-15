@@ -1,7 +1,7 @@
 # 웹 영어에서 무엇이 사라지는가
 
 **FDT · 2026년 12월 15일 · V598–V603**  
-[선행 실험 V574](paper-ko.md) · [검산 코드와 집계표](../../studies/event-web/README.md)
+[선행 실험 V574](paper-ko.md) · [퍼지 벡터와 단어 선택 단계에서의 정보 손실](packet-loss.md) · [검산 코드와 집계표](../../studies/event-web/README.md)
 
 ## 요약
 
