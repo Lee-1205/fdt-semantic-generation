@@ -1,0 +1,9 @@
+# Reference resolution and cross-word category transfer
+
+[Korean research report](../../docs/2026-12-16/role-binding.md)
+
+From the repository root, run `python -B studies/role-binding/verify.py` with Python 3.10+ to check the archived sources and the arithmetic of the aggregate results. The underlying experiments depend on local model shards, prior study files, a Windows process supervisor, and the project environment. Replaying the full experiments requires those dependencies. No raw feature records or checkpoints are included.
+
+V870 fixed the D evaluation pairs before the study. V871 supplies 1,152 A training sentences and B/C development panels. V872 reads frozen V784 weights. V873 scores fixed controls using previously written usage evidence. V874 fits linear role and scope probes on A and applies an explicit exclusion rule. V875 is a post hoc comparison of endpoint selection methods. V876 independently scores the stored predictions and compares mean word representations across mention orders and word categories. Only the probe coefficients changed. All main network weights were fixed.
+
+Each row asks for one of two diagnostic substitutions for "hold". A successful joint decision requires the correct verb site, the referent and the entire expected token sequence. In results.json each family lists the number of rows, correct bindings and joint successes. Both refers to the two cue directions and all_four includes both noun orders. V874's supported condition shortlists words with prior usage evidence. The constrained condition additionally forces editing in C, which lacks that evidence. Category transfer uses all 51 noun types outside A and treats each word type as one observation. The panels share linguistic patterns and use authored contexts. The category diagnostics were exploratory.

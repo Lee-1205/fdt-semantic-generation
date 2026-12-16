@@ -1,0 +1,5563 @@
+{
+ "audit": {
+  "870": "2935b751997543fddd9e46dc6948edc79f28b52e84ca4ab0be3cd8fdcc9f5016",
+  "871": "5e2d541fca8dc99983c63687d3968322ff3c59ddf7542ac123638d09517920c9",
+  "873": {
+   "CUDA_initialized": false,
+   "calls": 136,
+   "features": "c0638a4cc3e906631d7ef3c9c2d6ff51ff29bb524727454a76df9a0793c82eea",
+   "frozen": true,
+   "full_shapes": true,
+   "plan_SHA": "0578ab15134a48d1e8b2deafa222be65a4a18058a345dc3107b75f71227df603",
+   "pred": "573e056bfba34d7db0980079e2baa0b6f0cc2e642617fab17e8754b9e56e7883",
+   "read_only": true,
+   "repeat": true,
+   "updates": 0
+  },
+  "874": {
+   "CUDA_initialized": false,
+   "calls": 0,
+   "frozen": true,
+   "full_shapes": true,
+   "model": "71c4a2ff84311c28fde2e9c93c64313e7396147cf134e413ac0640090d8b1ac4",
+   "plan_SHA": "23ae3413e06ca362af208e3b9c419e518c38df1f0798711e0cc6aa7ad93f3086",
+   "pred": "1de19b4e51b9ba544b49ccc664bef1927d1c859a850398c4bd05ebb2ff34dde7",
+   "read_only": true,
+   "repeat": true,
+   "rows": 1952,
+   "solves": 4,
+   "updates": 0
+  },
+  "875": {
+   "CUDA_initialized": false,
+   "calls": 0,
+   "frozen": true,
+   "full_shapes": true,
+   "model": "e4812b57cfc8d08ab52d6f5da52f3cabb26977f3bc22f7f6804cb5bc65f99168",
+   "plan_SHA": "82944f9660b246a632519bbda7770d931eb84a6670a5f2ecab505bcaa36237c0",
+   "pred": "3b0c46f0a4cec3bad4c86824e0bb1a8a3c2a426e1f00b65776305878d379e781",
+   "read_only": true,
+   "repeat": true,
+   "solves": 2,
+   "updates": 0
+  },
+  "calls": {
+   "control": 1558,
+   "infer": 156,
+   "probe": 0,
+   "train": 0
+  },
+  "checkpoint": "f645df520c2896d1c6897c24cb006ad3380116c2fd78c8c4f44e1c48ba0e550e",
+  "extraction": "53404a44ff85c15b627792473ba7821b0687f85e0c213bdbe94c434998f7287e",
+  "features": "cf156d3cee57104d32bcdc33a4aebaf9802b2225cc32a154d69e3166e0766d94"
+ },
+ "code": {
+  "data_ed_v871.py": "e571d0b2d26150e7a600d0542b138734d68642f2f5400a29c532cc96d4f855aa",
+  "fixed_ed_v873.py": "3f17989956f03e7bccec655c7a5c3116c0f97352af949679a17825c955be6c10",
+  "joint_ed_v875.py": "34d297ff61d08729d2e100cb05181a7f9ff560e925508b30b4286ead38606442",
+  "launch_ed_v872.ps1": "3b5d60ee86c9a7e8bb159e010c1343a0492a597de738a8d1e166474bec3b7eae",
+  "pairs_ed_v870.py": "c72b33a739463303e9a66a3c6a86a94e748715c72db1742f30a03bc7633eb7c2",
+  "prepare_ed_v872.py": "b01d9bf7b80aafe3bc1df528bd78354f871c10d3b90402d8bfeb3303d4409370",
+  "review_ed_v876.py": "5efb1f06eb3376e184252ff14ee8864d24a7f53c96e899ca863f1d41631e11b1",
+  "role_ed_v874.py": "e553f59bc028d99fe5cd8b7cd27163a3fc3d18fabbc09c3c1d2b08aaf60e52dd",
+  "run_ed_v872_gpu.py": "fc0a6ab5d1ca2b587ece819d3e1b83de41a0ded95138bbb0eeb00f25a9f7d2be",
+  "supervise_ed_v872_gpu.py": "41b3a3e587b43e3b1ae5475c30c57dd56cccfd1418d771d0c5d8a97705c6cc34"
+ },
+ "geometry": {
+  "A": {
+   "context": {
+    "closest_other_same_class": 15,
+    "events_correct": 12,
+    "exploratory_upper_p": 0.5772845430913818,
+    "gap": -0.0012080887224410475,
+    "objects_correct": 11,
+    "order_identity": 24,
+    "shuffle_mean": -6.045356015976362e-05,
+    "train_center_correct": 23
+   },
+   "events": 12,
+   "n": 24,
+   "objects": 12,
+   "prior": {
+    "closest_other_same_class": 13,
+    "events_correct": 12,
+    "exploratory_upper_p": 0.2633473305338932,
+    "gap": 0.0071566188048127685,
+    "objects_correct": 11,
+    "order_identity": 24,
+    "shuffle_mean": 0.00016121139926944292,
+    "train_center_correct": 23
+   },
+   "routing": {
+    "closest_other_same_class": 13,
+    "events_correct": 12,
+    "exploratory_upper_p": 0.3675264947010598,
+    "gap": 0.0018697901242613803,
+    "objects_correct": 12,
+    "order_identity": 24,
+    "shuffle_mean": 2.216228423526373e-06,
+    "train_center_correct": 24
+   },
+   "usage_correct": 24
+  },
+  "B": {
+   "context": {
+    "closest_other_same_class": 8,
+    "events_correct": 5,
+    "exploratory_upper_p": 0.9012197560487902,
+    "gap": -0.0066895800772178715,
+    "objects_correct": 3,
+    "order_identity": 20,
+    "shuffle_mean": 0.00010246441377288955,
+    "train_center_correct": 8
+   },
+   "events": 8,
+   "n": 20,
+   "objects": 12,
+   "prior": {
+    "closest_other_same_class": 11,
+    "events_correct": 3,
+    "exploratory_upper_p": 0.6530693861227754,
+    "gap": -0.005935645719758725,
+    "objects_correct": 5,
+    "order_identity": 20,
+    "shuffle_mean": -0.0001562609236455024,
+    "train_center_correct": 8
+   },
+   "routing": {
+    "closest_other_same_class": 12,
+    "events_correct": 5,
+    "exploratory_upper_p": 0.20535892821435714,
+    "gap": 0.004383638847474775,
+    "objects_correct": 6,
+    "order_identity": 20,
+    "shuffle_mean": -9.514916444077195e-05,
+    "train_center_correct": 11
+   },
+   "usage_correct": 20
+  },
+  "C": {
+   "context": {
+    "closest_other_same_class": 7,
+    "events_correct": 3,
+    "exploratory_upper_p": 0.9756048790241951,
+    "gap": -0.016890587188219675,
+    "objects_correct": 3,
+    "order_identity": 15,
+    "shuffle_mean": 1.1897336458922548e-06,
+    "train_center_correct": 6
+   },
+   "events": 6,
+   "n": 15,
+   "objects": 9,
+   "prior": {
+    "closest_other_same_class": 6,
+    "events_correct": 4,
+    "exploratory_upper_p": 0.6746650669866027,
+    "gap": -0.009732176429432847,
+    "objects_correct": 1,
+    "order_identity": 15,
+    "shuffle_mean": 0.0005158020055831429,
+    "train_center_correct": 5
+   },
+   "routing": {
+    "closest_other_same_class": 2,
+    "events_correct": 4,
+    "exploratory_upper_p": 0.7946410717856429,
+    "gap": -0.005951755228264345,
+    "objects_correct": 3,
+    "order_identity": 15,
+    "shuffle_mean": 0.00010066876723723122,
+    "train_center_correct": 7
+   },
+   "usage_correct": 6
+  },
+  "D": {
+   "context": {
+    "closest_other_same_class": 9,
+    "events_correct": 5,
+    "exploratory_upper_p": 0.6160767846430714,
+    "gap": -0.0022145632542323046,
+    "objects_correct": 6,
+    "order_identity": 16,
+    "shuffle_mean": -3.827891946003179e-05,
+    "train_center_correct": 11
+   },
+   "events": 8,
+   "n": 16,
+   "objects": 8,
+   "prior": {
+    "closest_other_same_class": 5,
+    "events_correct": 3,
+    "exploratory_upper_p": 0.6774645070985803,
+    "gap": -0.009322356397642614,
+    "objects_correct": 4,
+    "order_identity": 16,
+    "shuffle_mean": -0.0005016453482251991,
+    "train_center_correct": 7
+   },
+   "routing": {
+    "closest_other_same_class": 6,
+    "events_correct": 4,
+    "exploratory_upper_p": 0.637872425514897,
+    "gap": -0.002573458741104812,
+    "objects_correct": 4,
+    "order_identity": 16,
+    "shuffle_mean": -9.084944626544173e-05,
+    "train_center_correct": 8
+   },
+   "usage_correct": 16
+  }
+ },
+ "metrics": {
+  "873_edge_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 566,
+    "both": 15,
+    "joint": 566,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 566,
+    "word": 566
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 224,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 448,
+    "whole": 224,
+    "word": 224
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 63,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 65,
+    "word": 65
+   }
+  },
+  "873_edge_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 566,
+    "both": 15,
+    "joint": 566,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 566,
+    "word": 566
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 224,
+    "both": 0,
+    "joint": 109,
+    "stray": 0,
+    "verb": 448,
+    "whole": 221,
+    "word": 221
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 63,
+    "both": 0,
+    "joint": 18,
+    "stray": 0,
+    "verb": 128,
+    "whole": 64,
+    "word": 64
+   }
+  },
+  "873_edge_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 566,
+    "both": 15,
+    "families": {
+     "ask": [
+      96,
+      47,
+      47
+     ],
+     "avoid": [
+      96,
+      51,
+      51
+     ],
+     "direct": [
+      96,
+      45,
+      45
+     ],
+     "except": [
+      96,
+      49,
+      49
+     ],
+     "exclude": [
+      96,
+      49,
+      49
+     ],
+     "future": [
+      96,
+      48,
+      48
+     ],
+     "neg": [
+      96,
+      45,
+      45
+     ],
+     "negchoose": [
+      96,
+      44,
+      44
+     ],
+     "negfuture": [
+      96,
+      49,
+      49
+     ],
+     "negtime": [
+      96,
+      42,
+      42
+     ],
+     "night": [
+      96,
+      48,
+      48
+     ],
+     "other": [
+      96,
+      49,
+      49
+     ]
+    },
+    "joint": 566,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 566,
+    "word": 566
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 224,
+    "both": 4,
+    "families": {
+     "across": [
+      64,
+      0,
+      0
+     ],
+     "avoid": [
+      64,
+      32,
+      32
+     ],
+     "distant": [
+      64,
+      0,
+      0
+     ],
+     "long": [
+      64,
+      31,
+      31
+     ],
+     "negative": [
+      64,
+      32,
+      32
+     ],
+     "positive": [
+      64,
+      31,
+      31
+     ],
+     "quantity": [
+      64,
+      33,
+      33
+     ],
+     "reorder": [
+      64,
+      32,
+      32
+     ],
+     "scope": [
+      64,
+      33,
+      33
+     ]
+    },
+    "joint": 224,
+    "stray": 0,
+    "verb": 448,
+    "whole": 224,
+    "word": 224
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      0,
+      0
+     ],
+     "negative": [
+      24,
+      0,
+      0
+     ],
+     "positive": [
+      24,
+      0,
+      0
+     ],
+     "scope": [
+      24,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 63,
+    "both": 0,
+    "families": {
+     "exclude": [
+      32,
+      16,
+      16
+     ],
+     "former": [
+      32,
+      16,
+      16
+     ],
+     "ordinal": [
+      32,
+      16,
+      16
+     ],
+     "time": [
+      32,
+      15,
+      15
+     ]
+    },
+    "joint": 63,
+    "stray": 0,
+    "verb": 128,
+    "whole": 63,
+    "word": 63
+   }
+  },
+  "873_interaction_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 570,
+    "both": 24,
+    "joint": 570,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 570,
+    "word": 570
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 223,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 448,
+    "whole": 225,
+    "word": 225
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 62,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 66,
+    "word": 66
+   }
+  },
+  "873_interaction_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 570,
+    "both": 24,
+    "joint": 570,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 570,
+    "word": 570
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 223,
+    "both": 0,
+    "joint": 105,
+    "stray": 0,
+    "verb": 448,
+    "whole": 221,
+    "word": 221
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 62,
+    "both": 0,
+    "joint": 16,
+    "stray": 0,
+    "verb": 128,
+    "whole": 66,
+    "word": 66
+   }
+  },
+  "873_interaction_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 570,
+    "both": 24,
+    "families": {
+     "ask": [
+      96,
+      49,
+      49
+     ],
+     "avoid": [
+      96,
+      48,
+      48
+     ],
+     "direct": [
+      96,
+      47,
+      47
+     ],
+     "except": [
+      96,
+      46,
+      46
+     ],
+     "exclude": [
+      96,
+      47,
+      47
+     ],
+     "future": [
+      96,
+      45,
+      45
+     ],
+     "neg": [
+      96,
+      49,
+      49
+     ],
+     "negchoose": [
+      96,
+      46,
+      46
+     ],
+     "negfuture": [
+      96,
+      49,
+      49
+     ],
+     "negtime": [
+      96,
+      49,
+      49
+     ],
+     "night": [
+      96,
+      46,
+      46
+     ],
+     "other": [
+      96,
+      49,
+      49
+     ]
+    },
+    "joint": 570,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 570,
+    "word": 570
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 223,
+    "both": 6,
+    "families": {
+     "across": [
+      64,
+      0,
+      0
+     ],
+     "avoid": [
+      64,
+      34,
+      34
+     ],
+     "distant": [
+      64,
+      0,
+      0
+     ],
+     "long": [
+      64,
+      33,
+      33
+     ],
+     "negative": [
+      64,
+      31,
+      31
+     ],
+     "positive": [
+      64,
+      30,
+      30
+     ],
+     "quantity": [
+      64,
+      32,
+      32
+     ],
+     "reorder": [
+      64,
+      32,
+      32
+     ],
+     "scope": [
+      64,
+      31,
+      31
+     ]
+    },
+    "joint": 223,
+    "stray": 0,
+    "verb": 448,
+    "whole": 223,
+    "word": 223
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      0,
+      0
+     ],
+     "negative": [
+      24,
+      0,
+      0
+     ],
+     "positive": [
+      24,
+      0,
+      0
+     ],
+     "scope": [
+      24,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 62,
+    "both": 0,
+    "families": {
+     "exclude": [
+      32,
+      15,
+      15
+     ],
+     "former": [
+      32,
+      16,
+      16
+     ],
+     "ordinal": [
+      32,
+      16,
+      16
+     ],
+     "time": [
+      32,
+      15,
+      15
+     ]
+    },
+    "joint": 62,
+    "stray": 0,
+    "verb": 128,
+    "whole": 62,
+    "word": 62
+   }
+  },
+  "873_no_kc_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 1,
+    "binding": 561,
+    "both": 24,
+    "joint": 561,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 561,
+    "word": 561
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 227,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 448,
+    "whole": 221,
+    "word": 221
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 63,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 65,
+    "word": 65
+   }
+  },
+  "873_no_kc_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 1,
+    "binding": 561,
+    "both": 24,
+    "joint": 561,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 561,
+    "word": 561
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 227,
+    "both": 5,
+    "joint": 118,
+    "stray": 0,
+    "verb": 448,
+    "whole": 226,
+    "word": 226
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 63,
+    "both": 0,
+    "joint": 28,
+    "stray": 0,
+    "verb": 128,
+    "whole": 64,
+    "word": 64
+   }
+  },
+  "873_no_kc_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 1,
+    "binding": 561,
+    "both": 24,
+    "families": {
+     "ask": [
+      96,
+      48,
+      48
+     ],
+     "avoid": [
+      96,
+      43,
+      43
+     ],
+     "direct": [
+      96,
+      52,
+      52
+     ],
+     "except": [
+      96,
+      47,
+      47
+     ],
+     "exclude": [
+      96,
+      45,
+      45
+     ],
+     "future": [
+      96,
+      45,
+      45
+     ],
+     "neg": [
+      96,
+      45,
+      45
+     ],
+     "negchoose": [
+      96,
+      49,
+      49
+     ],
+     "negfuture": [
+      96,
+      46,
+      46
+     ],
+     "negtime": [
+      96,
+      47,
+      47
+     ],
+     "night": [
+      96,
+      46,
+      46
+     ],
+     "other": [
+      96,
+      48,
+      48
+     ]
+    },
+    "joint": 561,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 561,
+    "word": 561
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 227,
+    "both": 15,
+    "families": {
+     "across": [
+      64,
+      0,
+      0
+     ],
+     "avoid": [
+      64,
+      34,
+      34
+     ],
+     "distant": [
+      64,
+      0,
+      0
+     ],
+     "long": [
+      64,
+      33,
+      33
+     ],
+     "negative": [
+      64,
+      29,
+      29
+     ],
+     "positive": [
+      64,
+      34,
+      34
+     ],
+     "quantity": [
+      64,
+      31,
+      31
+     ],
+     "reorder": [
+      64,
+      33,
+      33
+     ],
+     "scope": [
+      64,
+      33,
+      33
+     ]
+    },
+    "joint": 227,
+    "stray": 0,
+    "verb": 448,
+    "whole": 227,
+    "word": 227
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      0,
+      0
+     ],
+     "negative": [
+      24,
+      0,
+      0
+     ],
+     "positive": [
+      24,
+      0,
+      0
+     ],
+     "scope": [
+      24,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 63,
+    "both": 3,
+    "families": {
+     "exclude": [
+      32,
+      15,
+      15
+     ],
+     "former": [
+      32,
+      18,
+      18
+     ],
+     "ordinal": [
+      32,
+      15,
+      15
+     ],
+     "time": [
+      32,
+      15,
+      15
+     ]
+    },
+    "joint": 63,
+    "stray": 0,
+    "verb": 128,
+    "whole": 63,
+    "word": 63
+   }
+  },
+  "873_position_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 576,
+    "both": 0,
+    "joint": 576,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 576,
+    "word": 576
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 224,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 448,
+    "whole": 224,
+    "word": 224
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 64,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 64,
+    "word": 64
+   }
+  },
+  "873_position_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 576,
+    "both": 0,
+    "joint": 576,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 576,
+    "word": 576
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 224,
+    "both": 0,
+    "joint": 104,
+    "stray": 0,
+    "verb": 448,
+    "whole": 224,
+    "word": 224
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 64,
+    "both": 0,
+    "joint": 24,
+    "stray": 0,
+    "verb": 128,
+    "whole": 64,
+    "word": 64
+   }
+  },
+  "873_position_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 576,
+    "both": 0,
+    "families": {
+     "ask": [
+      96,
+      48,
+      48
+     ],
+     "avoid": [
+      96,
+      48,
+      48
+     ],
+     "direct": [
+      96,
+      48,
+      48
+     ],
+     "except": [
+      96,
+      48,
+      48
+     ],
+     "exclude": [
+      96,
+      48,
+      48
+     ],
+     "future": [
+      96,
+      48,
+      48
+     ],
+     "neg": [
+      96,
+      48,
+      48
+     ],
+     "negchoose": [
+      96,
+      48,
+      48
+     ],
+     "negfuture": [
+      96,
+      48,
+      48
+     ],
+     "negtime": [
+      96,
+      48,
+      48
+     ],
+     "night": [
+      96,
+      48,
+      48
+     ],
+     "other": [
+      96,
+      48,
+      48
+     ]
+    },
+    "joint": 576,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 576,
+    "word": 576
+   },
+   "B": {
+    "active": 448,
+    "all_four": 0,
+    "binding": 224,
+    "both": 0,
+    "families": {
+     "across": [
+      64,
+      0,
+      0
+     ],
+     "avoid": [
+      64,
+      32,
+      32
+     ],
+     "distant": [
+      64,
+      0,
+      0
+     ],
+     "long": [
+      64,
+      32,
+      32
+     ],
+     "negative": [
+      64,
+      32,
+      32
+     ],
+     "positive": [
+      64,
+      32,
+      32
+     ],
+     "quantity": [
+      64,
+      32,
+      32
+     ],
+     "reorder": [
+      64,
+      32,
+      32
+     ],
+     "scope": [
+      64,
+      32,
+      32
+     ]
+    },
+    "joint": 224,
+    "stray": 0,
+    "verb": 448,
+    "whole": 224,
+    "word": 224
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      0,
+      0
+     ],
+     "negative": [
+      24,
+      0,
+      0
+     ],
+     "positive": [
+      24,
+      0,
+      0
+     ],
+     "scope": [
+      24,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 64,
+    "both": 0,
+    "families": {
+     "exclude": [
+      32,
+      16,
+      16
+     ],
+     "former": [
+      32,
+      16,
+      16
+     ],
+     "ordinal": [
+      32,
+      16,
+      16
+     ],
+     "time": [
+      32,
+      16,
+      16
+     ]
+    },
+    "joint": 64,
+    "stray": 0,
+    "verb": 128,
+    "whole": 64,
+    "word": 64
+   }
+  },
+  "873_unscoped_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 570,
+    "both": 24,
+    "joint": 570,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 570,
+    "word": 570
+   },
+   "B": {
+    "active": 576,
+    "all_four": 0,
+    "binding": 286,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 290,
+    "word": 290
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 62,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 66,
+    "word": 66
+   }
+  },
+  "873_unscoped_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 570,
+    "both": 24,
+    "joint": 570,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 570,
+    "word": 570
+   },
+   "B": {
+    "active": 576,
+    "all_four": 0,
+    "binding": 286,
+    "both": 0,
+    "joint": 129,
+    "stray": 0,
+    "verb": 576,
+    "whole": 285,
+    "word": 285
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 62,
+    "both": 0,
+    "joint": 16,
+    "stray": 0,
+    "verb": 128,
+    "whole": 66,
+    "word": 66
+   }
+  },
+  "873_unscoped_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 0,
+    "binding": 570,
+    "both": 24,
+    "families": {
+     "ask": [
+      96,
+      49,
+      49
+     ],
+     "avoid": [
+      96,
+      48,
+      48
+     ],
+     "direct": [
+      96,
+      47,
+      47
+     ],
+     "except": [
+      96,
+      46,
+      46
+     ],
+     "exclude": [
+      96,
+      47,
+      47
+     ],
+     "future": [
+      96,
+      45,
+      45
+     ],
+     "neg": [
+      96,
+      49,
+      49
+     ],
+     "negchoose": [
+      96,
+      46,
+      46
+     ],
+     "negfuture": [
+      96,
+      49,
+      49
+     ],
+     "negtime": [
+      96,
+      49,
+      49
+     ],
+     "night": [
+      96,
+      46,
+      46
+     ],
+     "other": [
+      96,
+      49,
+      49
+     ]
+    },
+    "joint": 570,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 570,
+    "word": 570
+   },
+   "B": {
+    "active": 576,
+    "all_four": 0,
+    "binding": 286,
+    "both": 6,
+    "families": {
+     "across": [
+      64,
+      31,
+      31
+     ],
+     "avoid": [
+      64,
+      34,
+      34
+     ],
+     "distant": [
+      64,
+      32,
+      32
+     ],
+     "long": [
+      64,
+      33,
+      33
+     ],
+     "negative": [
+      64,
+      31,
+      31
+     ],
+     "positive": [
+      64,
+      30,
+      30
+     ],
+     "quantity": [
+      64,
+      32,
+      32
+     ],
+     "reorder": [
+      64,
+      32,
+      32
+     ],
+     "scope": [
+      64,
+      31,
+      31
+     ]
+    },
+    "joint": 286,
+    "stray": 0,
+    "verb": 576,
+    "whole": 286,
+    "word": 286
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      0,
+      0
+     ],
+     "negative": [
+      24,
+      0,
+      0
+     ],
+     "positive": [
+      24,
+      0,
+      0
+     ],
+     "scope": [
+      24,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 0,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 62,
+    "both": 0,
+    "families": {
+     "exclude": [
+      32,
+      15,
+      15
+     ],
+     "former": [
+      32,
+      16,
+      16
+     ],
+     "ordinal": [
+      32,
+      16,
+      16
+     ],
+     "time": [
+      32,
+      15,
+      15
+     ]
+    },
+    "joint": 62,
+    "stray": 0,
+    "verb": 128,
+    "whole": 62,
+    "word": 62
+   }
+  },
+  "874_center_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 150,
+    "all_four": 0,
+    "binding": 86,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 64,
+    "word": 64
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 24,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 56,
+    "all_four": 0,
+    "binding": 44,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 12,
+    "word": 12
+   }
+  },
+  "874_center_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 150,
+    "all_four": 0,
+    "binding": 86,
+    "both": 0,
+    "joint": 21,
+    "stray": 0,
+    "verb": 576,
+    "whole": 70,
+    "word": 70
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 24,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 56,
+    "all_four": 0,
+    "binding": 44,
+    "both": 0,
+    "joint": 15,
+    "stray": 0,
+    "verb": 128,
+    "whole": 24,
+    "word": 24
+   }
+  },
+  "874_center_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      96,
+      96
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      96,
+      96
+     ],
+     "exclude": [
+      96,
+      96,
+      96
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      96,
+      96
+     ]
+    },
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 150,
+    "all_four": 4,
+    "binding": 86,
+    "both": 13,
+    "families": {
+     "across": [
+      64,
+      10,
+      10
+     ],
+     "avoid": [
+      64,
+      10,
+      10
+     ],
+     "distant": [
+      64,
+      0,
+      0
+     ],
+     "long": [
+      64,
+      0,
+      0
+     ],
+     "negative": [
+      64,
+      12,
+      12
+     ],
+     "positive": [
+      64,
+      10,
+      10
+     ],
+     "quantity": [
+      64,
+      6,
+      6
+     ],
+     "reorder": [
+      64,
+      27,
+      27
+     ],
+     "scope": [
+      64,
+      11,
+      11
+     ]
+    },
+    "joint": 86,
+    "stray": 0,
+    "verb": 576,
+    "whole": 86,
+    "word": 86
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 24,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      2,
+      0
+     ],
+     "negative": [
+      24,
+      7,
+      0
+     ],
+     "positive": [
+      24,
+      6,
+      0
+     ],
+     "scope": [
+      24,
+      9,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 56,
+    "all_four": 4,
+    "binding": 44,
+    "both": 10,
+    "families": {
+     "exclude": [
+      32,
+      18,
+      18
+     ],
+     "former": [
+      32,
+      17,
+      17
+     ],
+     "ordinal": [
+      32,
+      5,
+      5
+     ],
+     "time": [
+      32,
+      4,
+      4
+     ]
+    },
+    "joint": 44,
+    "stray": 0,
+    "verb": 128,
+    "whole": 44,
+    "word": 44
+   }
+  },
+  "874_constrained_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 576,
+    "all_four": 0,
+    "binding": 576,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 0,
+    "word": 0
+   },
+   "C": {
+    "active": 96,
+    "all_four": 9,
+    "binding": 96,
+    "both": 18,
+    "joint": 60,
+    "stray": 0,
+    "verb": 96,
+    "whole": 60,
+    "word": 60
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 128,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 0,
+    "word": 0
+   }
+  },
+  "874_constrained_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 576,
+    "all_four": 34,
+    "binding": 576,
+    "both": 68,
+    "joint": 276,
+    "stray": 0,
+    "verb": 576,
+    "whole": 276,
+    "word": 276
+   },
+   "C": {
+    "active": 96,
+    "all_four": 3,
+    "binding": 96,
+    "both": 6,
+    "joint": 50,
+    "stray": 0,
+    "verb": 96,
+    "whole": 50,
+    "word": 50
+   },
+   "D": {
+    "active": 128,
+    "all_four": 4,
+    "binding": 128,
+    "both": 8,
+    "joint": 48,
+    "stray": 0,
+    "verb": 128,
+    "whole": 48,
+    "word": 48
+   }
+  },
+  "874_constrained_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      96,
+      96
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      96,
+      96
+     ],
+     "exclude": [
+      96,
+      96,
+      96
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      96,
+      96
+     ]
+    },
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 576,
+    "all_four": 144,
+    "binding": 576,
+    "both": 288,
+    "families": {
+     "across": [
+      64,
+      64,
+      64
+     ],
+     "avoid": [
+      64,
+      64,
+      64
+     ],
+     "distant": [
+      64,
+      64,
+      64
+     ],
+     "long": [
+      64,
+      64,
+      64
+     ],
+     "negative": [
+      64,
+      64,
+      64
+     ],
+     "positive": [
+      64,
+      64,
+      64
+     ],
+     "quantity": [
+      64,
+      64,
+      64
+     ],
+     "reorder": [
+      64,
+      64,
+      64
+     ],
+     "scope": [
+      64,
+      64,
+      64
+     ]
+    },
+    "joint": 576,
+    "stray": 0,
+    "verb": 576,
+    "whole": 576,
+    "word": 576
+   },
+   "C": {
+    "active": 96,
+    "all_four": 1,
+    "binding": 96,
+    "both": 2,
+    "families": {
+     "avoid": [
+      24,
+      24,
+      12
+     ],
+     "negative": [
+      24,
+      24,
+      10
+     ],
+     "positive": [
+      24,
+      24,
+      8
+     ],
+     "scope": [
+      24,
+      24,
+      12
+     ]
+    },
+    "joint": 42,
+    "stray": 0,
+    "verb": 96,
+    "whole": 42,
+    "word": 42
+   },
+   "D": {
+    "active": 128,
+    "all_four": 32,
+    "binding": 128,
+    "both": 64,
+    "families": {
+     "exclude": [
+      32,
+      32,
+      32
+     ],
+     "former": [
+      32,
+      32,
+      32
+     ],
+     "ordinal": [
+      32,
+      32,
+      32
+     ],
+     "time": [
+      32,
+      32,
+      32
+     ]
+    },
+    "joint": 128,
+    "stray": 0,
+    "verb": 128,
+    "whole": 128,
+    "word": 128
+   }
+  },
+  "874_full_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 496,
+    "all_four": 0,
+    "binding": 490,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 6,
+    "word": 6
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 128,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 0,
+    "word": 0
+   }
+  },
+  "874_full_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 496,
+    "all_four": 24,
+    "binding": 490,
+    "both": 48,
+    "joint": 230,
+    "stray": 0,
+    "verb": 576,
+    "whole": 234,
+    "word": 234
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 4,
+    "binding": 128,
+    "both": 8,
+    "joint": 48,
+    "stray": 0,
+    "verb": 128,
+    "whole": 48,
+    "word": 48
+   }
+  },
+  "874_full_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      96,
+      96
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      96,
+      96
+     ],
+     "exclude": [
+      96,
+      96,
+      96
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      96,
+      96
+     ]
+    },
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 496,
+    "all_four": 112,
+    "binding": 490,
+    "both": 226,
+    "families": {
+     "across": [
+      64,
+      64,
+      64
+     ],
+     "avoid": [
+      64,
+      64,
+      64
+     ],
+     "distant": [
+      64,
+      14,
+      14
+     ],
+     "long": [
+      64,
+      28,
+      28
+     ],
+     "negative": [
+      64,
+      64,
+      64
+     ],
+     "positive": [
+      64,
+      64,
+      64
+     ],
+     "quantity": [
+      64,
+      64,
+      64
+     ],
+     "reorder": [
+      64,
+      64,
+      64
+     ],
+     "scope": [
+      64,
+      64,
+      64
+     ]
+    },
+    "joint": 490,
+    "stray": 0,
+    "verb": 576,
+    "whole": 490,
+    "word": 490
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      24,
+      0
+     ],
+     "negative": [
+      24,
+      24,
+      0
+     ],
+     "positive": [
+      24,
+      24,
+      0
+     ],
+     "scope": [
+      24,
+      24,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 32,
+    "binding": 128,
+    "both": 64,
+    "families": {
+     "exclude": [
+      32,
+      32,
+      32
+     ],
+     "former": [
+      32,
+      32,
+      32
+     ],
+     "ordinal": [
+      32,
+      32,
+      32
+     ],
+     "time": [
+      32,
+      32,
+      32
+     ]
+    },
+    "joint": 128,
+    "stray": 0,
+    "verb": 128,
+    "whole": 128,
+    "word": 128
+   }
+  },
+  "874_kc_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 419,
+    "all_four": 0,
+    "binding": 271,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 148,
+    "word": 148
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 63,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 32,
+    "word": 32
+   }
+  },
+  "874_kc_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 419,
+    "all_four": 11,
+    "binding": 271,
+    "both": 24,
+    "joint": 129,
+    "stray": 0,
+    "verb": 576,
+    "whole": 213,
+    "word": 213
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 63,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 3,
+    "binding": 96,
+    "both": 6,
+    "joint": 36,
+    "stray": 0,
+    "verb": 128,
+    "whole": 56,
+    "word": 56
+   }
+  },
+  "874_kc_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      96,
+      96
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      96,
+      96
+     ],
+     "exclude": [
+      96,
+      96,
+      96
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      96,
+      96
+     ]
+    },
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 419,
+    "all_four": 41,
+    "binding": 271,
+    "both": 85,
+    "families": {
+     "across": [
+      64,
+      34,
+      34
+     ],
+     "avoid": [
+      64,
+      0,
+      0
+     ],
+     "distant": [
+      64,
+      0,
+      0
+     ],
+     "long": [
+      64,
+      22,
+      22
+     ],
+     "negative": [
+      64,
+      64,
+      64
+     ],
+     "positive": [
+      64,
+      64,
+      64
+     ],
+     "quantity": [
+      64,
+      32,
+      32
+     ],
+     "reorder": [
+      64,
+      16,
+      16
+     ],
+     "scope": [
+      64,
+      39,
+      39
+     ]
+    },
+    "joint": 271,
+    "stray": 0,
+    "verb": 576,
+    "whole": 271,
+    "word": 271
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 63,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      0,
+      0
+     ],
+     "negative": [
+      24,
+      24,
+      0
+     ],
+     "positive": [
+      24,
+      24,
+      0
+     ],
+     "scope": [
+      24,
+      15,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 24,
+    "binding": 96,
+    "both": 48,
+    "families": {
+     "exclude": [
+      32,
+      0,
+      0
+     ],
+     "former": [
+      32,
+      32,
+      32
+     ],
+     "ordinal": [
+      32,
+      32,
+      32
+     ],
+     "time": [
+      32,
+      32,
+      32
+     ]
+    },
+    "joint": 96,
+    "stray": 0,
+    "verb": 128,
+    "whole": 96,
+    "word": 96
+   }
+  },
+  "874_kp_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 192,
+    "binding": 768,
+    "both": 384,
+    "joint": 768,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 768,
+    "word": 768
+   },
+   "B": {
+    "active": 504,
+    "all_four": 0,
+    "binding": 372,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 132,
+    "word": 132
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 48,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 32,
+    "word": 32
+   }
+  },
+  "874_kp_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 192,
+    "binding": 768,
+    "both": 384,
+    "joint": 768,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 768,
+    "word": 768
+   },
+   "B": {
+    "active": 504,
+    "all_four": 20,
+    "binding": 372,
+    "both": 40,
+    "joint": 182,
+    "stray": 0,
+    "verb": 576,
+    "whole": 256,
+    "word": 256
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 48,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 3,
+    "binding": 96,
+    "both": 6,
+    "joint": 36,
+    "stray": 0,
+    "verb": 128,
+    "whole": 56,
+    "word": 56
+   }
+  },
+  "874_kp_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 192,
+    "binding": 768,
+    "both": 384,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      0,
+      0
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      0,
+      0
+     ],
+     "exclude": [
+      96,
+      0,
+      0
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      0,
+      0
+     ]
+    },
+    "joint": 768,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 768,
+    "word": 768
+   },
+   "B": {
+    "active": 504,
+    "all_four": 80,
+    "binding": 372,
+    "both": 164,
+    "families": {
+     "across": [
+      64,
+      64,
+      64
+     ],
+     "avoid": [
+      64,
+      0,
+      0
+     ],
+     "distant": [
+      64,
+      26,
+      26
+     ],
+     "long": [
+      64,
+      26,
+      26
+     ],
+     "negative": [
+      64,
+      64,
+      64
+     ],
+     "positive": [
+      64,
+      64,
+      64
+     ],
+     "quantity": [
+      64,
+      64,
+      64
+     ],
+     "reorder": [
+      64,
+      64,
+      64
+     ],
+     "scope": [
+      64,
+      0,
+      0
+     ]
+    },
+    "joint": 372,
+    "stray": 0,
+    "verb": 576,
+    "whole": 372,
+    "word": 372
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 48,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      0,
+      0
+     ],
+     "negative": [
+      24,
+      24,
+      0
+     ],
+     "positive": [
+      24,
+      24,
+      0
+     ],
+     "scope": [
+      24,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 24,
+    "binding": 96,
+    "both": 48,
+    "families": {
+     "exclude": [
+      32,
+      0,
+      0
+     ],
+     "former": [
+      32,
+      32,
+      32
+     ],
+     "ordinal": [
+      32,
+      32,
+      32
+     ],
+     "time": [
+      32,
+      32,
+      32
+     ]
+    },
+    "joint": 96,
+    "stray": 0,
+    "verb": 128,
+    "whole": 96,
+    "word": 96
+   }
+  },
+  "874_no_flip_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 192,
+    "binding": 768,
+    "both": 384,
+    "joint": 768,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 768,
+    "word": 768
+   },
+   "B": {
+    "active": 496,
+    "all_four": 0,
+    "binding": 362,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 134,
+    "word": 134
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 48,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 32,
+    "word": 32
+   }
+  },
+  "874_no_flip_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 192,
+    "binding": 768,
+    "both": 384,
+    "joint": 768,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 768,
+    "word": 768
+   },
+   "B": {
+    "active": 496,
+    "all_four": 20,
+    "binding": 362,
+    "both": 40,
+    "joint": 174,
+    "stray": 0,
+    "verb": 576,
+    "whole": 250,
+    "word": 250
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 48,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 3,
+    "binding": 96,
+    "both": 6,
+    "joint": 36,
+    "stray": 0,
+    "verb": 128,
+    "whole": 56,
+    "word": 56
+   }
+  },
+  "874_no_flip_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 192,
+    "binding": 768,
+    "both": 384,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      0,
+      0
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      0,
+      0
+     ],
+     "exclude": [
+      96,
+      0,
+      0
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      0,
+      0
+     ]
+    },
+    "joint": 768,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 768,
+    "word": 768
+   },
+   "B": {
+    "active": 496,
+    "all_four": 80,
+    "binding": 362,
+    "both": 162,
+    "families": {
+     "across": [
+      64,
+      64,
+      64
+     ],
+     "avoid": [
+      64,
+      0,
+      0
+     ],
+     "distant": [
+      64,
+      14,
+      14
+     ],
+     "long": [
+      64,
+      28,
+      28
+     ],
+     "negative": [
+      64,
+      64,
+      64
+     ],
+     "positive": [
+      64,
+      64,
+      64
+     ],
+     "quantity": [
+      64,
+      64,
+      64
+     ],
+     "reorder": [
+      64,
+      64,
+      64
+     ],
+     "scope": [
+      64,
+      0,
+      0
+     ]
+    },
+    "joint": 362,
+    "stray": 0,
+    "verb": 576,
+    "whole": 362,
+    "word": 362
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 48,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      0,
+      0
+     ],
+     "negative": [
+      24,
+      24,
+      0
+     ],
+     "positive": [
+      24,
+      24,
+      0
+     ],
+     "scope": [
+      24,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 24,
+    "binding": 96,
+    "both": 48,
+    "families": {
+     "exclude": [
+      32,
+      0,
+      0
+     ],
+     "former": [
+      32,
+      32,
+      32
+     ],
+     "ordinal": [
+      32,
+      32,
+      32
+     ],
+     "time": [
+      32,
+      32,
+      32
+     ]
+    },
+    "joint": 96,
+    "stray": 0,
+    "verb": 128,
+    "whole": 96,
+    "word": 96
+   }
+  },
+  "874_short_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 496,
+    "all_four": 0,
+    "binding": 490,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 6,
+    "word": 6
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 128,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 0,
+    "word": 0
+   }
+  },
+  "874_short_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 496,
+    "all_four": 24,
+    "binding": 490,
+    "both": 48,
+    "joint": 230,
+    "stray": 0,
+    "verb": 576,
+    "whole": 234,
+    "word": 234
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 4,
+    "binding": 128,
+    "both": 8,
+    "joint": 48,
+    "stray": 0,
+    "verb": 128,
+    "whole": 48,
+    "word": 48
+   }
+  },
+  "874_short_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      96,
+      96
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      96,
+      96
+     ],
+     "exclude": [
+      96,
+      96,
+      96
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      96,
+      96
+     ]
+    },
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 496,
+    "all_four": 112,
+    "binding": 490,
+    "both": 226,
+    "families": {
+     "across": [
+      64,
+      64,
+      64
+     ],
+     "avoid": [
+      64,
+      64,
+      64
+     ],
+     "distant": [
+      64,
+      14,
+      14
+     ],
+     "long": [
+      64,
+      28,
+      28
+     ],
+     "negative": [
+      64,
+      64,
+      64
+     ],
+     "positive": [
+      64,
+      64,
+      64
+     ],
+     "quantity": [
+      64,
+      64,
+      64
+     ],
+     "reorder": [
+      64,
+      64,
+      64
+     ],
+     "scope": [
+      64,
+      64,
+      64
+     ]
+    },
+    "joint": 490,
+    "stray": 0,
+    "verb": 576,
+    "whole": 490,
+    "word": 490
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      24,
+      0
+     ],
+     "negative": [
+      24,
+      24,
+      0
+     ],
+     "positive": [
+      24,
+      24,
+      0
+     ],
+     "scope": [
+      24,
+      24,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 32,
+    "binding": 128,
+    "both": 64,
+    "families": {
+     "exclude": [
+      32,
+      32,
+      32
+     ],
+     "former": [
+      32,
+      32,
+      32
+     ],
+     "ordinal": [
+      32,
+      32,
+      32
+     ],
+     "time": [
+      32,
+      32,
+      32
+     ]
+    },
+    "joint": 128,
+    "stray": 0,
+    "verb": 128,
+    "whole": 128,
+    "word": 128
+   }
+  },
+  "874_supported_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 576,
+    "all_four": 0,
+    "binding": 576,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 0,
+    "word": 0
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 128,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 0,
+    "word": 0
+   }
+  },
+  "874_supported_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 576,
+    "all_four": 34,
+    "binding": 576,
+    "both": 68,
+    "joint": 276,
+    "stray": 0,
+    "verb": 576,
+    "whole": 276,
+    "word": 276
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 4,
+    "binding": 128,
+    "both": 8,
+    "joint": 48,
+    "stray": 0,
+    "verb": 128,
+    "whole": 48,
+    "word": 48
+   }
+  },
+  "874_supported_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      96,
+      96
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      96,
+      96
+     ],
+     "exclude": [
+      96,
+      96,
+      96
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      96,
+      96
+     ]
+    },
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 576,
+    "all_four": 144,
+    "binding": 576,
+    "both": 288,
+    "families": {
+     "across": [
+      64,
+      64,
+      64
+     ],
+     "avoid": [
+      64,
+      64,
+      64
+     ],
+     "distant": [
+      64,
+      64,
+      64
+     ],
+     "long": [
+      64,
+      64,
+      64
+     ],
+     "negative": [
+      64,
+      64,
+      64
+     ],
+     "positive": [
+      64,
+      64,
+      64
+     ],
+     "quantity": [
+      64,
+      64,
+      64
+     ],
+     "reorder": [
+      64,
+      64,
+      64
+     ],
+     "scope": [
+      64,
+      64,
+      64
+     ]
+    },
+    "joint": 576,
+    "stray": 0,
+    "verb": 576,
+    "whole": 576,
+    "word": 576
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      24,
+      0
+     ],
+     "negative": [
+      24,
+      24,
+      0
+     ],
+     "positive": [
+      24,
+      24,
+      0
+     ],
+     "scope": [
+      24,
+      24,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 32,
+    "binding": 128,
+    "both": 64,
+    "families": {
+     "exclude": [
+      32,
+      32,
+      32
+     ],
+     "former": [
+      32,
+      32,
+      32
+     ],
+     "ordinal": [
+      32,
+      32,
+      32
+     ],
+     "time": [
+      32,
+      32,
+      32
+     ]
+    },
+    "joint": 128,
+    "stray": 0,
+    "verb": 128,
+    "whole": 128,
+    "word": 128
+   }
+  },
+  "875_local_inverse": {
+   "A": {
+    "active": 590,
+    "all_four": 1,
+    "binding": 590,
+    "both": 79,
+    "joint": 590,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 590,
+    "word": 590
+   },
+   "B": {
+    "active": 231,
+    "all_four": 0,
+    "binding": 231,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 0,
+    "word": 0
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 47,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 64,
+    "all_four": 0,
+    "binding": 64,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 0,
+    "word": 0
+   }
+  },
+  "875_local_mixed": {
+   "A": {
+    "active": 590,
+    "all_four": 1,
+    "binding": 590,
+    "both": 79,
+    "joint": 590,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 590,
+    "word": 590
+   },
+   "B": {
+    "active": 231,
+    "all_four": 0,
+    "binding": 231,
+    "both": 0,
+    "joint": 117,
+    "stray": 0,
+    "verb": 576,
+    "whole": 117,
+    "word": 117
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 47,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 64,
+    "all_four": 0,
+    "binding": 64,
+    "both": 1,
+    "joint": 32,
+    "stray": 0,
+    "verb": 128,
+    "whole": 32,
+    "word": 32
+   }
+  },
+  "875_local_usage": {
+   "A": {
+    "active": 590,
+    "all_four": 1,
+    "binding": 590,
+    "both": 79,
+    "families": {
+     "ask": [
+      96,
+      48,
+      48
+     ],
+     "avoid": [
+      96,
+      54,
+      54
+     ],
+     "direct": [
+      96,
+      46,
+      46
+     ],
+     "except": [
+      96,
+      52,
+      52
+     ],
+     "exclude": [
+      96,
+      49,
+      49
+     ],
+     "future": [
+      96,
+      50,
+      50
+     ],
+     "neg": [
+      96,
+      50,
+      50
+     ],
+     "negchoose": [
+      96,
+      47,
+      47
+     ],
+     "negfuture": [
+      96,
+      52,
+      52
+     ],
+     "negtime": [
+      96,
+      45,
+      45
+     ],
+     "night": [
+      96,
+      51,
+      51
+     ],
+     "other": [
+      96,
+      46,
+      46
+     ]
+    },
+    "joint": 590,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 590,
+    "word": 590
+   },
+   "B": {
+    "active": 231,
+    "all_four": 0,
+    "binding": 231,
+    "both": 1,
+    "families": {
+     "across": [
+      64,
+      32,
+      32
+     ],
+     "avoid": [
+      64,
+      33,
+      33
+     ],
+     "distant": [
+      64,
+      0,
+      0
+     ],
+     "long": [
+      64,
+      6,
+      6
+     ],
+     "negative": [
+      64,
+      32,
+      32
+     ],
+     "positive": [
+      64,
+      32,
+      32
+     ],
+     "quantity": [
+      64,
+      32,
+      32
+     ],
+     "reorder": [
+      64,
+      32,
+      32
+     ],
+     "scope": [
+      64,
+      32,
+      32
+     ]
+    },
+    "joint": 231,
+    "stray": 0,
+    "verb": 576,
+    "whole": 231,
+    "word": 231
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 47,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      12,
+      0
+     ],
+     "negative": [
+      24,
+      12,
+      0
+     ],
+     "positive": [
+      24,
+      11,
+      0
+     ],
+     "scope": [
+      24,
+      12,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 64,
+    "all_four": 0,
+    "binding": 64,
+    "both": 2,
+    "families": {
+     "exclude": [
+      32,
+      15,
+      15
+     ],
+     "former": [
+      32,
+      16,
+      16
+     ],
+     "ordinal": [
+      32,
+      18,
+      18
+     ],
+     "time": [
+      32,
+      15,
+      15
+     ]
+    },
+    "joint": 64,
+    "stray": 0,
+    "verb": 128,
+    "whole": 64,
+    "word": 64
+   }
+  },
+  "875_ordered_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 480,
+    "all_four": 0,
+    "binding": 480,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 0,
+    "word": 0
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 128,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 0,
+    "word": 0
+   }
+  },
+  "875_ordered_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 480,
+    "all_four": 24,
+    "binding": 480,
+    "both": 48,
+    "joint": 224,
+    "stray": 0,
+    "verb": 576,
+    "whole": 224,
+    "word": 224
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 4,
+    "binding": 128,
+    "both": 8,
+    "joint": 48,
+    "stray": 0,
+    "verb": 128,
+    "whole": 48,
+    "word": 48
+   }
+  },
+  "875_ordered_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      96,
+      96
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      96,
+      96
+     ],
+     "exclude": [
+      96,
+      96,
+      96
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      96,
+      96
+     ]
+    },
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 480,
+    "all_four": 112,
+    "binding": 480,
+    "both": 224,
+    "families": {
+     "across": [
+      64,
+      64,
+      64
+     ],
+     "avoid": [
+      64,
+      64,
+      64
+     ],
+     "distant": [
+      64,
+      0,
+      0
+     ],
+     "long": [
+      64,
+      32,
+      32
+     ],
+     "negative": [
+      64,
+      64,
+      64
+     ],
+     "positive": [
+      64,
+      64,
+      64
+     ],
+     "quantity": [
+      64,
+      64,
+      64
+     ],
+     "reorder": [
+      64,
+      64,
+      64
+     ],
+     "scope": [
+      64,
+      64,
+      64
+     ]
+    },
+    "joint": 480,
+    "stray": 0,
+    "verb": 576,
+    "whole": 480,
+    "word": 480
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      24,
+      0
+     ],
+     "negative": [
+      24,
+      24,
+      0
+     ],
+     "positive": [
+      24,
+      24,
+      0
+     ],
+     "scope": [
+      24,
+      24,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 32,
+    "binding": 128,
+    "both": 64,
+    "families": {
+     "exclude": [
+      32,
+      32,
+      32
+     ],
+     "former": [
+      32,
+      32,
+      32
+     ],
+     "ordinal": [
+      32,
+      32,
+      32
+     ],
+     "time": [
+      32,
+      32,
+      32
+     ]
+    },
+    "joint": 128,
+    "stray": 0,
+    "verb": 128,
+    "whole": 128,
+    "word": 128
+   }
+  },
+  "875_reverse_inverse": {
+   "A": {
+    "active": 577,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 0,
+    "word": 0
+   },
+   "B": {
+    "active": 234,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 234,
+    "word": 234
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 61,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 61,
+    "word": 61
+   }
+  },
+  "875_reverse_mixed": {
+   "A": {
+    "active": 577,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 0,
+    "word": 0
+   },
+   "B": {
+    "active": 234,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 125,
+    "word": 125
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 61,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 43,
+    "word": 43
+   }
+  },
+  "875_reverse_usage": {
+   "A": {
+    "active": 577,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "families": {
+     "ask": [
+      96,
+      0,
+      0
+     ],
+     "avoid": [
+      96,
+      0,
+      0
+     ],
+     "direct": [
+      96,
+      0,
+      0
+     ],
+     "except": [
+      96,
+      0,
+      0
+     ],
+     "exclude": [
+      96,
+      0,
+      0
+     ],
+     "future": [
+      96,
+      0,
+      0
+     ],
+     "neg": [
+      96,
+      0,
+      0
+     ],
+     "negchoose": [
+      96,
+      0,
+      0
+     ],
+     "negfuture": [
+      96,
+      0,
+      0
+     ],
+     "negtime": [
+      96,
+      0,
+      0
+     ],
+     "night": [
+      96,
+      0,
+      0
+     ],
+     "other": [
+      96,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 0,
+    "word": 0
+   },
+   "B": {
+    "active": 234,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "families": {
+     "across": [
+      64,
+      0,
+      0
+     ],
+     "avoid": [
+      64,
+      0,
+      0
+     ],
+     "distant": [
+      64,
+      0,
+      0
+     ],
+     "long": [
+      64,
+      0,
+      0
+     ],
+     "negative": [
+      64,
+      0,
+      0
+     ],
+     "positive": [
+      64,
+      0,
+      0
+     ],
+     "quantity": [
+      64,
+      0,
+      0
+     ],
+     "reorder": [
+      64,
+      0,
+      0
+     ],
+     "scope": [
+      64,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 0,
+    "word": 0
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      0,
+      0
+     ],
+     "negative": [
+      24,
+      0,
+      0
+     ],
+     "positive": [
+      24,
+      0,
+      0
+     ],
+     "scope": [
+      24,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 61,
+    "all_four": 0,
+    "binding": 0,
+    "both": 0,
+    "families": {
+     "exclude": [
+      32,
+      0,
+      0
+     ],
+     "former": [
+      32,
+      0,
+      0
+     ],
+     "ordinal": [
+      32,
+      0,
+      0
+     ],
+     "time": [
+      32,
+      0,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 0,
+    "word": 0
+   }
+  },
+  "875_same_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 512,
+    "all_four": 0,
+    "binding": 512,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 0,
+    "word": 0
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 128,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 0,
+    "word": 0
+   }
+  },
+  "875_same_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 512,
+    "all_four": 28,
+    "binding": 512,
+    "both": 56,
+    "joint": 240,
+    "stray": 0,
+    "verb": 576,
+    "whole": 240,
+    "word": 240
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 4,
+    "binding": 128,
+    "both": 8,
+    "joint": 48,
+    "stray": 0,
+    "verb": 128,
+    "whole": 48,
+    "word": 48
+   }
+  },
+  "875_same_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      96,
+      96
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      96,
+      96
+     ],
+     "exclude": [
+      96,
+      96,
+      96
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      96,
+      96
+     ]
+    },
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 512,
+    "all_four": 128,
+    "binding": 512,
+    "both": 256,
+    "families": {
+     "across": [
+      64,
+      64,
+      64
+     ],
+     "avoid": [
+      64,
+      64,
+      64
+     ],
+     "distant": [
+      64,
+      0,
+      0
+     ],
+     "long": [
+      64,
+      64,
+      64
+     ],
+     "negative": [
+      64,
+      64,
+      64
+     ],
+     "positive": [
+      64,
+      64,
+      64
+     ],
+     "quantity": [
+      64,
+      64,
+      64
+     ],
+     "reorder": [
+      64,
+      64,
+      64
+     ],
+     "scope": [
+      64,
+      64,
+      64
+     ]
+    },
+    "joint": 512,
+    "stray": 0,
+    "verb": 576,
+    "whole": 512,
+    "word": 512
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      24,
+      0
+     ],
+     "negative": [
+      24,
+      24,
+      0
+     ],
+     "positive": [
+      24,
+      24,
+      0
+     ],
+     "scope": [
+      24,
+      24,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 32,
+    "binding": 128,
+    "both": 64,
+    "families": {
+     "exclude": [
+      32,
+      32,
+      32
+     ],
+     "former": [
+      32,
+      32,
+      32
+     ],
+     "ordinal": [
+      32,
+      32,
+      32
+     ],
+     "time": [
+      32,
+      32,
+      32
+     ]
+    },
+    "joint": 128,
+    "stray": 0,
+    "verb": 128,
+    "whole": 128,
+    "word": 128
+   }
+  },
+  "875_shared_inverse": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 496,
+    "all_four": 0,
+    "binding": 490,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 576,
+    "whole": 6,
+    "word": 6
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 0,
+    "binding": 128,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 128,
+    "whole": 0,
+    "word": 0
+   }
+  },
+  "875_shared_mixed": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 496,
+    "all_four": 24,
+    "binding": 490,
+    "both": 48,
+    "joint": 230,
+    "stray": 0,
+    "verb": 576,
+    "whole": 234,
+    "word": 234
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 4,
+    "binding": 128,
+    "both": 8,
+    "joint": 48,
+    "stray": 0,
+    "verb": 128,
+    "whole": 48,
+    "word": 48
+   }
+  },
+  "875_shared_usage": {
+   "A": {
+    "active": 1152,
+    "all_four": 288,
+    "binding": 1152,
+    "both": 576,
+    "families": {
+     "ask": [
+      96,
+      96,
+      96
+     ],
+     "avoid": [
+      96,
+      96,
+      96
+     ],
+     "direct": [
+      96,
+      96,
+      96
+     ],
+     "except": [
+      96,
+      96,
+      96
+     ],
+     "exclude": [
+      96,
+      96,
+      96
+     ],
+     "future": [
+      96,
+      96,
+      96
+     ],
+     "neg": [
+      96,
+      96,
+      96
+     ],
+     "negchoose": [
+      96,
+      96,
+      96
+     ],
+     "negfuture": [
+      96,
+      96,
+      96
+     ],
+     "negtime": [
+      96,
+      96,
+      96
+     ],
+     "night": [
+      96,
+      96,
+      96
+     ],
+     "other": [
+      96,
+      96,
+      96
+     ]
+    },
+    "joint": 1152,
+    "stray": 0,
+    "verb": 1152,
+    "whole": 1152,
+    "word": 1152
+   },
+   "B": {
+    "active": 496,
+    "all_four": 112,
+    "binding": 490,
+    "both": 226,
+    "families": {
+     "across": [
+      64,
+      64,
+      64
+     ],
+     "avoid": [
+      64,
+      64,
+      64
+     ],
+     "distant": [
+      64,
+      14,
+      14
+     ],
+     "long": [
+      64,
+      28,
+      28
+     ],
+     "negative": [
+      64,
+      64,
+      64
+     ],
+     "positive": [
+      64,
+      64,
+      64
+     ],
+     "quantity": [
+      64,
+      64,
+      64
+     ],
+     "reorder": [
+      64,
+      64,
+      64
+     ],
+     "scope": [
+      64,
+      64,
+      64
+     ]
+    },
+    "joint": 490,
+    "stray": 0,
+    "verb": 576,
+    "whole": 490,
+    "word": 490
+   },
+   "C": {
+    "active": 0,
+    "all_four": 0,
+    "binding": 96,
+    "both": 0,
+    "families": {
+     "avoid": [
+      24,
+      24,
+      0
+     ],
+     "negative": [
+      24,
+      24,
+      0
+     ],
+     "positive": [
+      24,
+      24,
+      0
+     ],
+     "scope": [
+      24,
+      24,
+      0
+     ]
+    },
+    "joint": 0,
+    "stray": 0,
+    "verb": 96,
+    "whole": 0,
+    "word": 0
+   },
+   "D": {
+    "active": 128,
+    "all_four": 32,
+    "binding": 128,
+    "both": 64,
+    "families": {
+     "exclude": [
+      32,
+      32,
+      32
+     ],
+     "former": [
+      32,
+      32,
+      32
+     ],
+     "ordinal": [
+      32,
+      32,
+      32
+     ],
+     "time": [
+      32,
+      32,
+      32
+     ]
+    },
+    "joint": 128,
+    "stray": 0,
+    "verb": 128,
+    "whole": 128,
+    "word": 128
+   }
+  }
+ },
+ "panels": {
+  "A": {
+   "eligible_per_row": 2,
+   "max_tokens": 18,
+   "nouns": 24,
+   "pairs": 576,
+   "patterns": {
+    "1": 1152
+   },
+   "quartets": 288,
+   "rows": 1152
+  },
+  "B": {
+   "eligible_per_row": 2,
+   "max_tokens": 475,
+   "nouns": 20,
+   "pairs": 288,
+   "patterns": {
+    "1": 448,
+    "3": 64,
+    "5": 64
+   },
+   "quartets": 144,
+   "rows": 576
+  },
+  "C": {
+   "eligible_per_row": 0,
+   "max_tokens": 19,
+   "nouns": 15,
+   "pairs": 48,
+   "patterns": {
+    "1": 96
+   },
+   "quartets": 24,
+   "rows": 96
+  },
+  "D": {
+   "eligible_per_row": 2,
+   "max_tokens": 17,
+   "nouns": 16,
+   "pairs": 64,
+   "patterns": {
+    "1": 128
+   },
+   "quartets": 32,
+   "rows": 128
+  }
+ },
+ "posthoc": [
+  875,
+  876
+ ],
+ "raw_token_errors": 0,
+ "rows": 1952,
+ "tokens": 75920,
+ "transfer": {
+  "context": {
+   "balanced": 0.5023510971786834,
+   "correct": 25,
+   "exploratory_upper_p": 0.5384923015396921,
+   "identity": 51,
+   "neighbor_same": 24,
+   "shuffle_mean": 24.4108
+  },
+  "prior": {
+   "balanced": 0.3996865203761756,
+   "correct": 20,
+   "exploratory_upper_p": 0.9482103579284143,
+   "identity": 51,
+   "neighbor_same": 22,
+   "shuffle_mean": 24.6268
+  },
+  "routing": {
+   "balanced": 0.5195924764890283,
+   "correct": 26,
+   "exploratory_upper_p": 0.489502099580084,
+   "identity": 51,
+   "neighbor_same": 20,
+   "shuffle_mean": 24.8832
+  }
+ },
+ "updates": 0,
+ "wrong_selected_ids": {
+  "874_full": {
+   "distant": {
+    "14194": 50
+   },
+   "long": {
+    "108880": 2,
+    "14194": 30,
+    "30390": 2,
+    "60032": 2
+   }
+  },
+  "875_ordered": {
+   "distant": {
+    "14194": 32,
+    "1665": 32
+   },
+   "long": {
+    "14194": 32
+   }
+  },
+  "875_same": {
+   "distant": {
+    "14194": 32,
+    "1665": 32
+   },
+   "long": {}
+  }
+ }
+}
