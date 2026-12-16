@@ -18,6 +18,10 @@ Can a decoder preserve who did what to whom when wording and word order change? 
 | V624 · relative pronoun order | Same output / with correct initial links and coverage | 720 / 1,929 · 466 / 1,929 |
 | V624 · longer web English | Over 24 lexical units, surface / with initial links | 7 / 199 · 0 / 199 |
 
+**16 December 2026** · [426M / 48M GPU 대조 및 어순 실험](docs/2026-12-16/width.md) · [Verify counts](studies/event-web/verify_width.py)
+
+Both new 15-layer event encoders completed 392 updates. On 519 longer development sentences, the 48M and 426M branches recovered 48.38% and 47.49% of distant labeled links. Holding the 426M graphs fixed, a new ordering model increased normalized sequence matches from 774 to 881 of 3,329 sentences. Only one long sentence passed the joint check. The earlier memory stop is documented below.
+
 **16 December 2026** · [장문 관계와 계산 비용](docs/2026-12-16/interval.md) · [Check counts](studies/event-web/verify_interval.py)
 
 On 519 longer development sentences, first-pass labeled accuracy at distances of five or more positions increased from 46.26% to 51.44% after targeted training. Nearer links regressed. No long sentence passed the full joint check. A separate 426M prototype stopped at its memory limit before the first optimizer step.
