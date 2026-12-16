@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**16 December 2026** | [Testing transfer from noun meaning to verb choice](docs/2026-12-16/noun-transfer.md) | [Study package](studies/noun-transfer/README.md)
+
 **16 December 2026** | [Testing lexical meaning against article shortcuts](docs/2026-12-16/lexical-transfer.md) | [Study package](studies/lexical-transfer/README.md)
 
 **16 December 2026** | [Word meaning across contexts](docs/2026-12-16/word-meaning.md) | [Study package](studies/word-meaning/README.md)
