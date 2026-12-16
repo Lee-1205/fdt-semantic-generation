@@ -1,0 +1,1420 @@
+{
+ "runs": {
+  "726": {
+   "plan": "cb4b9010c5bda6adb4f0acbc35d2945f1c156468af02f651d5adbf5bf455dab1",
+   "result": "0661bef2da4c3b0c6d2449996af05f0184d0bf1e33051f6e68ea58f566c367ef",
+   "exports": {
+    "packets.pt": "f35624ef4d35764a37940bcb0c8719f326ed68021c4d7be014ae2bc630dad080",
+    "outputs.json": "efae228948ef880a2900f7eb420a5667c66dafc34730af97730c2172e7c11e6d"
+   },
+   "gate": "3ea166f98b06f77a4309e094951e83c861e022a11641fdced2b37676f4b6c8fb",
+   "params": 1297,
+   "calls": 627,
+   "updates": 224,
+   "exposure": 13520,
+   "aux": 0,
+   "time": 19.665337324142456,
+   "min_ram": 20037660672,
+   "full_states": [
+    "2b1de5226632cd2a14c51a1f8cc80b2b5b3127e654f5fc77b0de6f6eb1295c0e",
+    "2361959d950facc2547084dab1a2b2888ea4bc9397127b5cd6f4cf91bc09f84f",
+    "8e43703974e006fecd19f99f0aeff3ba9831a086a8f13ec417c29d60e80fd477",
+    "b6471577cde792c038624046e58d0139836d70aa71e87c65980f4abcdaa07b61",
+    "85a6d7e7707bafefdc2c4bb33dce8ef91df1cff033728b48386e6d11f68aa238"
+   ],
+   "train": [
+    {
+     "epoch": 1,
+     "loss": 0.5376319090642873,
+     "correct": 587,
+     "aux": null
+    },
+    {
+     "epoch": 2,
+     "loss": 0.2867831071982017,
+     "correct": 748,
+     "aux": null
+    },
+    {
+     "epoch": 3,
+     "loss": 0.1918828648222974,
+     "correct": 785,
+     "aux": null
+    },
+    {
+     "epoch": 4,
+     "loss": 0.15919020426343883,
+     "correct": 791,
+     "aux": null
+    },
+    {
+     "epoch": 5,
+     "loss": 0.14997263874351627,
+     "correct": 797,
+     "aux": null
+    },
+    {
+     "epoch": 6,
+     "loss": 0.14162191229282753,
+     "correct": 799,
+     "aux": null
+    },
+    {
+     "epoch": 7,
+     "loss": 0.1352392093140698,
+     "correct": 797,
+     "aux": null
+    },
+    {
+     "epoch": 8,
+     "loss": 0.1316108132078803,
+     "correct": 801,
+     "aux": null
+    },
+    {
+     "epoch": 9,
+     "loss": 0.12901887364200587,
+     "correct": 802,
+     "aux": null
+    },
+    {
+     "epoch": 10,
+     "loss": 0.12874409985348317,
+     "correct": 800,
+     "aux": null
+    },
+    {
+     "epoch": 11,
+     "loss": 0.1274606848609518,
+     "correct": 800,
+     "aux": null
+    },
+    {
+     "epoch": 12,
+     "loss": 0.12508711971827513,
+     "correct": 798,
+     "aux": null
+    },
+    {
+     "epoch": 13,
+     "loss": 0.12493850176150982,
+     "correct": 803,
+     "aux": null
+    },
+    {
+     "epoch": 14,
+     "loss": 0.11884131838055052,
+     "correct": 807,
+     "aux": null
+    },
+    {
+     "epoch": 15,
+     "loss": 0.1205244440938065,
+     "correct": 801,
+     "aux": null
+    },
+    {
+     "epoch": 16,
+     "loss": 0.12153950734559954,
+     "correct": 803,
+     "aux": null
+    }
+   ]
+  },
+  "727": {
+   "plan": "0eeafb860db05370c67a0fb7410a394808907db24541301a2b1cd06de494f814",
+   "result": "8b764ee2bfb3ad7e1faac4003659c5007488418433e8d691c302d4a0743257ca",
+   "exports": {
+    "packets.pt": "3c09ae6106d5f646a79179d442a63bddea38122a2b3cc26d87b79e419de428a6",
+    "outputs.json": "63886ab4a37fc05f77de2db6aeee5679a6f3f4dad51d45926bd84a4ad93bfa6a"
+   },
+   "gate": "b4ae030387de9f401bf005a3f7a0a64583daca0c0ff665a9ccd4bbcd28424682",
+   "params": 8426,
+   "calls": 646,
+   "updates": 224,
+   "exposure": 13520,
+   "aux": 217664,
+   "time": 19.40589165687561,
+   "min_ram": 20029542400,
+   "full_states": [
+    "a80fce70d7a53e957e472cf504aff5af45c703850430a298be4a72a6cb673493",
+    "cd7d950cc081cf022b09792443a1f5fa7057796876559a7d1901b05c2bde3416",
+    "2857ddb75dff1962a259a907e31b5bedc74a8aa755ae049eafd288a42533a608",
+    "6da308c1c81a32d5aa075329992f15d1b6c1fae10b0552ec1cef62bc9e7c23b8",
+    "399084f526578881858135a95eb6b6ae77cf9a7985892fb7fb0ff3393cd49e79"
+   ],
+   "train": [
+    {
+     "epoch": 1,
+     "loss": 0.5226940997958889,
+     "correct": 585,
+     "aux": 0.7583135852775865
+    },
+    {
+     "epoch": 2,
+     "loss": 0.28966656006299535,
+     "correct": 735,
+     "aux": 0.6346242562948483
+    },
+    {
+     "epoch": 3,
+     "loss": 0.1920010388955562,
+     "correct": 781,
+     "aux": 0.5814075943863557
+    },
+    {
+     "epoch": 4,
+     "loss": 0.15360956650513868,
+     "correct": 800,
+     "aux": 0.5797054059748719
+    },
+    {
+     "epoch": 5,
+     "loss": 0.1520339457770071,
+     "correct": 800,
+     "aux": 0.5562297162046436
+    },
+    {
+     "epoch": 6,
+     "loss": 0.1315244054741408,
+     "correct": 803,
+     "aux": 0.5485267659752764
+    },
+    {
+     "epoch": 7,
+     "loss": 0.12970126599690618,
+     "correct": 802,
+     "aux": 0.538561735651627
+    },
+    {
+     "epoch": 8,
+     "loss": 0.12156070419669857,
+     "correct": 804,
+     "aux": 0.5409682019252491
+    },
+    {
+     "epoch": 9,
+     "loss": 0.11935230526389808,
+     "correct": 806,
+     "aux": 0.5321688295917909
+    },
+    {
+     "epoch": 10,
+     "loss": 0.11917768870122157,
+     "correct": 808,
+     "aux": 0.5271486202887457
+    },
+    {
+     "epoch": 11,
+     "loss": 0.11280512742742278,
+     "correct": 813,
+     "aux": 0.5216105625020234
+    },
+    {
+     "epoch": 12,
+     "loss": 0.11174669181101421,
+     "correct": 810,
+     "aux": 0.5206811926323538
+    },
+    {
+     "epoch": 13,
+     "loss": 0.11255879088266361,
+     "correct": 811,
+     "aux": 0.518815789861351
+    },
+    {
+     "epoch": 14,
+     "loss": 0.11456976655495943,
+     "correct": 803,
+     "aux": 0.5195696414025242
+    },
+    {
+     "epoch": 15,
+     "loss": 0.107028643602847,
+     "correct": 813,
+     "aux": 0.5129516402856983
+    },
+    {
+     "epoch": 16,
+     "loss": 0.11386525905387994,
+     "correct": 805,
+     "aux": 0.513333358849823
+    }
+   ]
+  },
+  "728": {
+   "plan": "8b46ed703b8d9bdf5899a12e08b27218785952e52d4ea6ddc6da2a1564260879",
+   "result": "c8a60aa6441ea07d0d2d479c09cd1538c440519ea994248d63f1051ba9b009f9",
+   "exports": {
+    "packets.pt": "353e68386acfa69d9b49da70cc2122a289c3d81209301d80dfe9e729858c8caa",
+    "outputs.json": "dfe31c051de327c3a14046c68441e9daf161333329a15bbba3a896ffdff946e0"
+   },
+   "gate": "b4ae030387de9f401bf005a3f7a0a64583daca0c0ff665a9ccd4bbcd28424682",
+   "params": 8426,
+   "calls": 326,
+   "updates": 0,
+   "exposure": 0,
+   "aux": 0,
+   "time": 13.744190216064453,
+   "min_ram": 20065538048,
+   "full_states": [],
+   "train": []
+  }
+ },
+ "web": {
+  "726": {
+   "n": 496,
+   "scored": 43,
+   "graph_changed": 0,
+   "text_changed": 0
+  },
+  "727": {
+   "n": 496,
+   "scored": 43,
+   "graph_changed": 0,
+   "text_changed": 0
+  },
+  "728": {
+   "n": 496,
+   "scored": 43,
+   "graph_changed": 0,
+   "text_changed": 0
+  }
+ },
+ "panels": {
+  "old_all": {
+   "same": {
+    "n": 30,
+    "head": 21,
+    "amount": 30,
+    "sub": 27,
+    "local": 18,
+    "readable": 18,
+    "seq": 18,
+    "canonical": 18,
+    "bind": 30,
+    "complement": 30,
+    "mark": 30,
+    "matrix": 30,
+    "local_matrix": 18,
+    "joint": 15,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "one": {
+    "n": 30,
+    "head": 27,
+    "amount": 30,
+    "sub": 27,
+    "local": 24,
+    "readable": 24,
+    "seq": 24,
+    "canonical": 24,
+    "bind": 30,
+    "complement": 30,
+    "mark": 30,
+    "matrix": 30,
+    "local_matrix": 24,
+    "joint": 21,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "both": {
+    "n": 30,
+    "head": 27,
+    "amount": 30,
+    "sub": 27,
+    "local": 24,
+    "readable": 24,
+    "seq": 24,
+    "canonical": 24,
+    "bind": 30,
+    "complement": 30,
+    "mark": 30,
+    "matrix": 30,
+    "local_matrix": 24,
+    "joint": 21,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "adjacent": {
+    "n": 30,
+    "head": 30,
+    "amount": 30,
+    "sub": 27,
+    "local": 27,
+    "readable": 27,
+    "seq": 27,
+    "canonical": 27,
+    "bind": 30,
+    "complement": 30,
+    "mark": 30,
+    "matrix": 30,
+    "local_matrix": 27,
+    "joint": 24,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "small": {
+    "n": 30,
+    "head": 24,
+    "amount": 30,
+    "sub": 27,
+    "local": 21,
+    "readable": 21,
+    "seq": 21,
+    "canonical": 21,
+    "bind": 30,
+    "complement": 30,
+    "mark": 30,
+    "matrix": 30,
+    "local_matrix": 21,
+    "joint": 18,
+    "misleading": 0,
+    "unknown": 0
+   }
+  },
+  "triplet_all": {
+   "same": {
+    "n": 60,
+    "head": 39,
+    "amount": 60,
+    "sub": 59,
+    "local": 38,
+    "readable": 35,
+    "seq": 22,
+    "canonical": 36,
+    "bind": 60,
+    "complement": 60,
+    "mark": 60,
+    "matrix": 60,
+    "local_matrix": 38,
+    "joint": 32,
+    "misleading": 3,
+    "unknown": 6
+   },
+   "one": {
+    "n": 60,
+    "head": 52,
+    "amount": 60,
+    "sub": 59,
+    "local": 51,
+    "readable": 48,
+    "seq": 33,
+    "canonical": 47,
+    "bind": 60,
+    "complement": 60,
+    "mark": 60,
+    "matrix": 60,
+    "local_matrix": 51,
+    "joint": 43,
+    "misleading": 3,
+    "unknown": 6
+   },
+   "both": {
+    "n": 60,
+    "head": 52,
+    "amount": 60,
+    "sub": 59,
+    "local": 51,
+    "readable": 48,
+    "seq": 33,
+    "canonical": 47,
+    "bind": 60,
+    "complement": 60,
+    "mark": 60,
+    "matrix": 60,
+    "local_matrix": 51,
+    "joint": 43,
+    "misleading": 3,
+    "unknown": 6
+   },
+   "adjacent": {
+    "n": 60,
+    "head": 40,
+    "amount": 60,
+    "sub": 59,
+    "local": 39,
+    "readable": 37,
+    "seq": 51,
+    "canonical": 51,
+    "bind": 60,
+    "complement": 60,
+    "mark": 60,
+    "matrix": 60,
+    "local_matrix": 39,
+    "joint": 33,
+    "misleading": 17,
+    "unknown": 6
+   },
+   "small": {
+    "n": 60,
+    "head": 42,
+    "amount": 60,
+    "sub": 59,
+    "local": 41,
+    "readable": 39,
+    "seq": 28,
+    "canonical": 40,
+    "bind": 60,
+    "complement": 60,
+    "mark": 60,
+    "matrix": 60,
+    "local_matrix": 41,
+    "joint": 34,
+    "misleading": 5,
+    "unknown": 6
+   }
+  },
+  "triplet_count": {
+   "same": {
+    "n": 20,
+    "head": 3,
+    "amount": 20,
+    "sub": 19,
+    "local": 2,
+    "readable": 1,
+    "seq": 2,
+    "canonical": 2,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 2,
+    "joint": 1,
+    "misleading": 0,
+    "unknown": 2
+   },
+   "one": {
+    "n": 20,
+    "head": 16,
+    "amount": 20,
+    "sub": 19,
+    "local": 15,
+    "readable": 14,
+    "seq": 13,
+    "canonical": 13,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 15,
+    "joint": 12,
+    "misleading": 0,
+    "unknown": 2
+   },
+   "both": {
+    "n": 20,
+    "head": 16,
+    "amount": 20,
+    "sub": 19,
+    "local": 15,
+    "readable": 14,
+    "seq": 13,
+    "canonical": 13,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 15,
+    "joint": 12,
+    "misleading": 0,
+    "unknown": 2
+   },
+   "adjacent": {
+    "n": 20,
+    "head": 20,
+    "amount": 20,
+    "sub": 19,
+    "local": 19,
+    "readable": 18,
+    "seq": 17,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 19,
+    "joint": 16,
+    "misleading": 0,
+    "unknown": 2
+   },
+   "small": {
+    "n": 20,
+    "head": 9,
+    "amount": 20,
+    "sub": 19,
+    "local": 8,
+    "readable": 7,
+    "seq": 6,
+    "canonical": 6,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 8,
+    "joint": 5,
+    "misleading": 0,
+    "unknown": 2
+   }
+  },
+  "triplet_action": {
+   "same": {
+    "n": 20,
+    "head": 20,
+    "amount": 20,
+    "sub": 20,
+    "local": 20,
+    "readable": 19,
+    "seq": 17,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 20,
+    "joint": 17,
+    "misleading": 0,
+    "unknown": 2
+   },
+   "one": {
+    "n": 20,
+    "head": 20,
+    "amount": 20,
+    "sub": 20,
+    "local": 20,
+    "readable": 19,
+    "seq": 17,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 20,
+    "joint": 17,
+    "misleading": 0,
+    "unknown": 2
+   },
+   "both": {
+    "n": 20,
+    "head": 20,
+    "amount": 20,
+    "sub": 20,
+    "local": 20,
+    "readable": 19,
+    "seq": 17,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 20,
+    "joint": 17,
+    "misleading": 0,
+    "unknown": 2
+   },
+   "adjacent": {
+    "n": 20,
+    "head": 20,
+    "amount": 20,
+    "sub": 20,
+    "local": 20,
+    "readable": 19,
+    "seq": 17,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 20,
+    "joint": 17,
+    "misleading": 0,
+    "unknown": 2
+   },
+   "small": {
+    "n": 20,
+    "head": 20,
+    "amount": 20,
+    "sub": 20,
+    "local": 20,
+    "readable": 19,
+    "seq": 17,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 20,
+    "joint": 17,
+    "misleading": 0,
+    "unknown": 2
+   }
+  },
+  "triplet_initial": {
+   "same": {
+    "n": 20,
+    "head": 16,
+    "amount": 20,
+    "sub": 20,
+    "local": 16,
+    "readable": 15,
+    "seq": 3,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 16,
+    "joint": 14,
+    "misleading": 3,
+    "unknown": 2
+   },
+   "one": {
+    "n": 20,
+    "head": 16,
+    "amount": 20,
+    "sub": 20,
+    "local": 16,
+    "readable": 15,
+    "seq": 3,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 16,
+    "joint": 14,
+    "misleading": 3,
+    "unknown": 2
+   },
+   "both": {
+    "n": 20,
+    "head": 16,
+    "amount": 20,
+    "sub": 20,
+    "local": 16,
+    "readable": 15,
+    "seq": 3,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 16,
+    "joint": 14,
+    "misleading": 3,
+    "unknown": 2
+   },
+   "adjacent": {
+    "n": 20,
+    "head": 0,
+    "amount": 20,
+    "sub": 20,
+    "local": 0,
+    "readable": 0,
+    "seq": 17,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 0,
+    "joint": 0,
+    "misleading": 17,
+    "unknown": 2
+   },
+   "small": {
+    "n": 20,
+    "head": 13,
+    "amount": 20,
+    "sub": 20,
+    "local": 13,
+    "readable": 13,
+    "seq": 5,
+    "canonical": 17,
+    "bind": 20,
+    "complement": 20,
+    "mark": 20,
+    "matrix": 20,
+    "local_matrix": 13,
+    "joint": 12,
+    "misleading": 5,
+    "unknown": 2
+   }
+  },
+  "embedded_all": {
+   "same": {
+    "n": 36,
+    "head": 25,
+    "amount": 36,
+    "sub": 36,
+    "local": 25,
+    "readable": 25,
+    "seq": 29,
+    "canonical": 30,
+    "bind": 36,
+    "complement": 36,
+    "mark": 36,
+    "matrix": 36,
+    "local_matrix": 25,
+    "joint": 21,
+    "misleading": 9,
+    "unknown": 0
+   },
+   "one": {
+    "n": 36,
+    "head": 25,
+    "amount": 36,
+    "sub": 36,
+    "local": 25,
+    "readable": 25,
+    "seq": 29,
+    "canonical": 30,
+    "bind": 36,
+    "complement": 36,
+    "mark": 36,
+    "matrix": 36,
+    "local_matrix": 25,
+    "joint": 21,
+    "misleading": 9,
+    "unknown": 0
+   },
+   "both": {
+    "n": 36,
+    "head": 35,
+    "amount": 36,
+    "sub": 36,
+    "local": 35,
+    "readable": 35,
+    "seq": 21,
+    "canonical": 30,
+    "bind": 36,
+    "complement": 36,
+    "mark": 36,
+    "matrix": 36,
+    "local_matrix": 35,
+    "joint": 29,
+    "misleading": 1,
+    "unknown": 0
+   },
+   "adjacent": {
+    "n": 36,
+    "head": 24,
+    "amount": 36,
+    "sub": 36,
+    "local": 24,
+    "readable": 24,
+    "seq": 30,
+    "canonical": 30,
+    "bind": 36,
+    "complement": 36,
+    "mark": 36,
+    "matrix": 36,
+    "local_matrix": 24,
+    "joint": 20,
+    "misleading": 10,
+    "unknown": 0
+   }
+  },
+  "embedded_count": {
+   "same": {
+    "n": 12,
+    "head": 12,
+    "amount": 12,
+    "sub": 12,
+    "local": 12,
+    "readable": 12,
+    "seq": 10,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 12,
+    "joint": 10,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "one": {
+    "n": 12,
+    "head": 12,
+    "amount": 12,
+    "sub": 12,
+    "local": 12,
+    "readable": 12,
+    "seq": 10,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 12,
+    "joint": 10,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "both": {
+    "n": 12,
+    "head": 12,
+    "amount": 12,
+    "sub": 12,
+    "local": 12,
+    "readable": 12,
+    "seq": 10,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 12,
+    "joint": 10,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "adjacent": {
+    "n": 12,
+    "head": 12,
+    "amount": 12,
+    "sub": 12,
+    "local": 12,
+    "readable": 12,
+    "seq": 10,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 12,
+    "joint": 10,
+    "misleading": 0,
+    "unknown": 0
+   }
+  },
+  "embedded_action": {
+   "same": {
+    "n": 12,
+    "head": 12,
+    "amount": 12,
+    "sub": 12,
+    "local": 12,
+    "readable": 12,
+    "seq": 10,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 12,
+    "joint": 10,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "one": {
+    "n": 12,
+    "head": 12,
+    "amount": 12,
+    "sub": 12,
+    "local": 12,
+    "readable": 12,
+    "seq": 10,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 12,
+    "joint": 10,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "both": {
+    "n": 12,
+    "head": 12,
+    "amount": 12,
+    "sub": 12,
+    "local": 12,
+    "readable": 12,
+    "seq": 10,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 12,
+    "joint": 10,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "adjacent": {
+    "n": 12,
+    "head": 12,
+    "amount": 12,
+    "sub": 12,
+    "local": 12,
+    "readable": 12,
+    "seq": 10,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 12,
+    "joint": 10,
+    "misleading": 0,
+    "unknown": 0
+   }
+  },
+  "embedded_initial": {
+   "same": {
+    "n": 12,
+    "head": 1,
+    "amount": 12,
+    "sub": 12,
+    "local": 1,
+    "readable": 1,
+    "seq": 9,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 1,
+    "joint": 1,
+    "misleading": 9,
+    "unknown": 0
+   },
+   "one": {
+    "n": 12,
+    "head": 1,
+    "amount": 12,
+    "sub": 12,
+    "local": 1,
+    "readable": 1,
+    "seq": 9,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 1,
+    "joint": 1,
+    "misleading": 9,
+    "unknown": 0
+   },
+   "both": {
+    "n": 12,
+    "head": 11,
+    "amount": 12,
+    "sub": 12,
+    "local": 11,
+    "readable": 11,
+    "seq": 1,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 11,
+    "joint": 9,
+    "misleading": 1,
+    "unknown": 0
+   },
+   "adjacent": {
+    "n": 12,
+    "head": 0,
+    "amount": 12,
+    "sub": 12,
+    "local": 0,
+    "readable": 0,
+    "seq": 10,
+    "canonical": 10,
+    "bind": 12,
+    "complement": 12,
+    "mark": 12,
+    "matrix": 12,
+    "local_matrix": 0,
+    "joint": 0,
+    "misleading": 10,
+    "unknown": 0
+   }
+  },
+  "long_all": {
+   "same": {
+    "n": 48,
+    "head": 33,
+    "amount": 47,
+    "sub": 48,
+    "local": 32,
+    "readable": 32,
+    "seq": 11,
+    "canonical": 13,
+    "bind": 39,
+    "complement": 39,
+    "mark": 43,
+    "matrix": 35,
+    "local_matrix": 23,
+    "joint": 7,
+    "misleading": 1,
+    "unknown": 1
+   },
+   "one": {
+    "n": 48,
+    "head": 35,
+    "amount": 47,
+    "sub": 48,
+    "local": 34,
+    "readable": 34,
+    "seq": 11,
+    "canonical": 13,
+    "bind": 39,
+    "complement": 39,
+    "mark": 43,
+    "matrix": 35,
+    "local_matrix": 25,
+    "joint": 7,
+    "misleading": 1,
+    "unknown": 1
+   },
+   "both": {
+    "n": 48,
+    "head": 46,
+    "amount": 47,
+    "sub": 48,
+    "local": 45,
+    "readable": 45,
+    "seq": 10,
+    "canonical": 13,
+    "bind": 39,
+    "complement": 39,
+    "mark": 43,
+    "matrix": 35,
+    "local_matrix": 32,
+    "joint": 7,
+    "misleading": 0,
+    "unknown": 1
+   }
+  },
+  "long_count": {
+   "same": {
+    "n": 16,
+    "head": 12,
+    "amount": 16,
+    "sub": 16,
+    "local": 12,
+    "readable": 12,
+    "seq": 5,
+    "canonical": 5,
+    "bind": 13,
+    "complement": 13,
+    "mark": 16,
+    "matrix": 13,
+    "local_matrix": 9,
+    "joint": 3,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "one": {
+    "n": 16,
+    "head": 14,
+    "amount": 16,
+    "sub": 16,
+    "local": 14,
+    "readable": 14,
+    "seq": 5,
+    "canonical": 5,
+    "bind": 13,
+    "complement": 13,
+    "mark": 16,
+    "matrix": 13,
+    "local_matrix": 11,
+    "joint": 3,
+    "misleading": 0,
+    "unknown": 0
+   },
+   "both": {
+    "n": 16,
+    "head": 14,
+    "amount": 16,
+    "sub": 16,
+    "local": 14,
+    "readable": 14,
+    "seq": 5,
+    "canonical": 5,
+    "bind": 13,
+    "complement": 13,
+    "mark": 16,
+    "matrix": 13,
+    "local_matrix": 11,
+    "joint": 3,
+    "misleading": 0,
+    "unknown": 0
+   }
+  },
+  "long_action": {
+   "same": {
+    "n": 16,
+    "head": 16,
+    "amount": 15,
+    "sub": 16,
+    "local": 15,
+    "readable": 15,
+    "seq": 5,
+    "canonical": 5,
+    "bind": 13,
+    "complement": 13,
+    "mark": 13,
+    "matrix": 10,
+    "local_matrix": 9,
+    "joint": 2,
+    "misleading": 0,
+    "unknown": 1
+   },
+   "one": {
+    "n": 16,
+    "head": 16,
+    "amount": 15,
+    "sub": 16,
+    "local": 15,
+    "readable": 15,
+    "seq": 5,
+    "canonical": 5,
+    "bind": 13,
+    "complement": 13,
+    "mark": 13,
+    "matrix": 10,
+    "local_matrix": 9,
+    "joint": 2,
+    "misleading": 0,
+    "unknown": 1
+   },
+   "both": {
+    "n": 16,
+    "head": 16,
+    "amount": 15,
+    "sub": 16,
+    "local": 15,
+    "readable": 15,
+    "seq": 5,
+    "canonical": 5,
+    "bind": 13,
+    "complement": 13,
+    "mark": 13,
+    "matrix": 10,
+    "local_matrix": 9,
+    "joint": 2,
+    "misleading": 0,
+    "unknown": 1
+   }
+  },
+  "long_initial": {
+   "same": {
+    "n": 16,
+    "head": 5,
+    "amount": 16,
+    "sub": 16,
+    "local": 5,
+    "readable": 5,
+    "seq": 1,
+    "canonical": 3,
+    "bind": 13,
+    "complement": 13,
+    "mark": 14,
+    "matrix": 12,
+    "local_matrix": 5,
+    "joint": 2,
+    "misleading": 1,
+    "unknown": 0
+   },
+   "one": {
+    "n": 16,
+    "head": 5,
+    "amount": 16,
+    "sub": 16,
+    "local": 5,
+    "readable": 5,
+    "seq": 1,
+    "canonical": 3,
+    "bind": 13,
+    "complement": 13,
+    "mark": 14,
+    "matrix": 12,
+    "local_matrix": 5,
+    "joint": 2,
+    "misleading": 1,
+    "unknown": 0
+   },
+   "both": {
+    "n": 16,
+    "head": 16,
+    "amount": 16,
+    "sub": 16,
+    "local": 16,
+    "readable": 16,
+    "seq": 0,
+    "canonical": 3,
+    "bind": 13,
+    "complement": 13,
+    "mark": 14,
+    "matrix": 12,
+    "local_matrix": 12,
+    "joint": 2,
+    "misleading": 0,
+    "unknown": 0
+   }
+  }
+ },
+ "gains": {
+  "old": {
+   "same": {
+    "gained": 0,
+    "lost": 0,
+    "correctTriples": 7
+   },
+   "one": {
+    "gained": 6,
+    "lost": 0,
+    "correctTriples": 9
+   },
+   "both": {
+    "gained": 6,
+    "lost": 0,
+    "correctTriples": 9
+   },
+   "adjacent": {
+    "gained": 9,
+    "lost": 0,
+    "correctTriples": 10
+   },
+   "small": {
+    "gained": 3,
+    "lost": 0,
+    "correctTriples": 8
+   }
+  },
+  "triplet": {
+   "same": {
+    "gained": 0,
+    "lost": 0,
+    "correctTriples": 2
+   },
+   "one": {
+    "gained": 13,
+    "lost": 0,
+    "correctTriples": 12
+   },
+   "both": {
+    "gained": 13,
+    "lost": 0,
+    "correctTriples": 12
+   },
+   "adjacent": {
+    "gained": 17,
+    "lost": 16,
+    "correctTriples": 0
+   },
+   "small": {
+    "gained": 6,
+    "lost": 3,
+    "correctTriples": 2
+   }
+  },
+  "embedded": {
+   "same": {
+    "gained": 0,
+    "lost": 0,
+    "correctTriples": 1
+   },
+   "one": {
+    "gained": 0,
+    "lost": 0,
+    "correctTriples": 1
+   },
+   "both": {
+    "gained": 10,
+    "lost": 0,
+    "correctTriples": 11
+   },
+   "adjacent": {
+    "gained": 0,
+    "lost": 1,
+    "correctTriples": 0
+   }
+  },
+  "long": {
+   "same": {
+    "gained": 0,
+    "lost": 0,
+    "correctTriples": 3
+   },
+   "one": {
+    "gained": 2,
+    "lost": 0,
+    "correctTriples": 4
+   },
+   "both": {
+    "gained": 13,
+    "lost": 0,
+    "correctTriples": 14
+   }
+  }
+ },
+ "wording": {
+  "almost": [
+   8,
+   1,
+   1,
+   8,
+   8
+  ],
+  "nearly": [
+   8,
+   2,
+   8,
+   8,
+   8
+  ],
+  "barely": [
+   4,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "diagnosis": {
+  "old": {
+   "accepted": 21,
+   "matchable": 30,
+   "projection_fail": 0,
+   "ordered_subtree_impossible": 0,
+   "local": 6,
+   "ordering": 3
+  },
+  "triplet": {
+   "accepted": 43,
+   "matchable": 54,
+   "projection_fail": 6,
+   "ordered_subtree_impossible": 0,
+   "local": 9,
+   "lexical": 5,
+   "ordering": 3
+  },
+  "embedded": {
+   "accepted": 29,
+   "matchable": 36,
+   "projection_fail": 0,
+   "ordered_subtree_impossible": 0,
+   "ordering": 6,
+   "local": 1
+  },
+  "long": {
+   "accepted": 7,
+   "matchable": 47,
+   "projection_fail": 1,
+   "ordered_subtree_impossible": 0,
+   "matrix": 13,
+   "ordering": 25,
+   "local": 3
+  }
+ }
+}

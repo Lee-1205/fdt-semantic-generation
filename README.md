@@ -18,6 +18,10 @@ Can a decoder preserve who did what to whom when wording and word order change? 
 | V624 · relative pronoun order | Same output / with correct initial links and coverage | 720 / 1,929 · 466 / 1,929 |
 | V624 · longer web English | Over 24 lexical units, surface / with initial links | 7 / 199 · 0 / 199 |
 
+**16 December 2026** · [부사의 수식 범위와 복문에서 드러난 주절 오류](docs/2026-12-16/scope.md) · [Verify counts](studies/event-web/verify_scope.py)
+
+On 20 authored pairs where moving an adverb changes the meaning, identical outputs fell from 17 pairs to 4. On 48 new longer sentences the adverb's target improved from 33 to 46 correct. Six passed the combined clause, actor and word-order checks. No graph or output changed on the 496 observed natural-English sentences.
+
 **16 December 2026** · [수량과 수식 범위 실험](docs/2026-12-16/quantity.md) · [Check aggregate results](studies/event-web/verify_quantity.py) · [Quantity module](studies/event-web/cardinal_ed_v724.py)
 
 On 189 selected natural-English quantity relations, the frozen pipeline read the intended value and noun in 137 cases. On 30 authored modifier cases, preserving adverb children kept all 30 number–noun links, but only 21 modifier links and 18 joint outputs. These panels measure different outcomes.

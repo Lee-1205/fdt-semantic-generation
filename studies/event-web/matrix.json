@@ -1,0 +1,79 @@
+{
+ "same": {
+  "agent": 39,
+  "main": 44,
+  "unique": 37,
+  "time_link": 48,
+  "local_matrix": 23,
+  "plus_agent": 18,
+  "plus_time": 18
+ },
+ "learned": {
+  "agent": 39,
+  "main": 44,
+  "unique": 37,
+  "time_link": 48,
+  "local_matrix": 25,
+  "plus_agent": 20,
+  "plus_time": 20
+ },
+ "both": {
+  "agent": 39,
+  "main": 44,
+  "unique": 37,
+  "time_link": 48,
+  "local_matrix": 32,
+  "plus_agent": 25,
+  "plus_time": 25,
+  "strict": 6
+ },
+ "first": {
+  "joint": 6,
+  "matrix": 13,
+  "order_or_other": 19,
+  "agent_or_root": 7,
+  "local": 3
+ },
+ "triplet": {
+  "same": {
+   "same_text": 17,
+   "same_read_graph": 16
+  },
+  "learned": {
+   "same_text": 4,
+   "same_read_graph": 4
+  },
+  "both": {
+   "same_text": 4,
+   "same_read_graph": 4
+  }
+ },
+ "embedded": {
+  "same": {
+   "same_text": 0,
+   "same_read_graph": 0
+  },
+  "learned": {
+   "same_text": 0,
+   "same_read_graph": 0
+  },
+  "both": {
+   "same_text": 0,
+   "same_read_graph": 0
+  }
+ },
+ "long": {
+  "same": {
+   "same_text": 3,
+   "same_read_graph": 2
+  },
+  "learned": {
+   "same_text": 2,
+   "same_read_graph": 2
+  },
+  "both": {
+   "same_text": 2,
+   "same_read_graph": 2
+  }
+ }
+}
