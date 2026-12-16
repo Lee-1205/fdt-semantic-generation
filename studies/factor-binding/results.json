@@ -1,0 +1,1028 @@
+{
+ "after_inspection": [
+  "first",
+  "last"
+ ],
+ "code": {
+  "audit_ed_v891.py": "63a81928a6f2877318ca9e669201c95a45189abdd117e68d8a0635c95dfc04a3",
+  "data_ed_v888.py": "07405cac382230b617912f792124514a54801b160390e3646ecc26c3a75c515a",
+  "labels_ed_v890.py": "5f662636c0c4a0c420ec3fa1c7e13edaa1ffe8f60d35acc5092ca4e6760b4994",
+  "launch_ed_v889.ps1": "3fff1b7f248640bf0eedce31335abf0b4539e21741315dad378c4949f524bf5d",
+  "launch_ed_v890.ps1": "28fc4a6c67ed66b9357990a7d8effc5e2e0acf8061d448e9d3aa9d0e8ab57662",
+  "model_ed_v890.py": "ef241b506c5a4d39196e60928cb6cbe9befe75027bcbd48b8189bfec455d4d5b",
+  "prepare_ed_v889.py": "2be2929140875215439eb79becd601f080f29e2bebee65366ef2b95e952b18d8",
+  "prepare_ed_v890.py": "36c3c88006f95b44277c60e539fa668436956ca94d23a7174c7ea6fdd8a8a00d",
+  "prepare_ed_v891.py": "85372eb98dd191c12b505f037cb80b02615d2cd1fdd6f6d086b1eee57487e71b",
+  "review_ed_v892.py": "745410f70db43210f34d071ae2f53912ea12a8e4d309c96a22815390843b2ebc",
+  "run_ed_v889_gpu.py": "3267a26de56092f96b675ae031b3a6671d721b9b0edb29a3feba7d495a3555b5",
+  "run_ed_v890_gpu.py": "85eb8e598f245e6021e09a06097e4117e244195c705049ac4345af6c19b29b0d",
+  "supervise_ed_v889_gpu.py": "ad2f4992c506113432ff41c9bd934199cae5445eb6ea50fca2848d7bebf80588",
+  "supervise_ed_v890_gpu.py": "35a17be3b20022be16017719db80ad715817be935ad4e1b04b745d1e7f7b0972"
+ },
+ "controlled": {
+  "factor": {
+   "combination": {
+    "all_four": 21,
+    "both_order": 44,
+    "both_reference": 44,
+    "causal_flip": 92,
+    "donor_both": 88,
+    "meaning": 92,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 92,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 92
+   },
+   "distractor": {
+    "agree": 48,
+    "all_four": 0,
+    "bind_both_initial": 0,
+    "bind_both_recent": 96,
+    "bind_curtain_order": 96,
+    "bind_one_recent": 0,
+    "both_order": 0,
+    "both_reference": 22,
+    "causal_flip": 48,
+    "conflict": 0,
+    "donor_both": 48,
+    "meaning": 48,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 8,
+    "sentence": 44,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 48
+   },
+   "dual": {
+    "all_four": 23,
+    "both_order": 47,
+    "both_reference": 47,
+    "causal_flip": 191,
+    "donor_both": 190,
+    "meaning": 191,
+    "n": 96,
+    "neutral": 96,
+    "offsite": 0,
+    "sentence": 95,
+    "sites": 192,
+    "unchanged": 0,
+    "word": 191
+   },
+   "fit": {
+    "causal_flip": 768,
+    "meaning": 768,
+    "n": 864,
+    "neutral": 384,
+    "offsite": 0,
+    "sentence": 864,
+    "sites": 768,
+    "unchanged": 0,
+    "word": 768
+   },
+   "frame": {
+    "all_four": 22,
+    "both_order": 46,
+    "both_reference": 46,
+    "causal_flip": 94,
+    "donor_both": 92,
+    "meaning": 94,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 94,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 94
+   },
+   "implicit": {
+    "causal_flip": 1,
+    "meaning": 18,
+    "n": 48,
+    "neutral": 15,
+    "offsite": 0,
+    "sentence": 14,
+    "sites": 48,
+    "unchanged": 9,
+    "word": 14
+   },
+   "long": {
+    "all_four": 1,
+    "bind_both_initial": 4,
+    "bind_both_recent": 4,
+    "bind_one_recent": 20,
+    "both_order": 13,
+    "both_reference": 14,
+    "causal_flip": 41,
+    "donor_both": 28,
+    "meaning": 63,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 8,
+    "sentence": 57,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 61
+   },
+   "neg": {
+    "all_four": 23,
+    "both_order": 47,
+    "both_reference": 47,
+    "causal_flip": 95,
+    "donor_both": 94,
+    "meaning": 95,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 95,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 95
+   },
+   "preserve": {
+    "causal_flip": 0,
+    "meaning": 0,
+    "n": 24,
+    "neutral": 0,
+    "offsite": 0,
+    "sentence": 24,
+    "sites": 0,
+    "unchanged": 0,
+    "word": 0
+   },
+   "quantity": {
+    "all_four": 24,
+    "both_order": 48,
+    "both_reference": 48,
+    "causal_flip": 96,
+    "donor_both": 96,
+    "meaning": 96,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 96,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 96
+   },
+   "roles": {
+    "all_four": 22,
+    "both_order": 46,
+    "both_reference": 46,
+    "causal_flip": 94,
+    "donor_both": 92,
+    "meaning": 94,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 94,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 94
+   },
+   "synonyms": {
+    "all_four": 0,
+    "both_order": 2,
+    "both_reference": 2,
+    "causal_flip": 46,
+    "donor_both": 4,
+    "meaning": 56,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 50,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 50
+   },
+   "time": {
+    "all_four": 20,
+    "both_order": 44,
+    "both_reference": 44,
+    "causal_flip": 92,
+    "donor_both": 88,
+    "meaning": 94,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 92,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 92
+   }
+  },
+  "first": {
+   "combination": {
+    "all_four": 18,
+    "both_order": 37,
+    "both_reference": 38,
+    "causal_flip": 77,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 77,
+    "sites": 96,
+    "unchanged": 19,
+    "word": 77
+   },
+   "distractor": {
+    "agree": 48,
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 45,
+    "causal_flip": 90,
+    "conflict": 42,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 90,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 90
+   },
+   "dual": {
+    "all_four": 18,
+    "both_order": 36,
+    "both_reference": 36,
+    "causal_flip": 168,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 72,
+    "sites": 192,
+    "unchanged": 24,
+    "word": 168
+   },
+   "fit": {
+    "causal_flip": 768,
+    "n": 864,
+    "offsite": 0,
+    "sentence": 864,
+    "sites": 768,
+    "unchanged": 0,
+    "word": 768
+   },
+   "frame": {
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 42,
+    "causal_flip": 84,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 84,
+    "sites": 96,
+    "unchanged": 12,
+    "word": 84
+   },
+   "implicit": {
+    "causal_flip": 0,
+    "n": 48,
+    "offsite": 0,
+    "sentence": 0,
+    "sites": 48,
+    "unchanged": 48,
+    "word": 0
+   },
+   "long": {
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 42,
+    "causal_flip": 84,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 84,
+    "sites": 96,
+    "unchanged": 12,
+    "word": 84
+   },
+   "neg": {
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 42,
+    "causal_flip": 84,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 84,
+    "sites": 96,
+    "unchanged": 12,
+    "word": 84
+   },
+   "preserve": {
+    "causal_flip": 0,
+    "n": 24,
+    "offsite": 0,
+    "sentence": 24,
+    "sites": 0,
+    "unchanged": 0,
+    "word": 0
+   },
+   "quantity": {
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 42,
+    "causal_flip": 84,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 84,
+    "sites": 96,
+    "unchanged": 12,
+    "word": 84
+   },
+   "roles": {
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 42,
+    "causal_flip": 84,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 84,
+    "sites": 96,
+    "unchanged": 12,
+    "word": 84
+   },
+   "synonyms": {
+    "all_four": 0,
+    "both_order": 0,
+    "both_reference": 0,
+    "causal_flip": 2,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 2,
+    "sites": 96,
+    "unchanged": 93,
+    "word": 2
+   },
+   "time": {
+    "all_four": 18,
+    "both_order": 36,
+    "both_reference": 36,
+    "causal_flip": 72,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 72,
+    "sites": 96,
+    "unchanged": 24,
+    "word": 72
+   }
+  },
+  "last": {
+   "combination": {
+    "all_four": 18,
+    "both_order": 37,
+    "both_reference": 38,
+    "causal_flip": 77,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 77,
+    "sites": 96,
+    "unchanged": 19,
+    "word": 77
+   },
+   "distractor": {
+    "agree": 48,
+    "all_four": 0,
+    "both_order": 0,
+    "both_reference": 24,
+    "causal_flip": 48,
+    "conflict": 0,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 48,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 48
+   },
+   "dual": {
+    "all_four": 18,
+    "both_order": 36,
+    "both_reference": 36,
+    "causal_flip": 168,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 72,
+    "sites": 192,
+    "unchanged": 24,
+    "word": 168
+   },
+   "fit": {
+    "causal_flip": 768,
+    "n": 864,
+    "offsite": 0,
+    "sentence": 864,
+    "sites": 768,
+    "unchanged": 0,
+    "word": 768
+   },
+   "frame": {
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 42,
+    "causal_flip": 84,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 84,
+    "sites": 96,
+    "unchanged": 12,
+    "word": 84
+   },
+   "implicit": {
+    "causal_flip": 0,
+    "n": 48,
+    "offsite": 0,
+    "sentence": 0,
+    "sites": 48,
+    "unchanged": 48,
+    "word": 0
+   },
+   "long": {
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 42,
+    "causal_flip": 84,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 84,
+    "sites": 96,
+    "unchanged": 12,
+    "word": 84
+   },
+   "neg": {
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 42,
+    "causal_flip": 84,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 84,
+    "sites": 96,
+    "unchanged": 12,
+    "word": 84
+   },
+   "preserve": {
+    "causal_flip": 0,
+    "n": 24,
+    "offsite": 0,
+    "sentence": 24,
+    "sites": 0,
+    "unchanged": 0,
+    "word": 0
+   },
+   "quantity": {
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 42,
+    "causal_flip": 84,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 84,
+    "sites": 96,
+    "unchanged": 12,
+    "word": 84
+   },
+   "roles": {
+    "all_four": 21,
+    "both_order": 42,
+    "both_reference": 42,
+    "causal_flip": 84,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 84,
+    "sites": 96,
+    "unchanged": 12,
+    "word": 84
+   },
+   "synonyms": {
+    "all_four": 0,
+    "both_order": 0,
+    "both_reference": 0,
+    "causal_flip": 2,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 2,
+    "sites": 96,
+    "unchanged": 93,
+    "word": 2
+   },
+   "time": {
+    "all_four": 18,
+    "both_order": 36,
+    "both_reference": 36,
+    "causal_flip": 72,
+    "n": 96,
+    "offsite": 0,
+    "sentence": 72,
+    "sites": 96,
+    "unchanged": 24,
+    "word": 72
+   }
+  },
+  "uniform": {
+   "combination": {
+    "all_four": 0,
+    "both_order": 0,
+    "both_reference": 0,
+    "causal_flip": 31,
+    "donor_both": 0,
+    "meaning": 48,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 47,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 47
+   },
+   "distractor": {
+    "agree": 24,
+    "all_four": 0,
+    "both_order": 0,
+    "both_reference": 0,
+    "causal_flip": 48,
+    "conflict": 24,
+    "donor_both": 0,
+    "meaning": 48,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 83,
+    "sentence": 6,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 48
+   },
+   "dual": {
+    "all_four": 0,
+    "both_order": 0,
+    "both_reference": 0,
+    "causal_flip": 58,
+    "donor_both": 0,
+    "meaning": 96,
+    "n": 96,
+    "neutral": 96,
+    "offsite": 0,
+    "sentence": 2,
+    "sites": 192,
+    "unchanged": 0,
+    "word": 96
+   },
+   "fit": {
+    "causal_flip": 126,
+    "meaning": 386,
+    "n": 864,
+    "neutral": 384,
+    "offsite": 0,
+    "sentence": 480,
+    "sites": 768,
+    "unchanged": 0,
+    "word": 384
+   },
+   "frame": {
+    "all_four": 0,
+    "both_order": 1,
+    "both_reference": 2,
+    "causal_flip": 34,
+    "donor_both": 4,
+    "meaning": 48,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 49,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 49
+   },
+   "implicit": {
+    "causal_flip": 3,
+    "meaning": 24,
+    "n": 48,
+    "neutral": 4,
+    "offsite": 0,
+    "sentence": 4,
+    "sites": 48,
+    "unchanged": 28,
+    "word": 4
+   },
+   "long": {
+    "all_four": 0,
+    "both_order": 0,
+    "both_reference": 0,
+    "causal_flip": 48,
+    "donor_both": 0,
+    "meaning": 48,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 82,
+    "sentence": 7,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 48
+   },
+   "neg": {
+    "all_four": 0,
+    "both_order": 1,
+    "both_reference": 3,
+    "causal_flip": 31,
+    "donor_both": 6,
+    "meaning": 48,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 49,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 49
+   },
+   "preserve": {
+    "causal_flip": 0,
+    "meaning": 0,
+    "n": 24,
+    "neutral": 0,
+    "offsite": 7,
+    "sentence": 17,
+    "sites": 0,
+    "unchanged": 0,
+    "word": 0
+   },
+   "quantity": {
+    "all_four": 0,
+    "both_order": 0,
+    "both_reference": 1,
+    "causal_flip": 31,
+    "donor_both": 2,
+    "meaning": 48,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 46,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 46
+   },
+   "roles": {
+    "all_four": 0,
+    "both_order": 0,
+    "both_reference": 2,
+    "causal_flip": 36,
+    "donor_both": 4,
+    "meaning": 48,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 48,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 48
+   },
+   "synonyms": {
+    "all_four": 0,
+    "both_order": 0,
+    "both_reference": 1,
+    "causal_flip": 36,
+    "donor_both": 2,
+    "meaning": 48,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 48,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 48
+   },
+   "time": {
+    "all_four": 0,
+    "both_order": 1,
+    "both_reference": 2,
+    "causal_flip": 33,
+    "donor_both": 4,
+    "meaning": 50,
+    "n": 96,
+    "neutral": 48,
+    "offsite": 0,
+    "sentence": 49,
+    "sites": 96,
+    "unchanged": 0,
+    "word": 49
+   }
+  }
+ },
+ "inputs": {
+  "881": "a64e44e485f787adda7a4b8ec3a136ba7f8992840f93fec023948956eccd1158",
+  "888": "b281efbc92aafd8a7baf90e5f15c173be4ce9baba57c393d8a11d7d93595bcfd"
+ },
+ "natural": {
+  "backoff": {
+   "both": 0,
+   "correct": 739,
+   "direction": 27,
+   "geometry": {
+    "auc": 0.5060613636462732,
+    "n": 99,
+    "unique": 103
+   },
+   "gum": {
+    "auc": 0.509612735843914,
+    "n": 182,
+    "unique": 183
+   },
+   "new": 142,
+   "novel": 31,
+   "pairs": 47,
+   "same": 43,
+   "stimuli": {
+    "both": 0,
+    "correct": 28,
+    "far": 0,
+    "far_direction": 0,
+    "far_flip": 0,
+    "invariant": 32,
+    "near": 0,
+    "near_direction": 11,
+    "near_flip": 0
+   },
+   "ties": 0,
+   "total": 1118
+  },
+  "factor": {
+   "both": 1,
+   "correct": 604,
+   "direction": 23,
+   "geometry": {
+    "kc": {
+     "ewt": {
+      "auc": 0.5170973039070635,
+      "n": 99,
+      "unique": 103
+     },
+     "gum": {
+      "auc": 0.4874803219726382,
+      "n": 182,
+      "unique": 183
+     }
+    },
+    "kp": {
+     "ewt": {
+      "auc": 0.5272361175695994,
+      "n": 99,
+      "unique": 103
+     },
+     "gum": {
+      "auc": 0.4894633465824831,
+      "n": 182,
+      "unique": 183
+     }
+    },
+    "posterior": {
+     "ewt": {
+      "auc": 0.5175400186874815,
+      "n": 99,
+      "unique": 103
+     },
+     "gum": {
+      "auc": 0.4866652631009881,
+      "n": 182,
+      "unique": 183
+     }
+    },
+    "routing": {
+     "ewt": {
+      "auc": 0.5110255551933421,
+      "n": 99,
+      "unique": 103
+     },
+     "gum": {
+      "auc": 0.4938563814496406,
+      "n": 182,
+      "unique": 183
+     }
+    }
+   },
+   "new": 142,
+   "novel": 27,
+   "paired_delta": {
+    "backoff": {
+     "novel": {
+      "docs": 86,
+      "gain": 17,
+      "limits": [
+       -12.307971014492754,
+       6.293706293706293
+      ],
+      "loss": 21,
+      "pp": -2.8169014084507045
+     },
+     "web": {
+      "docs": 188,
+      "gain": 47,
+      "limits": [
+       -14.866210543906732,
+       -9.323525275670669
+      ],
+      "loss": 182,
+      "pp": -12.075134168157424
+     }
+    },
+    "basic": {
+     "novel": {
+      "docs": 86,
+      "gain": 21,
+      "limits": [
+       -6.154109589041096,
+       11.594202898550725
+      ],
+      "loss": 17,
+      "pp": 2.8169014084507045
+     },
+     "web": {
+      "docs": 188,
+      "gain": 113,
+      "limits": [
+       0.5110406875679369,
+       5.176050049050269
+      ],
+      "loss": 82,
+      "pp": 2.7728085867620753
+     }
+    },
+    "uniform": {
+     "novel": {
+      "docs": 86,
+      "gain": 16,
+      "limits": [
+       -5.882352941176471,
+       8.955223880597014
+      ],
+      "loss": 14,
+      "pp": 1.4084507042253522
+     },
+     "web": {
+      "docs": 188,
+      "gain": 101,
+      "limits": [
+       -1.8410620288066637,
+       3.0457626594032425
+      ],
+      "loss": 95,
+      "pp": 0.5366726296958855
+     }
+    }
+   },
+   "pairs": 47,
+   "prior_stimuli": [
+    23,
+    1,
+    0
+   ],
+   "proposed_edits_on_scored_tokens": 4,
+   "same": 26,
+   "ties": 0,
+   "total": 1118
+  },
+  "uniform": {
+   "both": 2,
+   "correct": 598,
+   "direction": 28,
+   "geometry": {
+    "kc": {
+     "ewt": {
+      "auc": 0.5252899226525518,
+      "n": 99,
+      "unique": 103
+     },
+     "gum": {
+      "auc": 0.49606002279340544,
+      "n": 182,
+      "unique": 183
+     }
+    },
+    "kp": {
+     "ewt": {
+      "auc": 0.49037718520857876,
+      "n": 99,
+      "unique": 103
+     },
+     "gum": {
+      "auc": 0.49987686021412203,
+      "n": 182,
+      "unique": 183
+     }
+    },
+    "posterior": {
+     "ewt": {
+      "auc": 0.48375881481658733,
+      "n": 99,
+      "unique": 103
+     },
+     "gum": {
+      "auc": 0.5057682521996663,
+      "n": 182,
+      "unique": 183
+     }
+    },
+    "routing": {
+     "ewt": {
+      "auc": 0.4990159120297879,
+      "n": 99,
+      "unique": 103
+     },
+     "gum": {
+      "auc": 0.4971059571075789,
+      "n": 182,
+      "unique": 183
+     }
+    }
+   },
+   "new": 142,
+   "novel": 25,
+   "paired_delta": {
+    "backoff": {
+     "novel": {
+      "docs": 86,
+      "gain": 12,
+      "limits": [
+       -11.643835616438356,
+       3.425846651445949
+      ],
+      "loss": 18,
+      "pp": -4.225352112676056
+     },
+     "web": {
+      "docs": 188,
+      "gain": 46,
+      "limits": [
+       -15.460254570488052,
+       -9.832545385482304
+      ],
+      "loss": 187,
+      "pp": -12.611806797853308
+     }
+    },
+    "basic": {
+     "novel": {
+      "docs": 86,
+      "gain": 17,
+      "limits": [
+       -6.428571428571429,
+       9.396581071880158
+      ],
+      "loss": 15,
+      "pp": 1.4084507042253522
+     },
+     "web": {
+      "docs": 188,
+      "gain": 115,
+      "limits": [
+       -0.458295142071494,
+       4.806971129352724
+      ],
+      "loss": 90,
+      "pp": 2.23613595706619
+     }
+    },
+    "uniform": {
+     "novel": {
+      "docs": 86,
+      "gain": 0,
+      "limits": [
+       0.0,
+       0.0
+      ],
+      "loss": 0,
+      "pp": 0.0
+     },
+     "web": {
+      "docs": 188,
+      "gain": 0,
+      "limits": [
+       0.0,
+       0.0
+      ],
+      "loss": 0,
+      "pp": 0.0
+     }
+    }
+   },
+   "pairs": 47,
+   "prior_stimuli": [
+    18,
+    0,
+    0
+   ],
+   "proposed_edits_on_scored_tokens": 7,
+   "same": 27,
+   "ties": 0,
+   "total": 1118
+  }
+ },
+ "original": 1896,
+ "plans": {
+  "889": "bdeedb069fac9d410c32f14fb3327d195d0ec73b540cde5da92125b7e911a33c",
+  "890": "5cd344c58d9df17e1799557329b383e6f585edae82c8e4e8c5e3f033d030679b"
+ },
+ "rows": 34440,
+ "sources": {
+  "checks.json": "c72781ee6f3a3918b861826b7971d68e04dddd3c9e43cc99da82638fc5dbc28f",
+  "combined.json": "642ee1eeec7b69f2ffbd5ac0517b8dfc874f583ecbf41dce965a78a877b9f0a3",
+  "decoded.npz": "eaf26d7964719a4dff60f363fd10aca4e3935e2c3250d4f4a4c64eea7bd1976c"
+ },
+ "tokens": 112162,
+ "updates": 504
+}
