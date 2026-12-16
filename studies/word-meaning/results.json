@@ -1,0 +1,4048 @@
+{
+ "baseline": {
+  "all4": 0,
+  "changed": 0,
+  "dev": 726,
+  "fresh": 16,
+  "pair": 0,
+  "unseen": 3
+ },
+ "code": {
+  "data_ed_v817.py": "cf81b0ced7f371bfa120bcae592481e5c1f41504f22b453249b64a3921344246",
+  "data_ed_v823.py": "0e5d39c496d0edf74d1035e99c33368163d2436a3534ac9b9f07fac7841b39d6",
+  "model_ed_v819.py": "ef26e1074743d242bf328014bfb8f56360e7aba0fe0cf2bbf21b00c05134a650",
+  "model_ed_v821.py": "3a8a037ad5292aa99da2028fae0a0ac591f37774994d4c577a51c9b539701595",
+  "run_ed_v818_gpu.py": "d66c81961214a821892841f9e6e6d91b855158330f063b0565c5adf885e5676d",
+  "run_ed_v819_gpu.py": "115b1513f6bedc752faec234c4dc0e07da6d5fd4558b17271abaaaf441397a84",
+  "run_ed_v821_gpu.py": "8aa06bca6caccaa176645ef1e2b83d586472f65bed9f2a141354b5ea4b8e9f2a",
+  "run_ed_v824_gpu.py": "67f8a19391c1a45ffc8f67943480afd12d86376f400f0cba483ccf1f5e540352",
+  "words_ed_v825.py": "6101002f67ffdbd9198bee31636053d1c96037635dfd9f2b436fcdbf988da754",
+  "words_ed_v826.py": "6469f44a4764c9aead4ce06ce84da8933ca9a162f08db647f5f5147f36933838"
+ },
+ "conditions": {
+  "balanced_255": {
+   "corrections": 57,
+   "kc": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 16,
+     "dev": 572,
+     "fresh": 22,
+     "pair": 1,
+     "unseen": 16
+    },
+    "fresh_margin": [
+     13,
+     11,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 602,
+     "fresh": 20,
+     "pair": 0,
+     "unseen": 12
+    },
+    "margin": [
+     31,
+     16,
+     0
+    ]
+   },
+   "knownPair": [
+    2,
+    16,
+    12,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 9,
+     "dev": 667,
+     "fresh": 19,
+     "pair": 0,
+     "unseen": 13
+    },
+    "fresh_margin": [
+     15,
+     9,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 641,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 6
+    },
+    "margin": [
+     32,
+     15,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     7,
+     0
+    ],
+    "l": 153,
+    "margin": 0.02547862008213997,
+    "old": [
+     12,
+     0
+    ],
+    "tie": 277,
+    "w": 222
+   },
+   "parts": [
+    654,
+    3,
+    24
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 11,
+     "dev": 681,
+     "fresh": 26,
+     "pair": 2,
+     "unseen": 13
+    },
+    "fresh_margin": [
+     16,
+     8,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 685,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 12
+    },
+    "margin": [
+     31,
+     16,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     10,
+     0
+    ],
+    "l": 290,
+    "margin": 0.026240671053528786,
+    "old": [
+     14,
+     0
+    ],
+    "tie": 0,
+    "w": 362
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 13,
+     "dev": 569,
+     "fresh": 22,
+     "pair": 1,
+     "unseen": 13
+    },
+    "fresh_margin": [
+     14,
+     10,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 602,
+     "fresh": 20,
+     "pair": 0,
+     "unseen": 12
+    },
+    "margin": [
+     30,
+     17,
+     0
+    ]
+   },
+   "regressions": 61,
+   "strongest": [
+    [
+     365,
+     408,
+     61,
+     66047,
+     5457
+    ],
+    [
+     152,
+     142,
+     22,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    531,
+    260.9577941894531,
+    0.02381332777440548
+   ],
+   "z": {
+    "fresh": [
+     10,
+     0
+    ],
+    "l": 241,
+    "margin": 0.06313875317573547,
+    "old": [
+     13,
+     0
+    ],
+    "tie": 0,
+    "w": 411
+   }
+  },
+  "balanced_510": {
+   "corrections": 41,
+   "kc": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 22,
+     "dev": 605,
+     "fresh": 26,
+     "pair": 2,
+     "unseen": 18
+    },
+    "fresh_margin": [
+     16,
+     8,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 645,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 14
+    },
+    "margin": [
+     25,
+     22,
+     0
+    ]
+   },
+   "knownPair": [
+    2,
+    15,
+    13,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 17,
+     "dev": 671,
+     "fresh": 22,
+     "pair": 5,
+     "unseen": 11
+    },
+    "fresh_margin": [
+     18,
+     6,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 689,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 7
+    },
+    "margin": [
+     22,
+     25,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     4,
+     0
+    ],
+    "l": 83,
+    "margin": 0.01387046743184328,
+    "old": [
+     7,
+     0
+    ],
+    "tie": 438,
+    "w": 131
+   },
+   "parts": [
+    657,
+    3,
+    20
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 14,
+     "dev": 680,
+     "fresh": 26,
+     "pair": 2,
+     "unseen": 13
+    },
+    "fresh_margin": [
+     19,
+     5,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 710,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 9
+    },
+    "margin": [
+     27,
+     20,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 270,
+    "margin": 0.0392625592648983,
+    "old": [
+     10,
+     0
+    ],
+    "tie": 0,
+    "w": 382
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 19,
+     "dev": 612,
+     "fresh": 25,
+     "pair": 2,
+     "unseen": 17
+    },
+    "fresh_margin": [
+     18,
+     6,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 645,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 14
+    },
+    "margin": [
+     27,
+     20,
+     0
+    ]
+   },
+   "regressions": 71,
+   "strongest": [
+    [
+     365,
+     188,
+     33,
+     66047,
+     5457
+    ],
+    [
+     152,
+     52,
+     11,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    842,
+    457.7921447753906,
+    0.021035950630903244
+   ],
+   "z": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 208,
+    "margin": 0.0957549661397934,
+    "old": [
+     7,
+     0
+    ],
+    "tie": 0,
+    "w": 444
+   }
+  },
+  "direct_255": {
+   "corrections": 298,
+   "kc": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 19,
+     "dev": 541,
+     "fresh": 22,
+     "pair": 2,
+     "unseen": 23
+    },
+    "fresh_margin": [
+     17,
+     7,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 330,
+     "fresh": 14,
+     "pair": 0,
+     "unseen": 12
+    },
+    "margin": [
+     25,
+     22,
+     0
+    ]
+   },
+   "knownPair": [
+    2,
+    14,
+    14,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 39,
+     "dev": 22,
+     "fresh": 0,
+     "pair": 0,
+     "unseen": 4
+    },
+    "fresh_margin": [
+     13,
+     11,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 21,
+     "fresh": 0,
+     "pair": 0,
+     "unseen": 7
+    },
+    "margin": [
+     30,
+     17,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     6,
+     0
+    ],
+    "l": 197,
+    "margin": 0.010517532005906105,
+    "old": [
+     14,
+     0
+    ],
+    "tie": 221,
+    "w": 234
+   },
+   "parts": [
+    542,
+    6,
+    32
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 13,
+     "dev": 580,
+     "fresh": 22,
+     "pair": 2,
+     "unseen": 20
+    },
+    "fresh_margin": [
+     18,
+     6,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 331,
+     "fresh": 14,
+     "pair": 0,
+     "unseen": 13
+    },
+    "margin": [
+     25,
+     22,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     7,
+     0
+    ],
+    "l": 273,
+    "margin": 0.04515870660543442,
+    "old": [
+     14,
+     0
+    ],
+    "tie": 0,
+    "w": 379
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 13,
+     "dev": 580,
+     "fresh": 22,
+     "pair": 2,
+     "unseen": 20
+    },
+    "fresh_margin": [
+     18,
+     6,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 331,
+     "fresh": 14,
+     "pair": 0,
+     "unseen": 13
+    },
+    "margin": [
+     25,
+     22,
+     0
+    ]
+   },
+   "regressions": 49,
+   "strongest": [
+    [
+     365,
+     1518,
+     164,
+     66047,
+     5457
+    ],
+    [
+     152,
+     226,
+     36,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    579,
+    221.8753662109375,
+    0.03318241611123085
+   ],
+   "z": {
+    "fresh": [
+     7,
+     0
+    ],
+    "l": 273,
+    "margin": 0.04515870660543442,
+    "old": [
+     14,
+     0
+    ],
+    "tie": 0,
+    "w": 379
+   }
+  },
+  "direct_510": {
+   "corrections": 421,
+   "kc": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 22,
+     "dev": 593,
+     "fresh": 24,
+     "pair": 4,
+     "unseen": 17
+    },
+    "fresh_margin": [
+     18,
+     6,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 238,
+     "fresh": 10,
+     "pair": 0,
+     "unseen": 8
+    },
+    "margin": [
+     25,
+     22,
+     0
+    ]
+   },
+   "knownPair": [
+    4,
+    16,
+    12,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 33,
+     "dev": 26,
+     "fresh": 1,
+     "pair": 0,
+     "unseen": 5
+    },
+    "fresh_margin": [
+     10,
+     14,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 51,
+     "fresh": 2,
+     "pair": 0,
+     "unseen": 7
+    },
+    "margin": [
+     22,
+     25,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 99,
+    "margin": 0.014995318837463856,
+    "old": [
+     15,
+     0
+    ],
+    "tie": 397,
+    "w": 156
+   },
+   "parts": [
+    586,
+    5,
+    28
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 21,
+     "dev": 619,
+     "fresh": 24,
+     "pair": 4,
+     "unseen": 16
+    },
+    "fresh_margin": [
+     18,
+     6,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 237,
+     "fresh": 10,
+     "pair": 0,
+     "unseen": 7
+    },
+    "margin": [
+     28,
+     19,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 266,
+    "margin": 0.05768517404794693,
+    "old": [
+     12,
+     0
+    ],
+    "tie": 0,
+    "w": 386
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 21,
+     "dev": 619,
+     "fresh": 24,
+     "pair": 4,
+     "unseen": 16
+    },
+    "fresh_margin": [
+     18,
+     6,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 237,
+     "fresh": 10,
+     "pair": 0,
+     "unseen": 7
+    },
+    "margin": [
+     28,
+     19,
+     0
+    ]
+   },
+   "regressions": 39,
+   "strongest": [
+    [
+     365,
+     414,
+     48,
+     66047,
+     5457
+    ],
+    [
+     152,
+     118,
+     21,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    847,
+    451.85565185546875,
+    0.013168108649551868
+   ],
+   "z": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 266,
+    "margin": 0.05768517404794693,
+    "old": [
+     12,
+     0
+    ],
+    "tie": 0,
+    "w": 386
+   }
+  },
+  "fuzzy_255": {
+   "corrections": 261,
+   "kc": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 14,
+     "dev": 521,
+     "fresh": 17,
+     "pair": 2,
+     "unseen": 25
+    },
+    "fresh_margin": [
+     15,
+     9,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 313,
+     "fresh": 12,
+     "pair": 0,
+     "unseen": 12
+    },
+    "margin": [
+     26,
+     21,
+     0
+    ]
+   },
+   "knownPair": [
+    1,
+    13,
+    15,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 15,
+     "dev": 530,
+     "fresh": 22,
+     "pair": 1,
+     "unseen": 16
+    },
+    "fresh_margin": [
+     12,
+     12,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 280,
+     "fresh": 6,
+     "pair": 0,
+     "unseen": 11
+    },
+    "margin": [
+     25,
+     22,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 269,
+    "margin": 0.06733438372612,
+    "old": [
+     15,
+     0
+    ],
+    "tie": 5,
+    "w": 378
+   },
+   "parts": [
+    529,
+    4,
+    31
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 14,
+     "dev": 564,
+     "fresh": 19,
+     "pair": 2,
+     "unseen": 18
+    },
+    "fresh_margin": [
+     14,
+     10,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 352,
+     "fresh": 10,
+     "pair": 0,
+     "unseen": 10
+    },
+    "margin": [
+     26,
+     21,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     10,
+     0
+    ],
+    "l": 277,
+    "margin": 0.04412699490785599,
+    "old": [
+     13,
+     0
+    ],
+    "tie": 0,
+    "w": 375
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 13,
+     "dev": 554,
+     "fresh": 17,
+     "pair": 2,
+     "unseen": 23
+    },
+    "fresh_margin": [
+     15,
+     9,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 312,
+     "fresh": 12,
+     "pair": 0,
+     "unseen": 11
+    },
+    "margin": [
+     25,
+     22,
+     0
+    ]
+   },
+   "regressions": 49,
+   "strongest": [
+    [
+     365,
+     12053,
+     1199,
+     66047,
+     5457
+    ],
+    [
+     152,
+     2059,
+     293,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    127,
+    30.602455139160156,
+    0.1286754459142685
+   ],
+   "z": {
+    "fresh": [
+     9,
+     0
+    ],
+    "l": 274,
+    "margin": 0.04238564521074295,
+    "old": [
+     11,
+     0
+    ],
+    "tie": 0,
+    "w": 378
+   }
+  },
+  "fuzzy_510": {
+   "corrections": 367,
+   "kc": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 18,
+     "dev": 557,
+     "fresh": 21,
+     "pair": 2,
+     "unseen": 23
+    },
+    "fresh_margin": [
+     17,
+     7,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 238,
+     "fresh": 8,
+     "pair": 0,
+     "unseen": 9
+    },
+    "margin": [
+     29,
+     18,
+     0
+    ]
+   },
+   "knownPair": [
+    4,
+    15,
+    13,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 20,
+     "dev": 609,
+     "fresh": 20,
+     "pair": 4,
+     "unseen": 12
+    },
+    "fresh_margin": [
+     15,
+     9,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 284,
+     "fresh": 4,
+     "pair": 0,
+     "unseen": 3
+    },
+    "margin": [
+     29,
+     18,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 259,
+    "margin": 0.07694551348686218,
+    "old": [
+     14,
+     0
+    ],
+    "tie": 26,
+    "w": 367
+   },
+   "parts": [
+    584,
+    5,
+    26
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 17,
+     "dev": 615,
+     "fresh": 21,
+     "pair": 4,
+     "unseen": 12
+    },
+    "fresh_margin": [
+     15,
+     9,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 293,
+     "fresh": 6,
+     "pair": 0,
+     "unseen": 5
+    },
+    "margin": [
+     31,
+     16,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 265,
+    "margin": 0.054455939680337906,
+    "old": [
+     12,
+     0
+    ],
+    "tie": 0,
+    "w": 387
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 17,
+     "dev": 583,
+     "fresh": 20,
+     "pair": 4,
+     "unseen": 17
+    },
+    "fresh_margin": [
+     16,
+     8,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 237,
+     "fresh": 8,
+     "pair": 0,
+     "unseen": 9
+    },
+    "margin": [
+     28,
+     19,
+     0
+    ]
+   },
+   "regressions": 45,
+   "strongest": [
+    [
+     365,
+     5580,
+     629,
+     66047,
+     5457
+    ],
+    [
+     152,
+     747,
+     106,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    244,
+    63.6321907043457,
+    0.08130516856908798
+   ],
+   "z": {
+    "fresh": [
+     7,
+     0
+    ],
+    "l": 259,
+    "margin": 0.06947672367095947,
+    "old": [
+     11,
+     0
+    ],
+    "tie": 0,
+    "w": 393
+   }
+  },
+  "lexical_255": {
+   "corrections": 0,
+   "kc": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 1,
+     "dev": 602,
+     "fresh": 15,
+     "pair": 0,
+     "unseen": 18
+    },
+    "fresh_margin": [
+     10,
+     13,
+     1
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 605,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 19
+    },
+    "margin": [
+     23,
+     22,
+     2
+    ]
+   },
+   "knownPair": [
+    0,
+    0,
+    0,
+    28
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 713,
+     "fresh": 22,
+     "pair": 0,
+     "unseen": 10
+    },
+    "fresh_margin": [
+     0,
+     0,
+     24
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 713,
+     "fresh": 22,
+     "pair": 0,
+     "unseen": 10
+    },
+    "margin": [
+     0,
+     0,
+     47
+    ]
+   },
+   "membership": {
+    "fresh": [
+     0,
+     12
+    ],
+    "l": 115,
+    "margin": 0.005409939680248499,
+    "old": [
+     0,
+     32
+    ],
+    "tie": 381,
+    "w": 156
+   },
+   "parts": [
+    691,
+    0,
+    22
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 713,
+     "fresh": 22,
+     "pair": 0,
+     "unseen": 10
+    },
+    "fresh_margin": [
+     0,
+     0,
+     24
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 713,
+     "fresh": 22,
+     "pair": 0,
+     "unseen": 10
+    },
+    "margin": [
+     0,
+     0,
+     47
+    ]
+   },
+   "query": {
+    "fresh": [
+     0,
+     12
+    ],
+    "l": 284,
+    "margin": 0.025632010772824287,
+    "old": [
+     0,
+     32
+    ],
+    "tie": 0,
+    "w": 368
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 605,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 19
+    },
+    "fresh_margin": [
+     0,
+     0,
+     24
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 605,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 19
+    },
+    "margin": [
+     0,
+     0,
+     47
+    ]
+   },
+   "regressions": 0,
+   "strongest": [
+    [
+     365,
+     241,
+     38,
+     66047,
+     5457
+    ],
+    [
+     152,
+     32,
+     7,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    680,
+    350.2848205566406,
+    0.025968778878450394
+   ],
+   "z": {
+    "fresh": [
+     0,
+     12
+    ],
+    "l": 223,
+    "margin": 0.07277068495750427,
+    "old": [
+     0,
+     32
+    ],
+    "tie": 0,
+    "w": 429
+   }
+  },
+  "lexical_510": {
+   "corrections": 0,
+   "kc": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 3,
+     "dev": 673,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 20
+    },
+    "fresh_margin": [
+     10,
+     8,
+     6
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 665,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 14
+    },
+    "margin": [
+     25,
+     19,
+     3
+    ]
+   },
+   "knownPair": [
+    0,
+    0,
+    0,
+    28
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 737,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 9
+    },
+    "fresh_margin": [
+     0,
+     0,
+     24
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 737,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 9
+    },
+    "margin": [
+     0,
+     0,
+     47
+    ]
+   },
+   "membership": {
+    "fresh": [
+     0,
+     12
+    ],
+    "l": 98,
+    "margin": 0.004643573425710201,
+    "old": [
+     0,
+     32
+    ],
+    "tie": 428,
+    "w": 126
+   },
+   "parts": [
+    714,
+    0,
+    23
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 737,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 9
+    },
+    "fresh_margin": [
+     0,
+     0,
+     24
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 737,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 9
+    },
+    "margin": [
+     0,
+     0,
+     47
+    ]
+   },
+   "query": {
+    "fresh": [
+     0,
+     12
+    ],
+    "l": 274,
+    "margin": 0.035399142652750015,
+    "old": [
+     0,
+     32
+    ],
+    "tie": 0,
+    "w": 378
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 666,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 14
+    },
+    "fresh_margin": [
+     0,
+     0,
+     24
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 666,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 14
+    },
+    "margin": [
+     0,
+     0,
+     47
+    ]
+   },
+   "regressions": 0,
+   "strongest": [
+    [
+     365,
+     205,
+     33,
+     66047,
+     5457
+    ],
+    [
+     152,
+     31,
+     7,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    731,
+    398.1211242675781,
+    0.023372426629066467
+   ],
+   "z": {
+    "fresh": [
+     0,
+     12
+    ],
+    "l": 211,
+    "margin": 0.0894237607717514,
+    "old": [
+     0,
+     32
+    ],
+    "tie": 0,
+    "w": 441
+   }
+  },
+  "locked_255": {
+   "corrections": 288,
+   "kc": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 17,
+     "dev": 514,
+     "fresh": 21,
+     "pair": 0,
+     "unseen": 21
+    },
+    "fresh_margin": [
+     16,
+     8,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 318,
+     "fresh": 10,
+     "pair": 0,
+     "unseen": 12
+    },
+    "margin": [
+     27,
+     20,
+     0
+    ]
+   },
+   "knownPair": [
+    2,
+    17,
+    11,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 18,
+     "dev": 580,
+     "fresh": 23,
+     "pair": 2,
+     "unseen": 4
+    },
+    "fresh_margin": [
+     17,
+     7,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 342,
+     "fresh": 10,
+     "pair": 0,
+     "unseen": 16
+    },
+    "margin": [
+     29,
+     18,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     7,
+     0
+    ],
+    "l": 296,
+    "margin": 0.023966604843735695,
+    "old": [
+     13,
+     0
+    ],
+    "tie": 29,
+    "w": 327
+   },
+   "parts": [
+    571,
+    3,
+    33
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 15,
+     "dev": 607,
+     "fresh": 23,
+     "pair": 2,
+     "unseen": 16
+    },
+    "fresh_margin": [
+     17,
+     7,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 359,
+     "fresh": 12,
+     "pair": 0,
+     "unseen": 10
+    },
+    "margin": [
+     26,
+     21,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     10,
+     0
+    ],
+    "l": 278,
+    "margin": 0.037731900811195374,
+    "old": [
+     15,
+     0
+    ],
+    "tie": 0,
+    "w": 374
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 13,
+     "dev": 542,
+     "fresh": 20,
+     "pair": 1,
+     "unseen": 21
+    },
+    "fresh_margin": [
+     15,
+     9,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 317,
+     "fresh": 10,
+     "pair": 0,
+     "unseen": 11
+    },
+    "margin": [
+     26,
+     21,
+     0
+    ]
+   },
+   "regressions": 40,
+   "strongest": [
+    [
+     365,
+     10495,
+     1011,
+     66047,
+     5457
+    ],
+    [
+     152,
+     2109,
+     251,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    491,
+    80.13615417480469,
+    0.1198798194527626
+   ],
+   "z": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 297,
+    "margin": 0.03429006040096283,
+    "old": [
+     13,
+     0
+    ],
+    "tie": 0,
+    "w": 355
+   }
+  },
+  "locked_510": {
+   "corrections": 336,
+   "kc": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 20,
+     "dev": 565,
+     "fresh": 19,
+     "pair": 3,
+     "unseen": 20
+    },
+    "fresh_margin": [
+     18,
+     6,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 272,
+     "fresh": 8,
+     "pair": 0,
+     "unseen": 10
+    },
+    "margin": [
+     27,
+     20,
+     0
+    ]
+   },
+   "knownPair": [
+    3,
+    14,
+    14,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 12,
+     "dev": 622,
+     "fresh": 24,
+     "pair": 4,
+     "unseen": 11
+    },
+    "fresh_margin": [
+     16,
+     8,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 336,
+     "fresh": 10,
+     "pair": 0,
+     "unseen": 7
+    },
+    "margin": [
+     28,
+     19,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     7,
+     0
+    ],
+    "l": 204,
+    "margin": 0.02435852400958538,
+    "old": [
+     11,
+     0
+    ],
+    "tie": 199,
+    "w": 249
+   },
+   "parts": [
+    612,
+    6,
+    28
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 16,
+     "dev": 646,
+     "fresh": 22,
+     "pair": 3,
+     "unseen": 14
+    },
+    "fresh_margin": [
+     19,
+     5,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 356,
+     "fresh": 10,
+     "pair": 0,
+     "unseen": 9
+    },
+    "margin": [
+     26,
+     21,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     9,
+     0
+    ],
+    "l": 290,
+    "margin": 0.040048837661743164,
+    "old": [
+     14,
+     0
+    ],
+    "tie": 0,
+    "w": 362
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 21,
+     "dev": 578,
+     "fresh": 19,
+     "pair": 3,
+     "unseen": 21
+    },
+    "fresh_margin": [
+     18,
+     6,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 272,
+     "fresh": 8,
+     "pair": 0,
+     "unseen": 10
+    },
+    "margin": [
+     27,
+     20,
+     0
+    ]
+   },
+   "regressions": 46,
+   "strongest": [
+    [
+     365,
+     2783,
+     336,
+     66047,
+     5457
+    ],
+    [
+     152,
+     802,
+     101,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    745,
+    219.3931427001953,
+    0.05385706573724747
+   ],
+   "z": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 260,
+    "margin": 0.06252843141555786,
+    "old": [
+     14,
+     0
+    ],
+    "tie": 0,
+    "w": 392
+   }
+  },
+  "permuted_255": {
+   "corrections": 64,
+   "kc": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 42,
+     "dev": 94,
+     "fresh": 0,
+     "pair": 0,
+     "unseen": 14
+    },
+    "fresh_margin": [
+     9,
+     15,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 66,
+     "fresh": 6,
+     "pair": 0,
+     "unseen": 12
+    },
+    "margin": [
+     23,
+     24,
+     0
+    ]
+   },
+   "knownPair": [
+    0,
+    16,
+    12,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 7,
+     "dev": 66,
+     "fresh": 1,
+     "pair": 0,
+     "unseen": 7
+    },
+    "fresh_margin": [
+     14,
+     10,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 63,
+     "fresh": 0,
+     "pair": 0,
+     "unseen": 5
+    },
+    "margin": [
+     21,
+     26,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     4,
+     0
+    ],
+    "l": 321,
+    "margin": 0.0031667209696024656,
+    "old": [
+     12,
+     0
+    ],
+    "tie": 0,
+    "w": 331
+   },
+   "parts": [
+    70,
+    4,
+    18
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 31,
+     "dev": 92,
+     "fresh": 0,
+     "pair": 0,
+     "unseen": 12
+    },
+    "fresh_margin": [
+     10,
+     14,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 76,
+     "fresh": 2,
+     "pair": 0,
+     "unseen": 16
+    },
+    "margin": [
+     25,
+     22,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     6,
+     0
+    ],
+    "l": 318,
+    "margin": 0.0035213418304920197,
+    "old": [
+     11,
+     0
+    ],
+    "tie": 1,
+    "w": 333
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 26,
+     "dev": 86,
+     "fresh": 0,
+     "pair": 0,
+     "unseen": 8
+    },
+    "fresh_margin": [
+     9,
+     15,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 65,
+     "fresh": 6,
+     "pair": 0,
+     "unseen": 11
+    },
+    "margin": [
+     23,
+     24,
+     0
+    ]
+   },
+   "regressions": 48,
+   "strongest": [
+    [
+     365,
+     63181,
+     5235,
+     66047,
+     5457
+    ],
+    [
+     152,
+     11263,
+     1297,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    37,
+    2.3644659519195557,
+    0.7396559119224548
+   ],
+   "z": {
+    "fresh": [
+     5,
+     0
+    ],
+    "l": 321,
+    "margin": 0.0009561671176925302,
+    "old": [
+     10,
+     0
+    ],
+    "tie": 0,
+    "w": 331
+   }
+  },
+  "permuted_510": {
+   "corrections": 63,
+   "kc": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 43,
+     "dev": 66,
+     "fresh": 3,
+     "pair": 0,
+     "unseen": 10
+    },
+    "fresh_margin": [
+     13,
+     11,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 64,
+     "fresh": 6,
+     "pair": 0,
+     "unseen": 8
+    },
+    "margin": [
+     25,
+     22,
+     0
+    ]
+   },
+   "knownPair": [
+    0,
+    15,
+    13,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 26,
+     "dev": 62,
+     "fresh": 2,
+     "pair": 0,
+     "unseen": 12
+    },
+    "fresh_margin": [
+     10,
+     14,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 44,
+     "fresh": 0,
+     "pair": 0,
+     "unseen": 7
+    },
+    "margin": [
+     30,
+     17,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     6,
+     0
+    ],
+    "l": 319,
+    "margin": 0.02456984855234623,
+    "old": [
+     13,
+     0
+    ],
+    "tie": 17,
+    "w": 316
+   },
+   "parts": [
+    43,
+    3,
+    26
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 40,
+     "dev": 72,
+     "fresh": 1,
+     "pair": 0,
+     "unseen": 18
+    },
+    "fresh_margin": [
+     12,
+     12,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 60,
+     "fresh": 4,
+     "pair": 0,
+     "unseen": 12
+    },
+    "margin": [
+     24,
+     23,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     7,
+     0
+    ],
+    "l": 311,
+    "margin": 0.016711920499801636,
+    "old": [
+     13,
+     0
+    ],
+    "tie": 0,
+    "w": 341
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 34,
+     "dev": 65,
+     "fresh": 2,
+     "pair": 0,
+     "unseen": 8
+    },
+    "fresh_margin": [
+     11,
+     13,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 64,
+     "fresh": 6,
+     "pair": 0,
+     "unseen": 8
+    },
+    "margin": [
+     23,
+     24,
+     0
+    ]
+   },
+   "regressions": 51,
+   "strongest": [
+    [
+     365,
+     35914,
+     2982,
+     66047,
+     5457
+    ],
+    [
+     152,
+     4565,
+     498,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    162,
+    7.625792980194092,
+    0.48220759630203247
+   ],
+   "z": {
+    "fresh": [
+     5,
+     0
+    ],
+    "l": 313,
+    "margin": 0.015972720459103584,
+    "old": [
+     11,
+     0
+    ],
+    "tie": 0,
+    "w": 339
+   }
+  },
+  "residual_255": {
+   "corrections": 56,
+   "kc": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 17,
+     "dev": 568,
+     "fresh": 22,
+     "pair": 1,
+     "unseen": 23
+    },
+    "fresh_margin": [
+     15,
+     9,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 614,
+     "fresh": 20,
+     "pair": 0,
+     "unseen": 14
+    },
+    "margin": [
+     31,
+     16,
+     0
+    ]
+   },
+   "knownPair": [
+    1,
+    19,
+    9,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 14,
+     "dev": 664,
+     "fresh": 18,
+     "pair": 3,
+     "unseen": 11
+    },
+    "fresh_margin": [
+     16,
+     8,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 624,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 9
+    },
+    "margin": [
+     33,
+     14,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     6,
+     0
+    ],
+    "l": 279,
+    "margin": 0.021362842991948128,
+    "old": [
+     12,
+     0
+    ],
+    "tie": 94,
+    "w": 279
+   },
+   "parts": [
+    646,
+    0,
+    26
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 9,
+     "dev": 672,
+     "fresh": 22,
+     "pair": 1,
+     "unseen": 14
+    },
+    "fresh_margin": [
+     17,
+     7,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 670,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 11
+    },
+    "margin": [
+     35,
+     12,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     9,
+     0
+    ],
+    "l": 293,
+    "margin": 0.02565310150384903,
+    "old": [
+     14,
+     0
+    ],
+    "tie": 0,
+    "w": 359
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 19,
+     "dev": 575,
+     "fresh": 23,
+     "pair": 1,
+     "unseen": 13
+    },
+    "fresh_margin": [
+     14,
+     10,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 614,
+     "fresh": 20,
+     "pair": 0,
+     "unseen": 14
+    },
+    "margin": [
+     30,
+     17,
+     0
+    ]
+   },
+   "regressions": 54,
+   "strongest": [
+    [
+     365,
+     3969,
+     550,
+     66047,
+     5457
+    ],
+    [
+     152,
+     294,
+     48,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    399,
+    144.68719482421875,
+    0.09485956281423569
+   ],
+   "z": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 261,
+    "margin": 0.062157802283763885,
+    "old": [
+     14,
+     0
+    ],
+    "tie": 0,
+    "w": 391
+   }
+  },
+  "residual_510": {
+   "corrections": 50,
+   "kc": {
+    "accuracy": {
+     "all4": 2,
+     "changed": 24,
+     "dev": 586,
+     "fresh": 27,
+     "pair": 4,
+     "unseen": 14
+    },
+    "fresh_margin": [
+     18,
+     6,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 653,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 16
+    },
+    "margin": [
+     28,
+     19,
+     0
+    ]
+   },
+   "knownPair": [
+    3,
+    16,
+    12,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 14,
+     "dev": 662,
+     "fresh": 18,
+     "pair": 2,
+     "unseen": 14
+    },
+    "fresh_margin": [
+     15,
+     9,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 669,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 8
+    },
+    "margin": [
+     33,
+     14,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     6,
+     0
+    ],
+    "l": 136,
+    "margin": 0.01996605284512043,
+    "old": [
+     8,
+     0
+    ],
+    "tie": 348,
+    "w": 168
+   },
+   "parts": [
+    646,
+    3,
+    24
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 14,
+     "dev": 673,
+     "fresh": 21,
+     "pair": 3,
+     "unseen": 12
+    },
+    "fresh_margin": [
+     17,
+     7,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 690,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 13
+    },
+    "margin": [
+     29,
+     18,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     10,
+     0
+    ],
+    "l": 272,
+    "margin": 0.04166021943092346,
+    "old": [
+     7,
+     0
+    ],
+    "tie": 0,
+    "w": 380
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 2,
+     "changed": 26,
+     "dev": 589,
+     "fresh": 26,
+     "pair": 4,
+     "unseen": 12
+    },
+    "fresh_margin": [
+     17,
+     7,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 653,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 16
+    },
+    "margin": [
+     29,
+     18,
+     0
+    ]
+   },
+   "regressions": 67,
+   "strongest": [
+    [
+     365,
+     474,
+     69,
+     66047,
+     5457
+    ],
+    [
+     152,
+     87,
+     17,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    653,
+    284.0946044921875,
+    0.02509978786110878
+   ],
+   "z": {
+    "fresh": [
+     7,
+     0
+    ],
+    "l": 211,
+    "margin": 0.09540540724992752,
+    "old": [
+     7,
+     0
+    ],
+    "tie": 0,
+    "w": 441
+   }
+  },
+  "split_255": {
+   "corrections": 62,
+   "kc": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 18,
+     "dev": 590,
+     "fresh": 22,
+     "pair": 1,
+     "unseen": 19
+    },
+    "fresh_margin": [
+     16,
+     8,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 607,
+     "fresh": 20,
+     "pair": 0,
+     "unseen": 15
+    },
+    "margin": [
+     29,
+     18,
+     0
+    ]
+   },
+   "knownPair": [
+    1,
+    15,
+    13,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 12,
+     "dev": 677,
+     "fresh": 20,
+     "pair": 2,
+     "unseen": 12
+    },
+    "fresh_margin": [
+     13,
+     11,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 621,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 12
+    },
+    "margin": [
+     25,
+     22,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 296,
+    "margin": 0.01282411441206932,
+    "old": [
+     12,
+     0
+    ],
+    "tie": 58,
+    "w": 298
+   },
+   "parts": [
+    644,
+    1,
+    32
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 13,
+     "dev": 677,
+     "fresh": 24,
+     "pair": 1,
+     "unseen": 16
+    },
+    "fresh_margin": [
+     15,
+     9,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 655,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 10
+    },
+    "margin": [
+     28,
+     19,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 293,
+    "margin": 0.025196917355060577,
+    "old": [
+     14,
+     0
+    ],
+    "tie": 0,
+    "w": 359
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 0,
+     "changed": 17,
+     "dev": 596,
+     "fresh": 21,
+     "pair": 1,
+     "unseen": 14
+    },
+    "fresh_margin": [
+     16,
+     8,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 608,
+     "fresh": 20,
+     "pair": 0,
+     "unseen": 15
+    },
+    "margin": [
+     30,
+     17,
+     0
+    ]
+   },
+   "regressions": 40,
+   "strongest": [
+    [
+     365,
+     4309,
+     551,
+     66047,
+     5457
+    ],
+    [
+     152,
+     289,
+     39,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    372,
+    138.12046813964844,
+    0.1000932976603508
+   ],
+   "z": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 247,
+    "margin": 0.06257680058479309,
+    "old": [
+     12,
+     0
+    ],
+    "tie": 0,
+    "w": 405
+   }
+  },
+  "split_510": {
+   "corrections": 67,
+   "kc": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 23,
+     "dev": 598,
+     "fresh": 27,
+     "pair": 3,
+     "unseen": 15
+    },
+    "fresh_margin": [
+     15,
+     9,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 660,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 19
+    },
+    "margin": [
+     31,
+     16,
+     0
+    ]
+   },
+   "knownPair": [
+    3,
+    17,
+    11,
+    0
+   ],
+   "kp": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 21,
+     "dev": 632,
+     "fresh": 25,
+     "pair": 2,
+     "unseen": 11
+    },
+    "fresh_margin": [
+     19,
+     5,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 644,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 9
+    },
+    "margin": [
+     31,
+     16,
+     0
+    ]
+   },
+   "membership": {
+    "fresh": [
+     6,
+     0
+    ],
+    "l": 168,
+    "margin": 0.018666762858629227,
+    "old": [
+     6,
+     0
+    ],
+    "tie": 272,
+    "w": 212
+   },
+   "parts": [
+    635,
+    2,
+    28
+   ],
+   "pred": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 17,
+     "dev": 665,
+     "fresh": 25,
+     "pair": 3,
+     "unseen": 16
+    },
+    "fresh_margin": [
+     19,
+     5,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 672,
+     "fresh": 18,
+     "pair": 0,
+     "unseen": 10
+    },
+    "margin": [
+     32,
+     15,
+     0
+    ]
+   },
+   "query": {
+    "fresh": [
+     9,
+     0
+    ],
+    "l": 263,
+    "margin": 0.04020964726805687,
+    "old": [
+     12,
+     0
+    ],
+    "tie": 0,
+    "w": 389
+   },
+   "query_logits": {
+    "accuracy": {
+     "all4": 1,
+     "changed": 19,
+     "dev": 611,
+     "fresh": 27,
+     "pair": 1,
+     "unseen": 15
+    },
+    "fresh_margin": [
+     16,
+     8,
+     0
+    ],
+    "isolated": {
+     "all4": 0,
+     "changed": 0,
+     "dev": 660,
+     "fresh": 16,
+     "pair": 0,
+     "unseen": 19
+    },
+    "margin": [
+     33,
+     14,
+     0
+    ]
+   },
+   "regressions": 74,
+   "strongest": [
+    [
+     365,
+     401,
+     86,
+     66047,
+     5457
+    ],
+    [
+     152,
+     111,
+     14,
+     11412,
+     1323
+    ]
+   ],
+   "usage": [
+    615,
+    259.5505065917969,
+    0.02612834796309471
+   ],
+   "z": {
+    "fresh": [
+     8,
+     0
+    ],
+    "l": 225,
+    "margin": 0.09210918098688126,
+    "old": [
+     9,
+     0
+    ],
+    "tie": 0,
+    "w": 427
+   }
+  }
+ },
+ "cosine_same_word_different_label": 0.9058362245559692,
+ "initial": {
+  "hidden": {
+   "fresh": [
+    10,
+    0
+   ],
+   "l": 307,
+   "margin": 0.01080424152314663,
+   "old": [
+    9,
+    0
+   ],
+   "tie": 0,
+   "w": 345
+  },
+  "membership": {
+   "fresh": [
+    5,
+    0
+   ],
+   "l": 65,
+   "margin": 0.0023951272014528513,
+   "old": [
+    9,
+    0
+   ],
+   "tie": 509,
+   "w": 78
+  },
+  "strongest": [
+   [
+    365,
+    162,
+    9,
+    66047,
+    5457
+   ],
+   [
+    152,
+    43,
+    5,
+    11412,
+    1323
+   ]
+  ],
+  "usage": [
+   921,
+   511.0670471191406,
+   0.01712300442159176
+  ]
+ },
+ "n_pairs": 47,
+ "n_triples": 652,
+ "n_unseen": 152,
+ "permutation": {
+  "balanced_510": {
+   "n": {
+    "binary": [
+     365,
+     188,
+     33,
+     66047,
+     5457
+    ],
+    "null95": [
+     8.975000000000001,
+     23.0
+    ],
+    "null_mean": 15.385,
+    "random_ge": 0.000999000999000999
+   },
+   "v": {
+    "binary": [
+     152,
+     52,
+     11,
+     11412,
+     1323
+    ],
+    "null95": [
+     2.0,
+     11.0
+    ],
+    "null_mean": 5.778,
+    "random_ge": 0.03596403596403597
+   }
+  },
+  "direct_510": {
+   "n": {
+    "binary": [
+     365,
+     414,
+     48,
+     66047,
+     5457
+    ],
+    "null95": [
+     24.0,
+     46.0
+    ],
+    "null_mean": 34.546,
+    "random_ge": 0.013986013986013986
+   },
+   "v": {
+    "binary": [
+     152,
+     118,
+     21,
+     11412,
+     1323
+    ],
+    "null95": [
+     7.0,
+     20.024999999999977
+    ],
+    "null_mean": 13.132,
+    "random_ge": 0.025974025974025976
+   }
+  },
+  "fuzzy_510": {
+   "n": {
+    "binary": [
+     365,
+     5580,
+     629,
+     66047,
+     5457
+    ],
+    "null95": [
+     415.975,
+     537.025
+    ],
+    "null_mean": 472.815,
+    "random_ge": 0.000999000999000999
+   },
+   "v": {
+    "binary": [
+     152,
+     747,
+     106,
+     11412,
+     1323
+    ],
+    "null95": [
+     69.0,
+     108.0
+    ],
+    "null_mean": 86.44,
+    "random_ge": 0.03296703296703297
+   }
+  },
+  "lexical_510": {
+   "n": {
+    "binary": [
+     365,
+     205,
+     33,
+     66047,
+     5457
+    ],
+    "null95": [
+     11.0,
+     27.0
+    ],
+    "null_mean": 18.754,
+    "random_ge": 0.002997002997002997
+   },
+   "v": {
+    "binary": [
+     152,
+     31,
+     7,
+     11412,
+     1323
+    ],
+    "null95": [
+     1.0,
+     7.0
+    ],
+    "null_mean": 3.444,
+    "random_ge": 0.04395604395604396
+   }
+  },
+  "locked_510": {
+   "n": {
+    "binary": [
+     365,
+     2783,
+     336,
+     66047,
+     5457
+    ],
+    "null95": [
+     201.0,
+     291.0
+    ],
+    "null_mean": 239.467,
+    "random_ge": 0.001998001998001998
+   },
+   "v": {
+    "binary": [
+     152,
+     802,
+     101,
+     11412,
+     1323
+    ],
+    "null95": [
+     73.0,
+     118.0
+    ],
+    "null_mean": 92.159,
+    "random_ge": 0.2087912087912088
+   }
+  },
+  "permuted_510": {
+   "n": {
+    "binary": [
+     365,
+     35914,
+     2982,
+     66047,
+     5457
+    ],
+    "null95": [
+     2794.975,
+     3128.025
+    ],
+    "null_mean": 2957.01,
+    "random_ge": 0.3956043956043956
+   },
+   "v": {
+    "binary": [
+     152,
+     4565,
+     498,
+     11412,
+     1323
+    ],
+    "null95": [
+     491.0,
+     596.025
+    ],
+    "null_mean": 536.754,
+    "random_ge": 0.951048951048951
+   }
+  },
+  "residual_510": {
+   "n": {
+    "binary": [
+     365,
+     474,
+     69,
+     66047,
+     5457
+    ],
+    "null95": [
+     29.975,
+     57.0
+    ],
+    "null_mean": 42.782,
+    "random_ge": 0.000999000999000999
+   },
+   "v": {
+    "binary": [
+     152,
+     87,
+     17,
+     11412,
+     1323
+    ],
+    "null95": [
+     5.0,
+     16.0
+    ],
+    "null_mean": 10.076,
+    "random_ge": 0.01998001998001998
+   }
+  },
+  "split_510": {
+   "n": {
+    "binary": [
+     365,
+     401,
+     86,
+     66047,
+     5457
+    ],
+    "null95": [
+     25.0,
+     49.02499999999998
+    ],
+    "null_mean": 35.799,
+    "random_ge": 0.000999000999000999
+   },
+   "v": {
+    "binary": [
+     152,
+     111,
+     14,
+     11412,
+     1323
+    ],
+    "null95": [
+     7.0,
+     20.0
+    ],
+    "null_mean": 12.716,
+    "random_ge": 0.37362637362637363
+   }
+  }
+ },
+ "reversal": {
+  "balanced": {
+   "all": {
+    "both": 33,
+    "changes": 46,
+    "margin": 89,
+    "margin_both": 40,
+    "n": 128,
+    "order_robust": 14,
+    "tie": 0,
+    "token": 147
+   },
+   "feel": {
+    "both": 3,
+    "changes": 3,
+    "margin": 15,
+    "margin_both": 7,
+    "n": 16,
+    "order_robust": 1,
+    "tie": 0,
+    "token": 19
+   },
+   "had": {
+    "both": 1,
+    "changes": 1,
+    "margin": 5,
+    "margin_both": 2,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 17
+   },
+   "long": {
+    "both": 21,
+    "changes": 27,
+    "margin": 48,
+    "margin_both": 22,
+    "n": 64,
+    "order_robust": 9,
+    "tie": 0,
+    "token": 79
+   },
+   "meal": {
+    "both": 6,
+    "changes": 6,
+    "margin": 14,
+    "margin_both": 6,
+    "n": 16,
+    "order_robust": 3,
+    "tie": 0,
+    "token": 22
+   },
+   "order": {
+    "both": 2,
+    "changes": 3,
+    "margin": 9,
+    "margin_both": 4,
+    "n": 16,
+    "order_robust": 1,
+    "tie": 0,
+    "token": 18
+   },
+   "place": {
+    "both": 0,
+    "changes": 0,
+    "margin": 16,
+    "margin_both": 8,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 16
+   },
+   "see": {
+    "both": 1,
+    "changes": 13,
+    "margin": 2,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 3
+   },
+   "short": {
+    "both": 12,
+    "changes": 19,
+    "margin": 41,
+    "margin_both": 18,
+    "n": 64,
+    "order_robust": 5,
+    "tie": 0,
+    "token": 68
+   },
+   "time": {
+    "both": 15,
+    "changes": 15,
+    "margin": 16,
+    "margin_both": 8,
+    "n": 16,
+    "order_robust": 7,
+    "tie": 0,
+    "token": 31
+   },
+   "took": {
+    "both": 5,
+    "changes": 5,
+    "margin": 12,
+    "margin_both": 5,
+    "n": 16,
+    "order_robust": 2,
+    "tie": 0,
+    "token": 21
+   }
+  },
+  "lexical": {
+   "all": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 128,
+    "order_robust": 0,
+    "tie": 128,
+    "token": 112
+   },
+   "feel": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 16,
+    "token": 16
+   },
+   "had": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 16,
+    "token": 16
+   },
+   "long": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 64,
+    "order_robust": 0,
+    "tie": 64,
+    "token": 56
+   },
+   "meal": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 16,
+    "token": 16
+   },
+   "order": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 16,
+    "token": 0
+   },
+   "place": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 16,
+    "token": 16
+   },
+   "see": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 16,
+    "token": 16
+   },
+   "short": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 64,
+    "order_robust": 0,
+    "tie": 64,
+    "token": 56
+   },
+   "time": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 16,
+    "token": 16
+   },
+   "took": {
+    "both": 0,
+    "changes": 0,
+    "margin": 0,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 16,
+    "token": 16
+   }
+  },
+  "residual": {
+   "all": {
+    "both": 18,
+    "changes": 37,
+    "margin": 81,
+    "margin_both": 31,
+    "n": 128,
+    "order_robust": 5,
+    "tie": 0,
+    "token": 126
+   },
+   "feel": {
+    "both": 1,
+    "changes": 2,
+    "margin": 11,
+    "margin_both": 3,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 16
+   },
+   "had": {
+    "both": 1,
+    "changes": 3,
+    "margin": 5,
+    "margin_both": 1,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 15
+   },
+   "long": {
+    "both": 10,
+    "changes": 23,
+    "margin": 39,
+    "margin_both": 15,
+    "n": 64,
+    "order_robust": 3,
+    "tie": 0,
+    "token": 62
+   },
+   "meal": {
+    "both": 0,
+    "changes": 3,
+    "margin": 8,
+    "margin_both": 2,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 13
+   },
+   "order": {
+    "both": 0,
+    "changes": 7,
+    "margin": 1,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 11
+   },
+   "place": {
+    "both": 0,
+    "changes": 0,
+    "margin": 16,
+    "margin_both": 8,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 16
+   },
+   "see": {
+    "both": 3,
+    "changes": 9,
+    "margin": 8,
+    "margin_both": 1,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 10
+   },
+   "short": {
+    "both": 8,
+    "changes": 14,
+    "margin": 42,
+    "margin_both": 16,
+    "n": 64,
+    "order_robust": 2,
+    "tie": 0,
+    "token": 64
+   },
+   "time": {
+    "both": 9,
+    "changes": 9,
+    "margin": 16,
+    "margin_both": 8,
+    "n": 16,
+    "order_robust": 3,
+    "tie": 0,
+    "token": 25
+   },
+   "took": {
+    "both": 4,
+    "changes": 4,
+    "margin": 16,
+    "margin_both": 8,
+    "n": 16,
+    "order_robust": 2,
+    "tie": 0,
+    "token": 20
+   }
+  },
+  "split": {
+   "all": {
+    "both": 21,
+    "changes": 28,
+    "margin": 89,
+    "margin_both": 35,
+    "n": 128,
+    "order_robust": 10,
+    "tie": 0,
+    "token": 143
+   },
+   "feel": {
+    "both": 0,
+    "changes": 0,
+    "margin": 14,
+    "margin_both": 6,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 16
+   },
+   "had": {
+    "both": 0,
+    "changes": 0,
+    "margin": 7,
+    "margin_both": 3,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 16
+   },
+   "long": {
+    "both": 10,
+    "changes": 13,
+    "margin": 46,
+    "margin_both": 18,
+    "n": 64,
+    "order_robust": 5,
+    "tie": 0,
+    "token": 71
+   },
+   "meal": {
+    "both": 2,
+    "changes": 2,
+    "margin": 8,
+    "margin_both": 3,
+    "n": 16,
+    "order_robust": 1,
+    "tie": 0,
+    "token": 18
+   },
+   "order": {
+    "both": 0,
+    "changes": 0,
+    "margin": 7,
+    "margin_both": 1,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 16
+   },
+   "place": {
+    "both": 4,
+    "changes": 4,
+    "margin": 16,
+    "margin_both": 8,
+    "n": 16,
+    "order_robust": 2,
+    "tie": 0,
+    "token": 20
+   },
+   "see": {
+    "both": 1,
+    "changes": 8,
+    "margin": 8,
+    "margin_both": 0,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 11
+   },
+   "short": {
+    "both": 11,
+    "changes": 15,
+    "margin": 43,
+    "margin_both": 17,
+    "n": 64,
+    "order_robust": 5,
+    "tie": 0,
+    "token": 72
+   },
+   "time": {
+    "both": 14,
+    "changes": 14,
+    "margin": 16,
+    "margin_both": 8,
+    "n": 16,
+    "order_robust": 7,
+    "tie": 0,
+    "token": 30
+   },
+   "took": {
+    "both": 0,
+    "changes": 0,
+    "margin": 13,
+    "margin_both": 6,
+    "n": 16,
+    "order_robust": 0,
+    "tie": 0,
+    "token": 16
+   }
+  }
+ },
+ "runs": {
+  "818": {
+   "calls": {
+    "control": 0,
+    "infer": 106,
+    "probe": 0,
+    "train": 0
+   },
+   "exports": {
+    "features.npz": "c91e2deeebf70bccc529f0294a553464c2cc1e67218290ef9a54ea1145a777ee"
+   },
+   "plan_SHA": "e8f98779740e737b9a00c140d2e4f019899e9080c917b44ceda02f9e452d72d5",
+   "seconds": 12.009817123413086,
+   "updates": 0
+  },
+  "819": {
+   "arms": {
+    "direct": {
+     "mean_CE": [
+      2.6264207596872367,
+      1.952118801135643,
+      1.7054028440924252,
+      1.5423660979551428,
+      1.3752828497512668,
+      1.2051675378107558,
+      1.0605923860680824,
+      0.9297688664758906,
+      0.8353136272407046,
+      0.7582169759507272
+     ],
+     "trainable": 571816,
+     "updates": 510
+    },
+    "fuzzy": {
+     "mean_CE": [
+      2.8320945150711956,
+      2.1837272877786673,
+      1.8875387766781975,
+      1.6834793651805204,
+      1.4948699287339753,
+      1.317339020616868,
+      1.1542899082688725,
+      1.0208339022070754,
+      0.9211360613505045,
+      0.8417311690601648
+     ],
+     "trainable": 833960,
+     "updates": 510
+    },
+    "locked": {
+     "mean_CE": [
+      2.770748407232995,
+      2.088266604086932,
+      1.774771157433005,
+      1.5250607401716942,
+      1.311568765079274,
+      1.1253903660119748,
+      0.9547969643391815,
+      0.8212548555696711,
+      0.7310550394011479,
+      0.6516307298751438
+     ],
+     "trainable": 702888,
+     "updates": 510
+    },
+    "permuted": {
+     "mean_CE": [
+      3.326447056789024,
+      3.1753600578682097,
+      3.1509188249999402,
+      3.128393196592144,
+      3.095452444226134,
+      3.03054871746138,
+      2.976851542790731,
+      2.904782912310432,
+      2.8263238271077475,
+      2.7645149558198217
+     ],
+     "trainable": 833960,
+     "updates": 510
+    }
+   },
+   "calls": {
+    "control": 0,
+    "infer": 224,
+    "probe": 0,
+    "train": 2040
+   },
+   "exports": {
+    "direct_255.npz": "fed2fa22c8d13e0cc5aa2ab345ccc41b233ff3c9c6be9db4aa95ba6ef5188faa",
+    "direct_255.pt": "5202e311d94dc0b5829d6dd170d680562d05bb99e80120cb2744dfc312e126f4",
+    "direct_510.npz": "7eb84712d9652ce89b6c72d6264f04504028c98b38449993fc5c6a1ecc16bbab",
+    "direct_510.pt": "de568a0ae233c08950343c3cd6022cfc915c56f4143a566ab4cad0c88e03ea58",
+    "fuzzy_255.npz": "ffab12ba2bfc5edb6975172735afeaabcff58f3743723b0ccca6d95117b9bdf8",
+    "fuzzy_255.pt": "b8c1f802935d8b769f0d78bf4d566f56a8570dd1f7138dc4fc83e4d350bf0951",
+    "fuzzy_510.npz": "fb697ae672628eafe2446eed3468e94f234f1be5bf987a8cf0ee92e64a96189c",
+    "fuzzy_510.pt": "8adefb36889d193f179088edf0322840f0a6723ed6dc0c24a2581eb56f23cd82",
+    "locked_255.npz": "21f37ae2d34f5bee12be7d84346918a82412f438273b0c24de1fe4393c97bb7a",
+    "locked_255.pt": "9181a2113f8a5459195e5034f1c312a21f282cf551d53a360e3f179e2de0aa2b",
+    "locked_510.npz": "38bc933f0280ab0bf4e89b2d97fb766634f99e3b7f5944c1cb89cf80765d54de",
+    "locked_510.pt": "4641925f8c1188e724e5decd1f238234bb197d234361316ce5c3b1f7f45bb233",
+    "permuted_255.npz": "147b0527843aac1e127c7cee32d1fa104ea14e7d52002fe2a11d7be5c291ff97",
+    "permuted_255.pt": "bf488c944a329864f69996374375155f2f189f9cc2418867c121d1b67e3e235f",
+    "permuted_510.npz": "b8ee4784258a82e3e7b8267e61fa1636dfd22e4355714ad45db92280f0e6042d",
+    "permuted_510.pt": "84259b0fa462d8ed937847f1c56d6377584ebd57983bf51ff2e10973e0abcb84"
+   },
+   "plan_SHA": "597cf727d2850c002fbd548f16ec41959f08f86362f506d753bf3422f02f9c7d",
+   "seconds": 28.698834896087646,
+   "updates": 2040
+  },
+  "821": {
+   "arms": {
+    "balanced": {
+     "mean_CE": [
+      2.4742474742964204,
+      1.601104406749501,
+      1.2343838273310195,
+      0.9587367054294137,
+      0.7499216093736536,
+      0.569061202453632,
+      0.4334356488258231,
+      0.33821841752996634,
+      0.2563424552699514,
+      0.20746990877623653
+     ],
+     "trainable": 884072,
+     "updates": 510
+    },
+    "lexical": {
+     "mean_CE": [
+      2.5151828153460634,
+      1.4329092899958293,
+      1.108626623948415,
+      0.9005266533178442,
+      0.7713079978437984,
+      0.6429418132585638,
+      0.5554023025666966,
+      0.4898885462213965,
+      0.44668015487053814,
+      0.4179057400016224
+     ],
+     "trainable": 884072,
+     "updates": 510
+    },
+    "residual": {
+     "mean_CE": [
+      2.4741925118016264,
+      1.6749704935971428,
+      1.340405049277287,
+      1.0751093532524856,
+      0.8632482167552499,
+      0.6614231616258621,
+      0.5148117359654576,
+      0.4061636024830388,
+      0.31800093257105816,
+      0.2660663545350818
+     ],
+     "trainable": 884072,
+     "updates": 510
+    },
+    "split": {
+     "mean_CE": [
+      2.489622473716736,
+      1.683585851800208,
+      1.3514828822192024,
+      1.1046314216127582,
+      0.9054518891315834,
+      0.7139670445638544,
+      0.5633735481430503,
+      0.4482608491591379,
+      0.35665268706632597,
+      0.29953567296558736
+     ],
+     "trainable": 884072,
+     "updates": 510
+    }
+   },
+   "calls": {
+    "control": 0,
+    "infer": 224,
+    "probe": 0,
+    "train": 2040
+   },
+   "exports": {
+    "balanced_255.npz": "2b8ab3b2971e8781ee5a39a2c7d465c3d477ed13b3f5f0b92d3a005ddc95df2f",
+    "balanced_255.pt": "b2013ae2c59125c9275bab5c225b9e761ee8adaad4070fca7a19e0f67e27256f",
+    "balanced_510.npz": "6c53b58b7dc77fc2d82db98d48b8f547fc3b7aea16625a74e0aeaccb1055b192",
+    "balanced_510.pt": "ad20e2c3ce9b18eddaaa8df9ca80a1d6014408df755ccfaff2c62c5e5f919d63",
+    "lexical_255.npz": "4bd8a4aa1b1ec55548d0972f4f95c6c52a87c3508e00e4189538384dcbcb4e13",
+    "lexical_255.pt": "1c16edaf4584161258f984e5c9435c52f1a1e0f5694fa95769519d4f5d15694f",
+    "lexical_510.npz": "660f534a37573eac1b8102de54796d7b2b7b2831d24cb1f4ee4acf1ae2ec62a6",
+    "lexical_510.pt": "b573190194c91a3be20e6f9f928adbf581a5e5749dcfd745a0cf96ce05d1ae13",
+    "residual_255.npz": "1216e3924d5f04acf1037d1bb048416529d114613bf149b8692b68821a86c796",
+    "residual_255.pt": "a1eeb9af514db0ad6708a84610103a4e4806bdb710f584107f1b5e8d690d95e0",
+    "residual_510.npz": "e12dae0f4b2b088003d4c00196e914d66a80070c426b31c488e296f405910db1",
+    "residual_510.pt": "95b4b20645f2a3840b9b0e03fcbec61dd99bd7213eeb8c2771f400890ab15366",
+    "split_255.npz": "5e9e494bb35343a521bcf0dca3de7b82f851a241fea608536765f2489c9c6273",
+    "split_255.pt": "9f26a0753941d4688ab6edf47d5b89d7955a1e42f6a8960c8576d205c9cb468d",
+    "split_510.npz": "0b26bfec7e112b18023a8f2780b0c35a9d56c64f6f53c9d418b5f2e3a5b64fdd",
+    "split_510.pt": "01cf115831b49c5fa83794b2050838b3f44e139643df82bfa3b5e78ec63608a1"
+   },
+   "plan_SHA": "ab09d23d3efb1a7727d25bc6a5f1c74b75043e7e84f5d050fc0aad6e6c180633",
+   "seconds": 37.107097148895264,
+   "updates": 2040
+  },
+  "824": {
+   "calls": {
+    "control": 64,
+    "infer": 16,
+    "probe": 0,
+    "train": 0
+   },
+   "exports": {
+    "features.npz": "068f8f767194403b25e9cad2bca1827785781271d6e3704f7e0c0541761c2730"
+   },
+   "plan_SHA": "5f04e8328088ccdd4fa8da7c8b93acd7be7565b2fad0919b5a434ef0675ceb02",
+   "seconds": 10.938172340393066,
+   "updates": 0
+  }
+ },
+ "training_modal_ceiling": 7948
+}
