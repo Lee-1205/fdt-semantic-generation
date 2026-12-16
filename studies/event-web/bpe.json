@@ -1,0 +1,823 @@
+{
+ "all_metrics_are_development": true,
+ "code": {
+  "data_ed_v779.py": "ec4436f9b6034c73c8bdfd14a7915314a83c281b40677632470c9d4a8302fab9",
+  "inspect_ed_v790.py": "22eb9dae63c6cfbaa59838da06f40ed1c9b0cca5bf0d03f5a2d4cbeabaa1143c",
+  "inspect_ed_v795.py": "b9f972fbc626a3be01e97e788df205178e1b16438d0b2dfde57e6660f943f65d",
+  "memory_ed_v793.py": "4f27eb5eebb70ebc1a7934d1bdd204712352e305076d0e14b3ddb1eba8af16cd",
+  "model_ed_v780.py": "9e406547c137053e0c9c9a967c0e8e00daed479e4e59b4e25d6f440d79e8859b",
+  "model_ed_v784.py": "83a96c4961c99319ef86b6e607bd1f2554798443d9ae1bbfa82c47ac991c9a82",
+  "run_ed_v796_gpu.py": "fa070d4e56a0e150de56c981d9fe2bdc3a510913569bb7a4452cd2b047831431",
+  "run_ed_v799_gpu.py": "fd98ec4104ff2196427cd5d6108e234d9d71be3247a0ceb7eebdb96391e55fdc",
+  "run_ed_v802_cpu.py": "d8224d6b873f725231c64a5778cbe17ef86893a594f519c411996c4143544909",
+  "run_ed_v804_cpu.py": "7b8559a2550cb58913c9c620d0ea8c581d4be72f75315fd7024f50e544cf2805",
+  "run_ed_v809_gpu.py": "bb932ab4f35cddb6cd0904a90fb608166dbc435701cf6746848696d9c99ae84b",
+  "run_ed_v810_cpu.py": "84732e0eb90fbcf24a12c606637a9a45458ffb5b539a1316b152d9d7c492315c",
+  "run_ed_v813_cpu.py": "38e1d87440a8b0a6e5c5c5f00762060e4e3efcb4b4d394e4a2f21cba965e42bf",
+  "senses_ed_v798.py": "21528cc5d90707c8968d8eec01594768c1ff37facf809c4c3ff58c87cf430720",
+  "words_ed_v800.py": "5a7892063685e1562360a4c346c6cc621c104d298f0cd8b8c19c3b8e44235175",
+  "words_ed_v814.py": "12325e1af9d6b15cef41db7ffdef822d7e02fe2ed85d14a5ebcd97def66a8718",
+  "words_ed_v815.py": "c9072bf7d9e8c463f88dbb70c0ed7af35c1fc7a247c32a81a35325736d74e054"
+ },
+ "denominators": {
+  "ambiguous": 372,
+  "dev": 3562,
+  "dev_novel": 655,
+  "known": 2907,
+  "majority": 2424,
+  "minority": 483,
+  "novel": 295,
+  "strict": 95,
+  "train": 21370
+ },
+ "encoder": {
+  "780": {
+   "calls": {
+    "control": 402,
+    "infer": 268,
+    "probe": 0,
+    "train": 1976
+   },
+   "final": "7112c112f0b51b62c8076375bd2364111f102d7388e8668a6568f0ddeb794b34",
+   "plan_SHA": "417d13cdd32f263c14dc2220b9a2f43f3b2adae58dad6560395202b8dac04cae",
+   "route_params": 423483584,
+   "seconds": 282.29626417160034,
+   "tokens": 898384,
+   "updates": 392
+  },
+  "784": {
+   "calls": {
+    "control": 402,
+    "infer": 268,
+    "probe": 0,
+    "train": 1976
+   },
+   "final": "e733a9cf024da597cd36091734b2dde471a33c3d2c30ba35209b6417f2a09b53",
+   "plan_SHA": "d2943f9d7843d834e5ff46540db6210e63d1552436bb45bd9c361440a0be3c4b",
+   "route_params": 425276430,
+   "seconds": 300.0368592739105,
+   "tokens": 898384,
+   "updates": 392
+  }
+ },
+ "label_scope": {
+  "collapsed_loss": 4.7933125495910645,
+  "counts": [
+   5070,
+   890
+  ],
+  "metrics": {
+   "balanced": {
+    "one": [
+     515,
+     614,
+     890
+    ],
+    "other": [
+     1851,
+     2005,
+     2672
+    ]
+   },
+   "blank": {
+    "one": [
+     249,
+     614,
+     890
+    ],
+    "other": [
+     999,
+     2005,
+     2672
+    ]
+   },
+   "delta": {
+    "one": [
+     509,
+     614,
+     890
+    ],
+    "other": [
+     1779,
+     2005,
+     2672
+    ]
+   },
+   "dense": {
+    "one": [
+     400,
+     614,
+     890
+    ],
+    "other": [
+     1475,
+     2005,
+     2672
+    ]
+   },
+   "direct": {
+    "one": [
+     370,
+     614,
+     890
+    ],
+    "other": [
+     1403,
+     2005,
+     2672
+    ]
+   },
+   "fixed": {
+    "one": [
+     522,
+     614,
+     890
+    ],
+    "other": [
+     1810,
+     2005,
+     2672
+    ]
+   },
+   "isolated": {
+    "one": [
+     535,
+     614,
+     890
+    ],
+    "other": [
+     1880,
+     2005,
+     2672
+    ]
+   },
+   "joint": {
+    "one": [
+     519,
+     614,
+     890
+    ],
+    "other": [
+     1806,
+     2005,
+     2672
+    ]
+   },
+   "locked": {
+    "one": [
+     468,
+     614,
+     890
+    ],
+    "other": [
+     1650,
+     2005,
+     2672
+    ]
+   },
+   "paired": {
+    "one": [
+     483,
+     614,
+     890
+    ],
+    "other": [
+     1706,
+     2005,
+     2672
+    ]
+   },
+   "permuted": {
+    "one": [
+     236,
+     614,
+     890
+    ],
+    "other": [
+     921,
+     2005,
+     2672
+    ]
+   },
+   "shuffled": {
+    "one": [
+     498,
+     614,
+     890
+    ],
+    "other": [
+     1758,
+     2005,
+     2672
+    ]
+   }
+  },
+  "observed_loss": 4.793294906616211,
+  "pairs": {
+   "both_single": 3,
+   "contains_phrase": 108,
+   "train_has_both": 70,
+   "train_missing_at_least_one": 41
+  }
+ },
+ "loss": {
+  "observed": 4.793294906616211,
+  "uniform": 4.7933125495910645
+ },
+ "note": "Model excerpts require local dependencies, artifacts and owner checks. Use python studies/event-web/verify_bpe.py for offline checks. No raw corpus, checkpoints, token tables or private examples included.",
+ "routes": {
+  "802": {
+   "dense": {
+    "active": 91,
+    "dominant": 971,
+    "effective": 14.676405906677246,
+    "mean_cos": 0.6886724829673767,
+    "top": 0.22596290707588196
+   },
+   "fixed": {
+    "active": 132,
+    "dominant": 667,
+    "effective": 97.84345245361328,
+    "mean_cos": 0.09952113032341003,
+    "top": 0.021368755027651787
+   },
+   "original": {
+    "active": 1024,
+    "dominant": 901,
+    "effective": 600.385009765625,
+    "mean_cos": 0.02170746773481369,
+    "top": 0.010842285118997097
+   },
+   "permuted": {
+    "active": 54,
+    "dominant": 737,
+    "effective": 1.0071618556976318,
+    "mean_cos": 1.0,
+    "top": 0.9993310570716858
+   },
+   "semantic": {
+    "active": 48,
+    "dominant": 756,
+    "effective": 1.0414565801620483,
+    "mean_cos": 0.9999915361404419,
+    "top": 0.9952903985977173
+   }
+  },
+  "804": {
+   "balanced": {
+    "active": 1024,
+    "dominant": 144,
+    "effective": 589.0946044921875,
+    "mean_cos": 0.024146268144249916,
+    "top": 0.012427398934960365
+   },
+   "dense": {
+    "active": 1023,
+    "dominant": 238,
+    "effective": 646.0723876953125,
+    "mean_cos": 0.02028742991387844,
+    "top": 0.010097004473209381
+   },
+   "fixed": {
+    "active": 1024,
+    "dominant": 914,
+    "effective": 581.8209838867188,
+    "mean_cos": 0.024627288803458214,
+    "top": 0.0135331517085433
+   },
+   "original": {
+    "active": 1024,
+    "dominant": 901,
+    "effective": 600.385009765625,
+    "mean_cos": 0.02170746773481369,
+    "top": 0.010842285118997097
+   },
+   "permuted": {
+    "active": 1021,
+    "dominant": 145,
+    "effective": 371.27130126953125,
+    "mean_cos": 0.03208623081445694,
+    "top": 0.023680338636040688
+   }
+  },
+  "810": {
+   "blank": {
+    "active": 980,
+    "dominant": 749,
+    "effective": 274.9663391113281,
+    "mean_cos": 0.05307897552847862,
+    "top": 0.02602882869541645
+   },
+   "delta": {
+    "active": 1024,
+    "dominant": 14,
+    "effective": 593.4329833984375,
+    "mean_cos": 0.02172430045902729,
+    "top": 0.01417043898254633
+   },
+   "isolated": {
+    "active": 1022,
+    "dominant": 14,
+    "effective": 596.00537109375,
+    "mean_cos": 0.023544345051050186,
+    "top": 0.010306722484529018
+   },
+   "joint": {
+    "active": 1024,
+    "dominant": 145,
+    "effective": 588.5647583007812,
+    "mean_cos": 0.02287141978740692,
+    "top": 0.01215191651135683
+   },
+   "original": {
+    "active": 1024,
+    "dominant": 901,
+    "effective": 600.385009765625,
+    "mean_cos": 0.02170746773481369,
+    "top": 0.010842285118997097
+   }
+  },
+  "813": {
+   "direct": {
+    "active": 1024,
+    "dominant": 238,
+    "effective": 661.788818359375,
+    "mean_cos": 0.019493408501148224,
+    "top": 0.010247845202684402
+   },
+   "locked": {
+    "active": 1024,
+    "dominant": 308,
+    "effective": 615.1604614257812,
+    "mean_cos": 0.02157953381538391,
+    "top": 0.012280338443815708
+   },
+   "original": {
+    "active": 1024,
+    "dominant": 901,
+    "effective": 600.385009765625,
+    "mean_cos": 0.02170746773481369,
+    "top": 0.010842285118997097
+   },
+   "paired": {
+    "active": 1024,
+    "dominant": 308,
+    "effective": 632.6493530273438,
+    "mean_cos": 0.020977923646569252,
+    "top": 0.01082720048725605
+   },
+   "shuffled": {
+    "active": 1024,
+    "dominant": 308,
+    "effective": 565.367919921875,
+    "mean_cos": 0.022788990288972855,
+    "top": 0.009468344040215015
+   }
+  }
+ },
+ "sense_baseline": {
+  "context_memory": {
+   "correct": 10,
+   "fraction": 0.3125,
+   "margin": -0.0008754152804613113,
+   "other": 0.9632091522216797,
+   "p": 0.7097,
+   "same": 0.9623337984085083,
+   "tied": 0
+  },
+  "context_query": {
+   "correct": 8,
+   "fraction": 0.25,
+   "margin": -0.003193838521838188,
+   "other": 0.930363655090332,
+   "p": 0.9458,
+   "same": 0.9271697998046875,
+   "tied": 0
+  },
+  "control_key": {
+   "correct": 9,
+   "fraction": 0.28125,
+   "margin": -0.0045372797176241875,
+   "other": 0.711711049079895,
+   "p": 0.6521,
+   "same": 0.7071737051010132,
+   "tied": 0
+  },
+  "encoder": {
+   "correct": 9,
+   "fraction": 0.28125,
+   "margin": -0.0025823432952165604,
+   "other": 0.9105161428451538,
+   "p": 0.8915,
+   "same": 0.9079338312149048,
+   "tied": 0
+  },
+  "lex": {
+   "correct": 0,
+   "fraction": 0.3333333333333333,
+   "margin": 0.0,
+   "other": 1.0,
+   "p": 1.0,
+   "same": 1.0,
+   "tied": 32
+  },
+  "lex0": {
+   "correct": 8,
+   "fraction": 0.25,
+   "margin": -0.017056431621313095,
+   "other": 0.7026448249816895,
+   "p": 0.8779,
+   "same": 0.6855883598327637,
+   "tied": 0
+  },
+  "lex0.25": {
+   "correct": 8,
+   "fraction": 0.25,
+   "margin": -0.0019147153943777084,
+   "other": 0.7272518873214722,
+   "p": 0.5553,
+   "same": 0.7253371477127075,
+   "tied": 0
+  },
+  "lex0.5": {
+   "correct": 9,
+   "fraction": 0.28125,
+   "margin": -0.0013633333146572113,
+   "other": 0.7730776071548462,
+   "p": 0.5358,
+   "same": 0.7717143297195435,
+   "tied": 0
+  },
+  "membership": {
+   "correct": 9,
+   "fraction": 0.28125,
+   "margin": -0.0063190218061208725,
+   "other": 0.8371763825416565,
+   "p": 0.7592,
+   "same": 0.8308573961257935,
+   "tied": 0
+  },
+  "mixed_query": {
+   "correct": 7,
+   "fraction": 0.21875,
+   "margin": -0.0018204506486654282,
+   "other": 0.9601520895957947,
+   "p": 0.9462,
+   "same": 0.9583315849304199,
+   "tied": 0
+  },
+  "prior": {
+   "correct": 9,
+   "fraction": 0.28125,
+   "margin": -0.005397619679570198,
+   "other": 0.8388707637786865,
+   "p": 0.7216,
+   "same": 0.8334731459617615,
+   "tied": 0
+  },
+  "value": {
+   "correct": 11,
+   "fraction": 0.34375,
+   "margin": -0.0010835416615009308,
+   "other": 0.9642566442489624,
+   "p": 0.7685,
+   "same": 0.9631731510162354,
+   "tied": 0
+  }
+ },
+ "states": {
+  "802": {
+   "dense_084.pt": "4e600392ceaa8da7add56c78a67a97337ca3fc038ca5ad1f52394b4b63014821",
+   "dense_168.pt": "90b6f2d69511fac42e5c574e1c1cdf1dec9db16b1e302840cb53b2134fa04517",
+   "dense_252.pt": "a1b9a24e668a9983f922f8b60105c6ad6d914e6aa2b31ea29ccd91ac4dc253cb",
+   "dense_336.pt": "1656499f224fa0154d1283ea2e75a08fec4841fff7a07e70e8cccda081ab7070",
+   "fixed_084.pt": "ad1fd14ab1c5f6da06573733e9036d68bb855da2ea737b0044f731553ee92675",
+   "fixed_168.pt": "02caeaa740a6fd1de602b4214e8b74ad90a4d02896133551553a31b73c3669df",
+   "fixed_252.pt": "da18c8fd9917e00322988b7dc8f978d909eec25a7578a5e46277f0bb175e6e4a",
+   "fixed_336.pt": "31a01c603a4fe844e3719d4f9ddca0a09cf9110c8c5d21bf33323107c1138add",
+   "permuted_084.pt": "d6a0265820bc32d8868434dd1158a6d5b4f1f8da7272e01900bba0e4032f3959",
+   "permuted_168.pt": "19c6db36d1c80590bf3fdf946f6cadc280c856a7394a8b9c8fdefbcaa27cae30",
+   "permuted_252.pt": "7dd5071a6dd3d933ec81f55768b4edb0cee8d94db97d73727aa284d70b9898b0",
+   "permuted_336.pt": "54ea3470954ad4f299943f10f513f53c38260965fd3e4a8f082dbd30d4ff7791",
+   "semantic_084.pt": "ed4c7afb38c3131f9b08d68e27d6a2744e369b56b694e7f11dfbf090299abbcf",
+   "semantic_168.pt": "a55221c3a803ccfa721e70a9e960d5e48335b6f107772dcfb784620e41ad959e",
+   "semantic_252.pt": "9df7ea8a70873009b19ccd7e2b23d5e60692b7f2f54c8b9e83525d71c00884b8",
+   "semantic_336.pt": "cf752306b640dd3bf9521f2e8e104a5e7c95e5aa126ee6432a06bc0c1d26a874"
+  },
+  "804": {
+   "balanced_084.pt": "308c2cd87a6796cf26a38734480e327ee85a53c6bd7b4ffd6b7381f5530d35c8",
+   "balanced_168.pt": "fd14e99f74325fb2ca0d971587e597aa5d906d48b83b3babe48ab8073605e487",
+   "balanced_252.pt": "7db20c1a61e8a11417a37e1f075da85d761cf3db00685bbbd5b4f1dc157c5bdc",
+   "balanced_336.pt": "493fa0bb4c595222517096849d4d254d1e02d3f082513acece0bb2729296d059",
+   "dense_084.pt": "9356f98f704e16094b79a55a7a4c20b4bd8969ed2c323a3ac063870b09a16f56",
+   "dense_168.pt": "0592a7a585ebc1963bd6f04989b9c4eb920dc9eaf34148bba398290a760414cc",
+   "dense_252.pt": "74f334ab9a4ac88c4afc52148636fd5943c7330b8370184ffccc6204fdfcae5a",
+   "dense_336.pt": "086bc2aa06ef6eeff7d12a78d55a1bd4e910ec60e1ce19eeb0510683e4c7e899",
+   "fixed_084.pt": "5721e2a573f9beefca8cbe3aa02a5145ef779509bd966699f030b43d1184b357",
+   "fixed_168.pt": "eecfcd7d482b6e42a6d335d329b7e10e2cf8d447f907de045254b0251fe7fd50",
+   "fixed_252.pt": "11aa10b61cc41e6cae6827cf765a3470186098cfa73634eb15414a3c88c64601",
+   "fixed_336.pt": "3c8522b918c692f448b1f191b900ffc426567d7e9cc8ea7c8c0791d9783860fb",
+   "permuted_084.pt": "f4929f1c6f1ff8b2363173abd43abe485bc99bf92acff2217df0ea11d0f052d9",
+   "permuted_168.pt": "b96be10a436d156db0f9ceb68c137ca328be845f8effad63da226bf1784dc1eb",
+   "permuted_252.pt": "bb0421eee0e76c18054ffcf4f1e3c58c98a44d98880e86b6b1e19db275fd53e0",
+   "permuted_336.pt": "938cec77985ba33e689e7aa102908d3f5b42fd51b0f4ec1b3526c79fe60c94e1"
+  },
+  "810": {
+   "blank_084.pt": "f6a9e8c014766439ce828b7ed98b1900d2797d97f2a0103caa36dbd57a30e6e1",
+   "blank_168.pt": "793da01da30a1ad868fce55aeb8812d67739923774b7bd1d11d2529c04e760ce",
+   "blank_252.pt": "bc4cc9af1b3443f93b64d237a175761882fec9abd5fe847f0d571e4a0c339bb9",
+   "blank_336.pt": "50fdffa0fc49282647884191f7faa0771ed820802715384359ba88c49b1400ed",
+   "delta_084.pt": "c53d8934c97be3ca0bbd21315c3bf3395c2417ec37e9171de92b2b87a25284da",
+   "delta_168.pt": "14984f1c0143791984c07423f3ac9a295c5582ddd1794228ac1a38e3011b5930",
+   "delta_252.pt": "fca595511bd42de08e0dbdea4715e74f4050ace80f8d278a496791893325a10b",
+   "delta_336.pt": "ca20d6713ea6a90de27cc88601d9f21c85b848b7f0a8a030d7a9b20900d65d41",
+   "isolated_084.pt": "65dc70009652f76908b8f5690a509636ae0722ab150dd3b9b790bc8b0f660af0",
+   "isolated_168.pt": "4755442dba0a262e40736033d7a256f783e1f3b10934420018277b423ab3b6c1",
+   "isolated_252.pt": "88fe8baba8a8aa8d71111189bc3b7c6dd59531b4702ca240efb04473a3b79143",
+   "isolated_336.pt": "faefeb2859b363fd64cff967169b4bfc13ff4ae991d7c4efa1501e7c1dba1fe6",
+   "joint_084.pt": "5dec18d4dfd82aea6bf814ce00b2da046e5e52ba830418dc0077ceff26004fde",
+   "joint_168.pt": "270a600d480b71bb35228338bd70dbc834b67cd2839b3bb6dc0f806feb8aa99b",
+   "joint_252.pt": "5077c202ccd5cfb4c32fc3589c52d60a0f30adcb678e45790261f0af438ef112",
+   "joint_336.pt": "aaea6d76eb5cecc66bf0866be13226bd95414fe121f6bfaf8d5197cac6d5e670"
+  },
+  "813": {
+   "direct_084.pt": "750b015483c360522277a4ea53a1a508e55a5766452fd940810a3ce17649dcf0",
+   "direct_168.pt": "fa626d9a123c526d90dc5395e2c7d93767a5f49cc3db504849bfb0cc27a16560",
+   "direct_252.pt": "975ee658631491f9a95eb4c454b18e07692849bc6f42113ccfebb050cb36bd9a",
+   "direct_336.pt": "8dd4b7a4b7dce21b88cb9d5a9885c5d55ee5ef5e4b3797cadb8f1738817d8f6c",
+   "locked_084.pt": "6f506165dd28108949991dc9d0d5e6c84e5d2b9402bb1bd85764b94d390563bd",
+   "locked_168.pt": "ccd7de345833d470aa3e51deacbd871cf37ed9c3ef5c7656bf2b881953800c30",
+   "locked_252.pt": "2460c8d97a8558aa380320dc6f00335b1a531cc31946c23de999957ef9734d5b",
+   "locked_336.pt": "b1704a5cdb6a845fa1a9b96313523cc6b5726b1a16db998cb6d6d5c80920eb56",
+   "paired_084.pt": "c5a4416c4228f54553af5a5b46fa82f712d511e4edd03a59ca7131a65661d85f",
+   "paired_168.pt": "ff5edd9a48494ced8923bd4a448f94d80417fdfd94f0591078157608c757ac6a",
+   "paired_252.pt": "6b1f97482e8d14318cef9b8a5abe73b32ea36c2f1ecbc03e68408c4b426df6b2",
+   "paired_336.pt": "d7570fd0e748d292d6c6a709a897a7ff868d35f1cbff74b2d5839132f384c575",
+   "shuffled_084.pt": "f100eb2a61f3ba882aa67c337c2b1c116a4acf8a4c7a959cf5e5249a138560e0",
+   "shuffled_168.pt": "3324721dd08e5fb9f7dd3d153309591aacb5f0404693cea73c4ff41f2d4b72fb",
+   "shuffled_252.pt": "3b77d6babe65a020fc6e715ae914045fc61495ac6298a4d838b46b39e33f1ed9",
+   "shuffled_336.pt": "81937b447fef4b0185cf0044febb49d0e73e0efaffc4c65968e7fe6aeb77ff67"
+  }
+ },
+ "syntax": {
+  "both1": [
+   3317,
+   24927,
+   524
+  ],
+  "checked": [
+   3314,
+   24928,
+   526
+  ],
+  "key1": [
+   3317,
+   24915,
+   530
+  ],
+  "off_diagonal": [
+   0,
+   8024,
+   118
+  ],
+  "permute_values": [
+   3314,
+   21147,
+   270
+  ],
+  "random_key": [
+   3326,
+   21042,
+   298
+  ],
+  "random_pair": [
+   3327,
+   21991,
+   314
+  ],
+  "self_value": [
+   3329,
+   25000,
+   528
+  ],
+  "value1": [
+   3315,
+   24942,
+   526
+  ]
+ },
+ "syntax_columns": [
+  "text_exact_3329",
+  "attachment_45293",
+  "far_long_2784"
+ ],
+ "tasks": {
+  "804": {
+   "balanced": {
+    "ambiguous": 252,
+    "both": 6,
+    "dev": 2366,
+    "dev_novel": 159,
+    "different": 12,
+    "known": 2207,
+    "majority": 2148,
+    "minority": 59,
+    "novel": 70,
+    "strict": 28,
+    "train": 17731
+   },
+   "dense": {
+    "ambiguous": 187,
+    "both": 2,
+    "dev": 1875,
+    "dev_novel": 171,
+    "different": 21,
+    "known": 1704,
+    "majority": 1586,
+    "minority": 118,
+    "novel": 81,
+    "strict": 29,
+    "train": 12491
+   },
+   "fixed": {
+    "ambiguous": 247,
+    "both": 4,
+    "dev": 2332,
+    "dev_novel": 173,
+    "different": 15,
+    "known": 2159,
+    "majority": 2095,
+    "minority": 64,
+    "novel": 69,
+    "strict": 26,
+    "train": 17458
+   },
+   "permuted": {
+    "ambiguous": 138,
+    "both": 1,
+    "dev": 1157,
+    "dev_novel": 164,
+    "different": 22,
+    "known": 993,
+    "majority": 878,
+    "minority": 115,
+    "novel": 70,
+    "strict": 27,
+    "train": 7322
+   },
+   "prior": {
+    "ambiguous": 267,
+    "both": 0,
+    "dev": 2619,
+    "dev_novel": 195,
+    "different": 0,
+    "known": 2424,
+    "majority": 2424,
+    "minority": 0,
+    "novel": 90,
+    "strict": 35,
+    "train": 19271
+   }
+  },
+  "810": {
+   "blank": {
+    "ambiguous": 155,
+    "both": 3,
+    "dev": 1248,
+    "dev_novel": 183,
+    "different": 49,
+    "known": 1065,
+    "majority": 931,
+    "minority": 134,
+    "novel": 85,
+    "strict": 29,
+    "train": 10554
+   },
+   "delta": {
+    "ambiguous": 246,
+    "both": 2,
+    "dev": 2288,
+    "dev_novel": 152,
+    "different": 18,
+    "known": 2136,
+    "majority": 2071,
+    "minority": 65,
+    "novel": 70,
+    "strict": 26,
+    "train": 17299
+   },
+   "isolated": {
+    "ambiguous": 249,
+    "both": 0,
+    "dev": 2415,
+    "dev_novel": 153,
+    "different": 0,
+    "known": 2262,
+    "majority": 2205,
+    "minority": 57,
+    "novel": 64,
+    "strict": 22,
+    "train": 17369
+   },
+   "joint": {
+    "ambiguous": 242,
+    "both": 1,
+    "dev": 2325,
+    "dev_novel": 175,
+    "different": 20,
+    "known": 2150,
+    "majority": 2094,
+    "minority": 56,
+    "novel": 69,
+    "strict": 25,
+    "train": 17662
+   },
+   "prior": {
+    "ambiguous": 267,
+    "both": 0,
+    "dev": 2619,
+    "dev_novel": 195,
+    "different": 0,
+    "known": 2424,
+    "majority": 2424,
+    "minority": 0,
+    "novel": 90,
+    "strict": 35,
+    "train": 19271
+   }
+  },
+  "813": {
+   "direct": {
+    "ambiguous": 187,
+    "both": 8,
+    "dev": 1773,
+    "dev_novel": 170,
+    "different": 37,
+    "known": 1603,
+    "majority": 1464,
+    "minority": 139,
+    "novel": 69,
+    "strict": 28,
+    "train": 11617
+   },
+   "locked": {
+    "ambiguous": 223,
+    "both": 4,
+    "dev": 2118,
+    "dev_novel": 158,
+    "different": 31,
+    "known": 1960,
+    "majority": 1880,
+    "minority": 80,
+    "novel": 64,
+    "strict": 22,
+    "train": 16374
+   },
+   "paired": {
+    "ambiguous": 224,
+    "both": 8,
+    "dev": 2189,
+    "dev_novel": 151,
+    "different": 39,
+    "known": 2038,
+    "majority": 1957,
+    "minority": 81,
+    "novel": 66,
+    "strict": 24,
+    "train": 16954
+   },
+   "prior": {
+    "ambiguous": 267,
+    "both": 0,
+    "dev": 2619,
+    "dev_novel": 195,
+    "different": 0,
+    "known": 2424,
+    "majority": 2424,
+    "minority": 0,
+    "novel": 90,
+    "strict": 35,
+    "train": 19271
+   },
+   "shuffled": {
+    "ambiguous": 233,
+    "both": 6,
+    "dev": 2256,
+    "dev_novel": 158,
+    "different": 24,
+    "known": 2098,
+    "majority": 2007,
+    "minority": 91,
+    "novel": 62,
+    "strict": 23,
+    "train": 16037
+   }
+  }
+ },
+ "updates": {
+  "802": 1344,
+  "804": 1344,
+  "810": 1344,
+  "813": 1344
+ }
+}

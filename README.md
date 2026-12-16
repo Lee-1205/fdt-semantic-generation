@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**16 December 2026** | [Word meaning and fuzzy anchors](docs/2026-12-16/bpe.md) | [Aggregates](studies/event-web/bpe.json) | [Verification](studies/event-web/verify_bpe.py)
+
 **15 December 2026** · [한국어 논문](docs/2026-12-15/paper-ko.md) · [웹 영어 실험과 오류 분석](docs/2026-12-15/web-english.md) · [Code and evidence](studies/event-web/README.md)
 
 Can a decoder preserve who did what to whom when wording and word order change? The December study tests the language interface before further work on answer generation.
