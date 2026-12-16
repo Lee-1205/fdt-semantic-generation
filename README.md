@@ -18,7 +18,11 @@ Can a decoder preserve who did what to whom when wording and word order change? 
 | V624 · relative pronoun order | Same output / with correct initial links and coverage | 720 / 1,929 · 466 / 1,929 |
 | V624 · longer web English | Over 24 lexical units, surface / with initial links | 7 / 199 · 0 / 199 |
 
-[최신 연구 · 부정 범위와 역할 결합](docs/2026-12-15/joint.md) · [Scope checks](studies/event-web/verify_joint.py)
+**16 December 2026** · [낯선 조합에서 영어 관계를 읽는 실험](docs/2026-12-16/parallel.md) · [Verify paired counts](studies/event-web/verify_parallel.py)
+
+Without word-specific grammar tables, V713 recovered 37 of 54 selected subject–verb–object configurations, up from 5 with V710. Only 2 of the 53 sentences met the joint structure and output criterion. None of the 519 longer development sentences met that criterion.
+
+[부정 범위와 역할 결합](docs/2026-12-15/joint.md) · [Scope checks](studies/event-web/verify_joint.py)
 
 [철자 복원과 사건의 결합](docs/2026-12-15/open.md) · [Paired checks](studies/event-web/verify_open.py)
 
