@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**16 December 2026** | [Separating semantic transfer from contextual memory interference](docs/2026-12-16/transfer-contrast.md) | [Study package](studies/transfer-contrast/README.md)
+
 **16 December 2026** | [Testing lexical shortcuts and contextual memory in web English](docs/2026-12-16/word-context.md) | [Study package](studies/word-context/README.md)
 
 **16 December 2026** | [Reference resolution and word meaning across nouns](docs/2026-12-16/role-binding.md) | [Study package](studies/role-binding/README.md)
