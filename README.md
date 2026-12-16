@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**16 December 2026** | [Which word does the verb refer to?](docs/2026-12-16/scoped-memory.md) | [Study package](studies/scoped-memory/README.md)
+
 **16 December 2026** | [Does word usage survive fuzzy memory?](docs/2026-12-16/usage-transfer.md) | [Study package](studies/usage-transfer/README.md)
 
 **16 December 2026** | [Testing transfer from noun meaning to verb choice](docs/2026-12-16/noun-transfer.md) | [Study package](studies/noun-transfer/README.md)
