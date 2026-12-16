@@ -1,0 +1,370 @@
+{
+ "runs": {
+  "734": {
+   "plan": "d81e8a8fe61a4ebad16705d83a609cc929ebe45163ed5eb784e117a49adabc94",
+   "calls": 326,
+   "seconds": 14.391373634338379,
+   "exports": {
+    "packets.pt": "1accddc719dbad2047162e5f83b47990b4345fbb27218dee94f68efeae119daa",
+    "outputs.json": "d0c12df412091b1e1b8317afc0665d228921e874d4dc84bd7b2b91ed3f940731"
+   },
+   "peak_B": 2028359680,
+   "updates": 0
+  },
+  "735": {
+   "plan": "a1bc1208634530a9aa49c39b7d42f5d94e6191f138769f00d8544e69361daf86",
+   "calls": 639,
+   "seconds": 20.256529092788696,
+   "exports": {
+    "union.json": "d0f59079fc3b38ada21c0d39228b17feac29cb302be67bcb5489a6ebf02c33da",
+    "alphabet.json": "6b74472526da70f26c930752d0ccfa60c9a0f7c7fcfe054c4421f33e72814d2c",
+    "swaps.json": "ac06c60b216f6d5334ae0b0acb6f3bf69a9f92a3091f0c543d28da4f1a8c115f",
+    "transport.json": "cef8d87cb66a169003437baedaafad58b3dbb51ff916d3f5457b0c7c8d13f964",
+    "alphabet.pt": "165492643d614d948ab7116b0945e0589524dd90f10b9d2986351964886bf778"
+   },
+   "peak_B": 2305429504,
+   "updates": 0
+  }
+ },
+ "lex": {
+  "before": {
+   "all": {
+    "n": 3329,
+    "words": 656,
+    "raw_joint": 389,
+    "tokens": 46542,
+    "wrong": 33,
+    "substitution": 31,
+    "unresolved": 4506,
+    "missing": 1968,
+    "bag": 1352,
+    "raw_all": 955
+   },
+   "web": {
+    "n": 1823,
+    "words": 400,
+    "raw_joint": 236,
+    "tokens": 22196,
+    "wrong": 24,
+    "substitution": 22,
+    "unresolved": 2193,
+    "missing": 1033,
+    "bag": 782,
+    "raw_all": 567
+   },
+   "long": {
+    "n": 519,
+    "words": 2,
+    "raw_joint": 0,
+    "tokens": 17619,
+    "wrong": 14,
+    "substitution": 13,
+    "unresolved": 1690,
+    "missing": 461,
+    "bag": 56,
+    "raw_all": 4
+   },
+   "gum": {
+    "n": 1506,
+    "words": 256,
+    "raw_joint": 153,
+    "tokens": 24346,
+    "wrong": 9,
+    "substitution": 9,
+    "unresolved": 2313,
+    "missing": 935,
+    "bag": 570,
+    "raw_all": 388
+   }
+  },
+  "union": {
+   "all": {
+    "n": 3329,
+    "words": 737,
+    "raw_joint": 431,
+    "tokens": 46542,
+    "wrong": 26,
+    "substitution": 25,
+    "unresolved": 3554,
+    "missing": 1720,
+    "bag": 1600,
+    "raw_all": 955
+   },
+   "web": {
+    "n": 1823,
+    "words": 435,
+    "raw_joint": 255,
+    "tokens": 22196,
+    "wrong": 21,
+    "substitution": 20,
+    "unresolved": 1888,
+    "missing": 932,
+    "bag": 882,
+    "raw_all": 567
+   },
+   "long": {
+    "n": 519,
+    "words": 5,
+    "raw_joint": 0,
+    "tokens": 17619,
+    "wrong": 12,
+    "substitution": 11,
+    "unresolved": 1288,
+    "missing": 425,
+    "bag": 93,
+    "raw_all": 4
+   },
+   "gum": {
+    "n": 1506,
+    "words": 302,
+    "raw_joint": 176,
+    "tokens": 24346,
+    "wrong": 5,
+    "substitution": 5,
+    "unresolved": 1666,
+    "missing": 788,
+    "bag": 718,
+    "raw_all": 388
+   }
+  },
+  "alphabet": {
+   "all": {
+    "n": 3329,
+    "words": 779,
+    "raw_joint": 454,
+    "tokens": 46542,
+    "wrong": 28,
+    "substitution": 26,
+    "unresolved": 3234,
+    "missing": 1591,
+    "bag": 1728,
+    "raw_all": 955
+   },
+   "web": {
+    "n": 1823,
+    "words": 470,
+    "raw_joint": 275,
+    "tokens": 22196,
+    "wrong": 21,
+    "substitution": 20,
+    "unresolved": 1697,
+    "missing": 842,
+    "bag": 971,
+    "raw_all": 567
+   },
+   "long": {
+    "n": 519,
+    "words": 6,
+    "raw_joint": 0,
+    "tokens": 17619,
+    "wrong": 14,
+    "substitution": 12,
+    "unresolved": 1179,
+    "missing": 403,
+    "bag": 115,
+    "raw_all": 4
+   },
+   "gum": {
+    "n": 1506,
+    "words": 309,
+    "raw_joint": 179,
+    "tokens": 24346,
+    "wrong": 7,
+    "substitution": 6,
+    "unresolved": 1537,
+    "missing": 749,
+    "bag": 757,
+    "raw_all": 388
+   }
+  }
+ },
+ "controls": {
+  "n": 96,
+  "changed": 70,
+  "only": 70,
+  "linked": 68,
+  "core": 71,
+  "unknown": 0,
+  "text": 7,
+  "long_linked": 8,
+  "pairs": 31
+ },
+ "full": {
+  "728": {
+   "short": {
+    "n": 60,
+    "head": 52,
+    "amount": 60,
+    "sub": 59,
+    "local": 51,
+    "readable": 48,
+    "seq": 33,
+    "canonical": 47,
+    "bind": 60,
+    "complement": 60,
+    "mark": 60,
+    "matrix": 60,
+    "local_matrix": 51,
+    "joint": 43,
+    "misleading": 3,
+    "unknown": 6
+   },
+   "embedded": {
+    "n": 36,
+    "head": 35,
+    "amount": 36,
+    "sub": 36,
+    "local": 35,
+    "readable": 35,
+    "seq": 21,
+    "canonical": 30,
+    "bind": 36,
+    "complement": 36,
+    "mark": 36,
+    "matrix": 36,
+    "local_matrix": 35,
+    "joint": 29,
+    "misleading": 1,
+    "unknown": 0
+   },
+   "long": {
+    "n": 48,
+    "head": 46,
+    "amount": 47,
+    "sub": 48,
+    "local": 45,
+    "readable": 45,
+    "seq": 10,
+    "canonical": 13,
+    "bind": 39,
+    "complement": 39,
+    "mark": 43,
+    "matrix": 35,
+    "local_matrix": 32,
+    "joint": 7,
+    "misleading": 0,
+    "unknown": 1,
+    "main": 37,
+    "plus_agent": 25,
+    "through_time": 25,
+    "strict": 6
+   }
+  },
+  "734": {
+   "short": {
+    "n": 60,
+    "head": 50,
+    "amount": 60,
+    "sub": 59,
+    "local": 49,
+    "readable": 46,
+    "seq": 35,
+    "canonical": 47,
+    "bind": 60,
+    "complement": 60,
+    "mark": 60,
+    "matrix": 60,
+    "local_matrix": 49,
+    "joint": 41,
+    "misleading": 5,
+    "unknown": 6
+   },
+   "embedded": {
+    "n": 36,
+    "head": 33,
+    "amount": 36,
+    "sub": 36,
+    "local": 33,
+    "readable": 33,
+    "seq": 21,
+    "canonical": 29,
+    "bind": 36,
+    "complement": 36,
+    "mark": 36,
+    "matrix": 36,
+    "local_matrix": 33,
+    "joint": 27,
+    "misleading": 2,
+    "unknown": 0
+   },
+   "long": {
+    "n": 48,
+    "head": 44,
+    "amount": 48,
+    "sub": 47,
+    "local": 44,
+    "readable": 44,
+    "seq": 11,
+    "canonical": 14,
+    "bind": 45,
+    "complement": 45,
+    "mark": 47,
+    "matrix": 45,
+    "local_matrix": 41,
+    "joint": 11,
+    "misleading": 1,
+    "unknown": 0,
+    "main": 45,
+    "plus_agent": 39,
+    "through_time": 39,
+    "strict": 11
+   }
+  }
+ },
+ "changes": {
+  "before_union": {
+   "words": [
+    81,
+    0
+   ],
+   "raw_joint": [
+    42,
+    0
+   ],
+   "substitution": [
+    4,
+    10
+   ],
+   "missing": [
+    0,
+    248
+   ]
+  },
+  "union_alphabet": {
+   "words": [
+    42,
+    0
+   ],
+   "raw_joint": [
+    23,
+    0
+   ],
+   "substitution": [
+    1,
+    0
+   ],
+   "missing": [
+    0,
+    129
+   ]
+  },
+  "before_alphabet": {
+   "words": [
+    123,
+    0
+   ],
+   "raw_joint": [
+    65,
+    0
+   ],
+   "substitution": [
+    5,
+    10
+   ],
+   "missing": [
+    0,
+    377
+   ]
+  }
+ }
+}

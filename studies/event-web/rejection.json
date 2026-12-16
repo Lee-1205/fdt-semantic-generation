@@ -1,0 +1,81 @@
+{
+ "run": {
+  "plan": "3448397a959e1711d3a40595a0311d30b265349e691b650a4aba478d4d18b817",
+  "calls": 453,
+  "seconds": 18.496060609817505,
+  "exports": {
+   "mixture.json": "197adbf45446a466ed94839f0f7db0ed85f066f682c6dde1b89e7e8432eeb923",
+   "checked.json": "2d461f25f0c913b400e97e7d7239182fed21f03616528268b82c061a23720ae4",
+   "swaps.json": "75a3a3f125e7f56810b1d6bec168bcb9c53ba816ff4b28f7922aca225dd2bc10",
+   "confidence.json": "14168d9ac24f15e9e60d900e180b764491d02fcec4983d55d79f55d3ebe140ce"
+  },
+  "peak_B": 2079928320,
+  "updates": 0
+ },
+ "lex": {
+  "checked": {
+   "all": {
+    "n": 3329,
+    "words": 779,
+    "raw_joint": 454,
+    "tokens": 46542,
+    "wrong": 0,
+    "substitution": 0,
+    "unresolved": 3262,
+    "missing": 1601,
+    "bag": 1728,
+    "raw_all": 955
+   },
+   "web": {
+    "n": 1823,
+    "words": 470,
+    "raw_joint": 275,
+    "tokens": 22196,
+    "wrong": 0,
+    "substitution": 0,
+    "unresolved": 1718,
+    "missing": 852,
+    "bag": 971,
+    "raw_all": 567
+   },
+   "long": {
+    "n": 519,
+    "words": 6,
+    "raw_joint": 0,
+    "tokens": 17619,
+    "wrong": 0,
+    "substitution": 0,
+    "unresolved": 1193,
+    "missing": 404,
+    "bag": 115,
+    "raw_all": 4
+   },
+   "gum": {
+    "n": 1506,
+    "words": 309,
+    "raw_joint": 179,
+    "tokens": 24346,
+    "wrong": 0,
+    "substitution": 0,
+    "unresolved": 1544,
+    "missing": 749,
+    "bag": 757,
+    "raw_all": 388
+   }
+  }
+ },
+ "displacement": {
+  "added_unknown": 28,
+  "removed_excess": 28,
+  "gained": 0,
+  "lost": 0
+ },
+ "unrecovered": {
+  "novel": 2353,
+  "digits": 771,
+  "other": 134,
+  "known": 4
+ },
+ "mixture_equal": true,
+ "interventions_equal": true
+}

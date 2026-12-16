@@ -18,6 +18,10 @@ Can a decoder preserve who did what to whom when wording and word order change? 
 | V624 · relative pronoun order | Same output / with correct initial links and coverage | 720 / 1,929 · 466 / 1,929 |
 | V624 · longer web English | Over 24 lexical units, surface / with initial links | 7 / 199 · 0 / 199 |
 
+**16 December 2026** · [복문 주어, 인물 교환과 오대체 분석](docs/2026-12-16/subjects.md) · [Verify aggregates](studies/event-web/verify_subjects.py)
+
+On the same 3,329 English development sentences, first-pass labeled attachment rose from 77.84% to 79.58%. With an expanded training vocabulary, 454 sentences passed the joint structure and normalized output check, up from 379. The joint count on 519 longer sentences stayed at zero. A separate readout veto converted 28 excess words to abstentions. The quantity and adverb branch was evaluated separately.
+
 **16 December 2026** · [부사의 수식 범위와 복문에서 드러난 주절 오류](docs/2026-12-16/scope.md) · [Verify counts](studies/event-web/verify_scope.py)
 
 On 20 authored pairs where moving an adverb changes the meaning, identical outputs fell from 17 pairs to 4. On 48 new longer sentences the adverb's target improved from 33 to 46 correct. Six passed the combined clause, actor and word-order checks. No graph or output changed on the 496 observed natural-English sentences.
