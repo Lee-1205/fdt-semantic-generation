@@ -18,7 +18,11 @@ Can a decoder preserve who did what to whom when wording and word order change? 
 | V624 · relative pronoun order | Same output / with correct initial links and coverage | 720 / 1,929 · 466 / 1,929 |
 | V624 · longer web English | Over 24 lexical units, surface / with initial links | 7 / 199 · 0 / 199 |
 
-**16 December 2026** · [낯선 조합에서 영어 관계를 읽는 실험](docs/2026-12-16/parallel.md) · [Verify paired counts](studies/event-web/verify_parallel.py)
+**16 December 2026** · [수량과 수식 범위 실험](docs/2026-12-16/quantity.md) · [Check aggregate results](studies/event-web/verify_quantity.py) · [Quantity module](studies/event-web/cardinal_ed_v724.py)
+
+On 189 selected natural-English quantity relations, the frozen pipeline read the intended value and noun in 137 cases. On 30 authored modifier cases, preserving adverb children kept all 30 number–noun links, but only 21 modifier links and 18 joint outputs. These panels measure different outcomes.
+
+[낯선 조합에서 영어 관계를 읽는 실험](docs/2026-12-16/parallel.md) · [Verify paired counts](studies/event-web/verify_parallel.py)
 
 Without word-specific grammar tables, V713 recovered 37 of 54 selected subject–verb–object configurations, up from 5 with V710. Only 2 of the 53 sentences met the joint structure and output criterion. None of the 519 longer development sentences met that criterion.
 
