@@ -18,6 +18,10 @@ Can a decoder preserve who did what to whom when wording and word order change? 
 | V624 · relative pronoun order | Same output / with correct initial links and coverage | 720 / 1,929 · 466 / 1,929 |
 | V624 · longer web English | Over 24 lexical units, surface / with initial links | 7 / 199 · 0 / 199 |
 
+**16 December 2026** · [장문 관계와 계산 비용](docs/2026-12-16/interval.md) · [Check counts](studies/event-web/verify_interval.py)
+
+On 519 longer development sentences, first-pass labeled accuracy at distances of five or more positions increased from 46.26% to 51.44% after targeted training. Nearer links regressed. No long sentence passed the full joint check. A separate 426M prototype stopped at its memory limit before the first optimizer step.
+
 **16 December 2026** · [복문 주어, 인물 교환과 오대체 분석](docs/2026-12-16/subjects.md) · [Verify aggregates](studies/event-web/verify_subjects.py)
 
 On the same 3,329 English development sentences, first-pass labeled attachment rose from 77.84% to 79.58%. With an expanded training vocabulary, 454 sentences passed the joint structure and normalized output check, up from 379. The joint count on 519 longer sentences stayed at zero. A separate readout veto converted 28 excess words to abstentions. The quantity and adverb branch was evaluated separately.
