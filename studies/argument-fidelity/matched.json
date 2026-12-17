@@ -1,0 +1,168 @@
+{
+ "after": {
+  "cross": {
+   "segments": 1883,
+   "sentences": 469,
+   "split_sentences": 21,
+   "aliases": 0,
+   "changes": {
+    "move_object": 244,
+    "determiner": 83
+   }
+  }
+ },
+ "matched": {
+  "before": {
+   "chain8": {
+    "standalone": 44,
+    "inside": 37,
+    "total": 56,
+    "gain": 0,
+    "loss": 7
+   },
+   "chain32": {
+    "standalone": 173,
+    "inside": 144,
+    "total": 224,
+    "gain": 0,
+    "loss": 29
+   },
+   "chain64": {
+    "standalone": 346,
+    "inside": 286,
+    "total": 448,
+    "gain": 0,
+    "loss": 60
+   }
+  },
+  "onlynoun": {
+   "chain8": {
+    "standalone": 44,
+    "inside": 37,
+    "total": 56,
+    "gain": 0,
+    "loss": 7
+   },
+   "chain32": {
+    "standalone": 173,
+    "inside": 144,
+    "total": 224,
+    "gain": 0,
+    "loss": 29
+   },
+   "chain64": {
+    "standalone": 346,
+    "inside": 286,
+    "total": 448,
+    "gain": 0,
+    "loss": 60
+   }
+  },
+  "bind": {
+   "chain8": {
+    "standalone": 56,
+    "inside": 56,
+    "total": 56,
+    "gain": 0,
+    "loss": 0
+   },
+   "chain32": {
+    "standalone": 224,
+    "inside": 224,
+    "total": 224,
+    "gain": 0,
+    "loss": 0
+   },
+   "chain64": {
+    "standalone": 448,
+    "inside": 448,
+    "total": 448,
+    "gain": 0,
+    "loss": 0
+   }
+  },
+  "noun": {
+   "chain8": {
+    "standalone": 56,
+    "inside": 56,
+    "total": 56,
+    "gain": 0,
+    "loss": 0
+   },
+   "chain32": {
+    "standalone": 224,
+    "inside": 224,
+    "total": 224,
+    "gain": 0,
+    "loss": 0
+   },
+   "chain64": {
+    "standalone": 448,
+    "inside": 448,
+    "total": 448,
+    "gain": 0,
+    "loss": 0
+   }
+  },
+  "front": {
+   "chain8": {
+    "standalone": 56,
+    "inside": 56,
+    "total": 56,
+    "gain": 0,
+    "loss": 0
+   },
+   "chain32": {
+    "standalone": 224,
+    "inside": 224,
+    "total": 224,
+    "gain": 0,
+    "loss": 0
+   },
+   "chain64": {
+    "standalone": 448,
+    "inside": 448,
+    "total": 448,
+    "gain": 0,
+    "loss": 0
+   }
+  },
+  "exchange": {
+   "chain8": {
+    "standalone": 0,
+    "inside": 0,
+    "total": 56,
+    "gain": 0,
+    "loss": 0
+   },
+   "chain32": {
+    "standalone": 0,
+    "inside": 0,
+    "total": 224,
+    "gain": 0,
+    "loss": 0
+   },
+   "chain64": {
+    "standalone": 0,
+    "inside": 0,
+    "total": 448,
+    "gain": 0,
+    "loss": 0
+   }
+  }
+ },
+ "boundary": {
+  "n": 14,
+  "identical": 14
+ },
+ "data": {
+  "rows": 469,
+  "unique": 413,
+  "people": 14,
+  "things": 14,
+  "words": 8267,
+  "events": 1176,
+  "peak": 462,
+  "old_overlap": 0
+ }
+}

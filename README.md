@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [From shared anchors to argument roles and English clauses](docs/2026-12-17/argument-fidelity.md) | [Study package](studies/argument-fidelity/README.md)
+
 **17 December 2026** | [Residual anchor selection, clause order and missing-word collisions](docs/2026-12-17/residual-channels.md) | [Study package](studies/residual-channels/README.md)
 
 **17 December 2026** | [Fuzzy channels, directed roles and limits of English clause realization](docs/2026-12-17/english-binding.md) | [Study package](studies/english-binding/README.md)

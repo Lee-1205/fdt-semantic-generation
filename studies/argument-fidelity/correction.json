@@ -1,0 +1,17 @@
+{
+ "n": 2,
+ "readouts": {
+  "before_bind": 2,
+  "before_front": 2,
+  "before_exchange": 2,
+  "after_bind": 2,
+  "after_front": 2,
+  "after_exchange": 2
+ },
+ "raw_unchanged": 1138,
+ "clean_subset": {
+  "hits": 1138,
+  "n": 1174
+ },
+ "paired_swap": 1138
+}
