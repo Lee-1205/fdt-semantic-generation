@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [English event modifiers, role interventions and sense transfer](docs/2026-12-17/event-context.md) | [Study package](studies/event-context/README.md)
+
 **17 December 2026** | [How prior coverage affects English word selection across contexts](docs/2026-12-17/output-transfer.md) | [Study package](studies/output-transfer/README.md)
 
 **17 December 2026** | [How far do contextual sense distinctions transfer to other English words?](docs/2026-12-17/shared-context.md) | [Study package](studies/shared-context/README.md)
