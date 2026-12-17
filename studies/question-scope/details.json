@@ -1,0 +1,143 @@
+{
+ "pos": {
+  "dev": {
+   "base": {
+    "n": 1473,
+    "correct": 1053,
+    "gain": 0,
+    "loss": 0
+   },
+   "gated": {
+    "n": 1473,
+    "correct": 1054,
+    "gain": 1,
+    "loss": 0
+   }
+  },
+  "transfer": {
+   "base": {
+    "n": 1286,
+    "correct": 861,
+    "gain": 0,
+    "loss": 0
+   },
+   "gated": {
+    "n": 1286,
+    "correct": 861,
+    "gain": 0,
+    "loss": 0
+   }
+  }
+ },
+ "changes": {
+  "dev": {
+   "gate": {
+    "gain": 0,
+    "loss": 0,
+    "text_changed": 1
+   },
+   "order": {
+    "gain": 1,
+    "loss": 0,
+    "text_changed": 1
+   },
+   "number": {
+    "gain": 0,
+    "loss": 0,
+    "text_changed": 0
+   }
+  },
+  "transfer": {
+   "gate": {
+    "gain": 0,
+    "loss": 0,
+    "text_changed": 0
+   },
+   "order": {
+    "gain": 0,
+    "loss": 0,
+    "text_changed": 0
+   },
+   "number": {
+    "gain": 0,
+    "loss": 0,
+    "text_changed": 0
+   }
+  },
+  "cross": {
+   "gate": {
+    "gain": 12,
+    "loss": 0,
+    "text_changed": 24
+   },
+   "order": {
+    "gain": 14,
+    "loss": 0,
+    "text_changed": 14
+   },
+   "number": {
+    "gain": 0,
+    "loss": 0,
+    "text_changed": 0
+   }
+  },
+  "fresh": {
+   "gate": {
+    "gain": 29,
+    "loss": 0,
+    "text_changed": 44
+   },
+   "order": {
+    "gain": 16,
+    "loss": 0,
+    "text_changed": 17
+   },
+   "number": {
+    "gain": 0,
+    "loss": 0,
+    "text_changed": 0
+   }
+  },
+  "new": {
+   "gate": {
+    "gain": 170,
+    "loss": 0,
+    "text_changed": 276
+   },
+   "order": {
+    "gain": 152,
+    "loss": 0,
+    "text_changed": 183
+   },
+   "number": {
+    "gain": 126,
+    "loss": 0,
+    "text_changed": 126
+   }
+  }
+ },
+ "boundary": {
+  "base": {
+   "rows": 12,
+   "identical": 12,
+   "nonempty": 12
+  },
+  "gated": {
+   "rows": 12,
+   "identical": 12,
+   "nonempty": 12
+  }
+ },
+ "documents": {
+  "dev": {
+   "documents": 193,
+   "better": 1,
+   "worse": 0
+  },
+  "transfer": {
+   "documents": 82,
+   "better": 0,
+   "worse": 0
+  }
+ }
+}

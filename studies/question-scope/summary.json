@@ -1,0 +1,99 @@
+{
+ "pos": {
+  "dev": {
+   "base": {
+    "n": 1473,
+    "correct": 1053,
+    "gain": 0,
+    "loss": 0
+   },
+   "shape": {
+    "n": 1473,
+    "correct": 1126,
+    "gain": 128,
+    "loss": 55
+   },
+   "fuzzy": {
+    "n": 1473,
+    "correct": 1145,
+    "gain": 148,
+    "loss": 56
+   }
+  },
+  "transfer": {
+   "base": {
+    "n": 1286,
+    "correct": 861,
+    "gain": 0,
+    "loss": 0
+   },
+   "shape": {
+    "n": 1286,
+    "correct": 986,
+    "gain": 153,
+    "loss": 28
+   },
+   "fuzzy": {
+    "n": 1286,
+    "correct": 1025,
+    "gain": 193,
+    "loss": 29
+   }
+  }
+ },
+ "diagnostic": {
+  "base": {
+   "n": 28,
+   "detected": 4,
+   "roles": 4,
+   "median": -3.2348012924194336
+  },
+  "name": {
+   "n": 28,
+   "detected": 28,
+   "roles": 28,
+   "median": 7.9627909660339355
+  },
+  "noun": {
+   "n": 28,
+   "detected": 28,
+   "roles": 28,
+   "median": 7.958958148956299
+  },
+  "adverb": {
+   "n": 28,
+   "detected": 0,
+   "roles": 0,
+   "median": -4.888805150985718
+  }
+ },
+ "boundary": {
+  "base": {
+   "rows": 12,
+   "identical": 12,
+   "nonempty": 12
+  },
+  "shape": {
+   "rows": 12,
+   "identical": 12,
+   "nonempty": 12
+  },
+  "fuzzy": {
+   "rows": 12,
+   "identical": 12,
+   "nonempty": 12
+  }
+ },
+ "documents": {
+  "dev": {
+   "documents": 193,
+   "better": 4,
+   "worse": 3
+  },
+  "transfer": {
+   "documents": 82,
+   "better": 1,
+   "worse": 4
+  }
+ }
+}

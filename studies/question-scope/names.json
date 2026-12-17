@@ -1,0 +1,192 @@
+{
+ "base": {
+  "by_index": [
+   32,
+   61,
+   10,
+   0,
+   0,
+   0,
+   0,
+   55,
+   0,
+   0,
+   0,
+   0,
+   32,
+   64,
+   3,
+   32,
+   0,
+   0
+  ],
+  "panels": {
+   "all": {
+    "total": 1152,
+    "correct": 289,
+    "nn": 320,
+    "nn_missed": 34,
+    "switches": 64
+   },
+   "seen_names": {
+    "total": 768,
+    "correct": 158,
+    "nn": 192,
+    "nn_missed": 34,
+    "switches": null
+   },
+   "reserved_names": {
+    "total": 384,
+    "correct": 131,
+    "nn": 128,
+    "nn_missed": 0,
+    "switches": null
+   },
+   "positive": {
+    "total": 576,
+    "correct": 163,
+    "nn": 160,
+    "nn_missed": 0,
+    "switches": null
+   },
+   "negative": {
+    "total": 576,
+    "correct": 126,
+    "nn": 160,
+    "nn_missed": 34,
+    "switches": null
+   }
+  }
+ },
+ "gated": {
+  "by_index": [
+   60,
+   61,
+   40,
+   64,
+   63,
+   60,
+   60,
+   55,
+   60,
+   63,
+   52,
+   63,
+   32,
+   64,
+   61,
+   64,
+   47,
+   52
+  ],
+  "panels": {
+   "all": {
+    "total": 1152,
+    "correct": 1021,
+    "nn": 1104,
+    "nn_missed": 83,
+    "switches": 34
+   },
+   "seen_names": {
+    "total": 768,
+    "correct": 701,
+    "nn": 768,
+    "nn_missed": 67,
+    "switches": null
+   },
+   "reserved_names": {
+    "total": 384,
+    "correct": 320,
+    "nn": 336,
+    "nn_missed": 16,
+    "switches": null
+   },
+   "positive": {
+    "total": 576,
+    "correct": 574,
+    "nn": 576,
+    "nn_missed": 2,
+    "switches": null
+   },
+   "negative": {
+    "total": 576,
+    "correct": 447,
+    "nn": 528,
+    "nn_missed": 81,
+    "switches": null
+   }
+  }
+ },
+ "neutral": {
+  "by_index": [
+   63,
+   62,
+   63,
+   63,
+   58,
+   64,
+   60,
+   63,
+   60,
+   59,
+   59,
+   63,
+   32,
+   60,
+   63,
+   61,
+   48,
+   63
+  ],
+  "panels": {
+   "all": {
+    "total": 1152,
+    "correct": 1064,
+    "nn": 1104,
+    "nn_missed": 40,
+    "switches": 32
+   },
+   "seen_names": {
+    "total": 768,
+    "correct": 737,
+    "nn": 768,
+    "nn_missed": 31,
+    "switches": null
+   },
+   "reserved_names": {
+    "total": 384,
+    "correct": 327,
+    "nn": 336,
+    "nn_missed": 9,
+    "switches": null
+   },
+   "positive": {
+    "total": 576,
+    "correct": 576,
+    "nn": 576,
+    "nn_missed": 0,
+    "switches": null
+   },
+   "negative": {
+    "total": 576,
+    "correct": 488,
+    "nn": 528,
+    "nn_missed": 40,
+    "switches": null
+   }
+  }
+ },
+ "intervention": {
+  "shared": 1004,
+  "gain": 60,
+  "loss": 17,
+  "delta": 43,
+  "score_shift_median": -0.043102,
+  "cases_with_higher_score": 559
+ },
+ "evidence": {
+  "complete_sets": 64,
+  "total": 1152,
+  "width": 18
+ }
+}
