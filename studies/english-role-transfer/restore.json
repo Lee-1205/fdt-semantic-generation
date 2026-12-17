@@ -1,0 +1,167 @@
+{
+ "bank": {
+  "new": 174,
+  "positions": 6925,
+  "documents": 454,
+  "readouts": 222,
+  "active": 710
+ },
+ "dev": {
+  "normal": {
+   "roles": 385,
+   "emitted": 581,
+   "abstain": 117,
+   "correct": 335,
+   "novel": 297,
+   "front": 14,
+   "long": 48,
+   "events_unseen": 10,
+   "precision": 0.576592082616179,
+   "recall": 0.5037593984962406,
+   "f1": 0.5377207062600321,
+   "abstain_true_roles": 46,
+   "wrong_word_true_roles": 4,
+   "recovered": 9
+  },
+  "shuffled": {
+   "roles": 385,
+   "emitted": 556,
+   "abstain": 142,
+   "correct": 323,
+   "novel": 289,
+   "front": 5,
+   "long": 47,
+   "events_unseen": 10,
+   "precision": 0.5809352517985612,
+   "recall": 0.4857142857142857,
+   "f1": 0.5290745290745291,
+   "abstain_true_roles": 58,
+   "wrong_word_true_roles": 4,
+   "recovered": 0
+  },
+  "tag": {
+   "roles": 385,
+   "emitted": 582,
+   "abstain": 116,
+   "correct": 332,
+   "novel": 294,
+   "front": 14,
+   "long": 48,
+   "events_unseen": 10,
+   "precision": 0.570446735395189,
+   "recall": 0.4992481203007519,
+   "f1": 0.5324779470729751,
+   "abstain_true_roles": 45,
+   "wrong_word_true_roles": 8,
+   "recovered": 9
+  },
+  "before": {
+   "roles": 385,
+   "emitted": 554,
+   "abstain": 144,
+   "correct": 323,
+   "novel": 289,
+   "front": 5,
+   "long": 47,
+   "events_unseen": 10,
+   "precision": 0.5830324909747292,
+   "recall": 0.4857142857142857,
+   "f1": 0.5299425758818704,
+   "abstain_true_roles": 58,
+   "wrong_word_true_roles": 4,
+   "recovered": 0
+  }
+ },
+ "transfer": {
+  "normal": {
+   "roles": 330,
+   "emitted": 475,
+   "abstain": 122,
+   "correct": 280,
+   "novel": 244,
+   "front": 10,
+   "long": 29,
+   "events_unseen": 10,
+   "precision": 0.5894736842105263,
+   "recall": 0.5283018867924528,
+   "f1": 0.5572139303482587,
+   "abstain_true_roles": 45,
+   "wrong_word_true_roles": 5,
+   "recovered": 5
+  },
+  "shuffled": {
+   "roles": 330,
+   "emitted": 468,
+   "abstain": 129,
+   "correct": 274,
+   "novel": 241,
+   "front": 5,
+   "long": 29,
+   "events_unseen": 10,
+   "precision": 0.5854700854700855,
+   "recall": 0.5169811320754717,
+   "f1": 0.5490981963927856,
+   "abstain_true_roles": 51,
+   "wrong_word_true_roles": 5,
+   "recovered": 0
+  },
+  "tag": {
+   "roles": 330,
+   "emitted": 476,
+   "abstain": 121,
+   "correct": 279,
+   "novel": 243,
+   "front": 10,
+   "long": 29,
+   "events_unseen": 10,
+   "precision": 0.5861344537815126,
+   "recall": 0.5264150943396226,
+   "f1": 0.5546719681908548,
+   "abstain_true_roles": 44,
+   "wrong_word_true_roles": 7,
+   "recovered": 5
+  },
+  "before": {
+   "roles": 330,
+   "emitted": 467,
+   "abstain": 130,
+   "correct": 274,
+   "novel": 241,
+   "front": 5,
+   "long": 29,
+   "events_unseen": 10,
+   "precision": 0.5867237687366167,
+   "recall": 0.5169811320754717,
+   "f1": 0.5496489468405216,
+   "abstain_true_roles": 51,
+   "wrong_word_true_roles": 5,
+   "recovered": 0
+  }
+ },
+ "swap": {
+  "normal": {
+   "n": 82,
+   "original": 21,
+   "changed": 18,
+   "both": 18
+  },
+  "shuffled": {
+   "n": 82,
+   "original": 20,
+   "changed": 17,
+   "both": 17
+  },
+  "tag": {
+   "n": 82,
+   "original": 20,
+   "changed": 17,
+   "both": 17
+  },
+  "before": {
+   "n": 82,
+   "original": 20,
+   "changed": 17,
+   "both": 17
+  }
+ }
+}

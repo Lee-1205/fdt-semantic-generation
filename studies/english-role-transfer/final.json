@@ -1,0 +1,190 @@
+{
+ "dev": {
+  "previous": {
+   "roles": 385,
+   "emitted": 698,
+   "abstain": 0,
+   "slots": [
+    369,
+    364,
+    344
+   ],
+   "correct": 314,
+   "novel": 276,
+   "front": 14,
+   "long": 45,
+   "unseen_forms": 0,
+   "events_unseen": 0,
+   "precision": 0.4498567335243553,
+   "recall": 0.47218045112781953,
+   "f1": 0.4607483492296405,
+   "abstain_true_roles": 0,
+   "wrong_word_true_roles": 71
+  },
+  "conditional": {
+   "roles": 385,
+   "emitted": 585,
+   "abstain": 113,
+   "slots": [
+    339,
+    325,
+    321
+   ],
+   "correct": 304,
+   "novel": 270,
+   "front": 5,
+   "long": 43,
+   "unseen_forms": 0,
+   "events_unseen": 0,
+   "precision": 0.5196581196581197,
+   "recall": 0.45714285714285713,
+   "f1": 0.4864,
+   "abstain_true_roles": 43,
+   "wrong_word_true_roles": 38
+  },
+  "productive": {
+   "roles": 385,
+   "emitted": 585,
+   "abstain": 113,
+   "slots": [
+    340,
+    337,
+    330
+   ],
+   "correct": 323,
+   "novel": 289,
+   "front": 5,
+   "long": 47,
+   "unseen_forms": 12,
+   "events_unseen": 10,
+   "precision": 0.5521367521367522,
+   "recall": 0.4857142857142857,
+   "f1": 0.5168,
+   "abstain_true_roles": 43,
+   "wrong_word_true_roles": 19
+  },
+  "strict": {
+   "roles": 385,
+   "emitted": 554,
+   "abstain": 144,
+   "slots": [
+    327,
+    325,
+    325
+   ],
+   "correct": 323,
+   "novel": 289,
+   "front": 5,
+   "long": 47,
+   "unseen_forms": 11,
+   "events_unseen": 10,
+   "precision": 0.5830324909747292,
+   "recall": 0.4857142857142857,
+   "f1": 0.5299425758818704,
+   "abstain_true_roles": 58,
+   "wrong_word_true_roles": 4,
+   "gained": 19,
+   "lost": 10,
+   "over_content": 19,
+   "new_damage": 0,
+   "missing_slots": 46
+  }
+ },
+ "transfer": {
+  "previous": {
+   "roles": 330,
+   "emitted": 597,
+   "abstain": 0,
+   "slots": [
+    309,
+    305,
+    302
+   ],
+   "correct": 262,
+   "novel": 226,
+   "front": 10,
+   "long": 27,
+   "unseen_forms": 0,
+   "events_unseen": 0,
+   "precision": 0.4388609715242881,
+   "recall": 0.49433962264150944,
+   "f1": 0.4649511978704525,
+   "abstain_true_roles": 0,
+   "wrong_word_true_roles": 68
+  },
+  "conditional": {
+   "roles": 330,
+   "emitted": 494,
+   "abstain": 103,
+   "slots": [
+    283,
+    275,
+    278
+   ],
+   "correct": 256,
+   "novel": 223,
+   "front": 5,
+   "long": 27,
+   "unseen_forms": 0,
+   "events_unseen": 0,
+   "precision": 0.5182186234817814,
+   "recall": 0.4830188679245283,
+   "f1": 0.5,
+   "abstain_true_roles": 39,
+   "wrong_word_true_roles": 35
+  },
+  "productive": {
+   "roles": 330,
+   "emitted": 494,
+   "abstain": 103,
+   "slots": [
+    285,
+    288,
+    283
+   ],
+   "correct": 274,
+   "novel": 241,
+   "front": 5,
+   "long": 29,
+   "unseen_forms": 11,
+   "events_unseen": 10,
+   "precision": 0.5546558704453441,
+   "recall": 0.5169811320754717,
+   "f1": 0.53515625,
+   "abstain_true_roles": 39,
+   "wrong_word_true_roles": 17
+  },
+  "strict": {
+   "roles": 330,
+   "emitted": 467,
+   "abstain": 130,
+   "slots": [
+    279,
+    276,
+    277
+   ],
+   "correct": 274,
+   "novel": 241,
+   "front": 5,
+   "long": 29,
+   "unseen_forms": 11,
+   "events_unseen": 10,
+   "precision": 0.5867237687366167,
+   "recall": 0.5169811320754717,
+   "f1": 0.5496489468405216,
+   "abstain_true_roles": 51,
+   "wrong_word_true_roles": 5,
+   "gained": 18,
+   "lost": 6,
+   "over_content": 18,
+   "new_damage": 0,
+   "missing_slots": 39
+  }
+ },
+ "swap": {
+  "n": 82,
+  "original": 20,
+  "changed": 17,
+  "both": 17
+ }
+}

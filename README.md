@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [English role binding and morphological recovery](docs/2026-12-17/english-role-transfer.md) | [Study package](studies/english-role-transfer/README.md)
+
 **17 December 2026** | [Context exchange and English readout from shared components](docs/2026-12-17/fuzzy-readout.md) | [Study package](studies/fuzzy-readout/README.md)
 
 **17 December 2026** | [Shared semantic components and English morphology](docs/2026-12-17/root-components.md) | [Study package](studies/root-components/README.md)
