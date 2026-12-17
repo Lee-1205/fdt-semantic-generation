@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [Guiding word memberships in fuzzy memory](docs/2026-12-17/guided-sets.md) | [Study package](studies/guided-sets/README.md)
+
 **16 December 2026** | [Testing meaning interventions in a separate output channel](docs/2026-12-16/factor-binding.md) | [Study package](studies/factor-binding/README.md)
 
 **16 December 2026** | [Separating semantic transfer from contextual memory interference](docs/2026-12-16/transfer-contrast.md) | [Study package](studies/transfer-contrast/README.md)
