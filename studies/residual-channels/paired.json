@@ -1,0 +1,34 @@
+{
+ "plain_legacy--plain_order_old": {
+  "gain": 88,
+  "loss": 0,
+  "interval": [
+   5.760147790562891,
+   9.015821279691128
+  ]
+ },
+ "plain_residual--plain_legacy": {
+  "gain": 37,
+  "loss": 1,
+  "interval": [
+   1.9711830598927373,
+   4.20030462438303
+  ]
+ },
+ "split_adjunct_residual--plain_residual": {
+  "gain": 25,
+  "loss": 7,
+  "interval": [
+   0.4258223148476437,
+   2.6204790355275795
+  ]
+ },
+ "split_adjunct_residual--plain_order_old": {
+  "gain": 150,
+  "loss": 8,
+  "interval": [
+   9.800315681009574,
+   14.133183892530063
+  ]
+ }
+}

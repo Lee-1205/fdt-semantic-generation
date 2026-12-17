@@ -1,0 +1,68 @@
+{
+ "p": {
+  "used": 1024,
+  "active": 138603,
+  "slots": 3326472,
+  "effective": 333.9911424527666,
+  "top10_share": 0.19024582697200695
+ },
+ "c": {
+  "used": 1024,
+  "active": 175664,
+  "slots": 4215936,
+  "effective": 605.7390369340117,
+  "top10_share": 0.06341694630615276
+ },
+ "residual": {
+  "used": 1024,
+  "active": 138603,
+  "slots": 3326472,
+  "effective": 417.8983009637484,
+  "top10_share": 0.20160818508948242
+ },
+ "positions": 177184,
+ "collision_input": {
+  "p": true,
+  "pw": true,
+  "c": true,
+  "cw": true,
+  "g": true
+ },
+ "trace_pins": {
+  "1113": "879ffd112a09aefc090cdedc400b550ad3bd67b2be7a4f4c76ae6e11515ba4b5",
+  "1165": "96b72a775dc600470eb28f58089f04a5921da6ce3924cb844fa551a596d90e2e",
+  "1160": "dbcddeb27a38924e55cd2842f711ad03dc13fcd21f5cbeb3204e7d82f4a7bb15",
+  "1093": "746913f85df0b9a84d5d11f9f99d3cd85f9e895cad731dcb8f26f895d24338fb",
+  "1094": "2c3989ac1111e6ac8f223ff88f1e32212e6c42c2128a51a7dddb91a9d397a4d7",
+  "1096": "ee33e8988582ea7399bf54e7073b9b492fe5837fd6191d61ad001abb79eb191d"
+ },
+ "shared_count_hist": [
+  0,
+  750,
+  9841,
+  19630,
+  32468,
+  37204,
+  29689,
+  8018,
+  485,
+  514,
+  4,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "avg_shared": 4.603219266538242,
+ "unique_nonempty_root_pairs": 338328
+}

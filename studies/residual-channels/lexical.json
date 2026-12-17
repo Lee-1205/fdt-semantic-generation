@@ -1,0 +1,52 @@
+{
+ "top24": {
+  "one": 3857,
+  "five": 5300,
+  "held": 6856,
+  "calibration": 1259,
+  "cut": 0.08,
+  "offered": 1586,
+  "accepted_correct": 1538,
+  "mean_cosine": 0.7009985446929932
+ },
+ "all": {
+  "one": 6130,
+  "five": 6598,
+  "held": 6856,
+  "calibration": 1259,
+  "cut": 0.01,
+  "offered": 6455,
+  "accepted_correct": 5991,
+  "mean_cosine": 0.7180643081665039
+ },
+ "residual24": {
+  "one": 6564,
+  "five": 6815,
+  "held": 6856,
+  "calibration": 1259,
+  "cut": 0.0,
+  "offered": 6856,
+  "accepted_correct": 6564,
+  "mean_cosine": 0.8769552111625671
+ },
+ "rotate": {
+  "one": 0,
+  "five": 1,
+  "held": 6856,
+  "calibration": 1259,
+  "cut": 1.0,
+  "offered": 0,
+  "accepted_correct": 0,
+  "mean_cosine": 0.002421900164335966
+ },
+ "precompression": {
+  "one": 6549,
+  "five": 6842,
+  "held": 6856,
+  "calibration": 1259,
+  "cut": 0.0,
+  "offered": 6856,
+  "accepted_correct": 6549,
+  "mean_cosine": 1.0
+ }
+}
