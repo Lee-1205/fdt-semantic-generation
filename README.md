@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [Word senses in context, clause boundaries and matched controls](docs/2026-12-17/sense-branches.md) | [Study package](studies/sense-branches/README.md)
+
 **17 December 2026** | [Definition-induced memberships and isolated event decoding](docs/2026-12-17/definition-sets.md) | [Study package](studies/definition-sets/README.md)
 
 **17 December 2026** | [Adaptive word sets and scoped event realization](docs/2026-12-17/open-sets.md) | [Study package](studies/open-sets/README.md)
