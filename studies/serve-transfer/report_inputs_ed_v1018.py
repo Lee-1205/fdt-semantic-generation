@@ -1,0 +1,29 @@
+"""Frozen numerical input representation across all words. No target, task vocabulary or task-specific recognition rules."""
+from contexts_ed_v998 import local,vote
+from field_ed_v1005 import combine,read
+from carrier_ed_v1008 import xfer
+import numpy as np
+def encode(lines,lookup,t,g,d,b,guard):
+    words=[[lookup.get(q,1)for q in s.lower().split()]for s in lines]
+    o=np.r_[0,np.cumsum(list(map(len,words)))]
+    x=np.concatenate(words)
+    assert (x>1).all() and max(np.diff(o))<=22
+    idx=np.arange(len(x))
+    z=local(x,o,idx,t['lex'],t['w'],guard)
+    counts=np.diff(g['ext'])[x];ptr=np.r_[0,np.cumsum(counts)]
+    site=np.repeat(idx,counts)
+    h=g['more'][g['ext'][x[site]]+np.arange(len(site))-ptr[site]]
+    # Minimal prior. No previous dev score, no retriever, no truncation by task class.
+    pr=np.sqrt(.25+t['count8'][h]).astype('f')
+    post=vote(z,ptr,h,pr,t['fit8'],t['count8'],guard)
+    emb=d['normal_emb']
+    v=combine(x,o,ptr,h,post,emb,d['normal_key'],guard)
+    grp=xfer(b['graph'],b['usage'],h,ptr,v,guard)
+    domain=read(x,o,idx,emb,guard)
+    feature=np.column_stack([t['lex'][x],grp,domain])
+    assert np.isfinite(feature).all()and (np.linalg.norm(feature[:,:96],axis=1)>.99).all()
+    assert np.allclose(np.bincount(site,weights=v,minlength=len(x)),counts>0,atol=2.e-6)
+    out=np.zeros((len(lines),22,388),'e')
+    row=np.repeat(np.arange(len(lines)),np.diff(o))
+    out[row,idx-o[row]]=feature
+    return out
