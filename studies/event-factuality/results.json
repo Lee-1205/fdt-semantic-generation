@@ -1,0 +1,1973 @@
+{
+ "adverb_stats": {
+  "later": [
+   165,
+   0,
+   190
+  ],
+  "originally": [
+   12,
+   0,
+   12
+  ],
+  "quietly": [
+   25,
+   0,
+   25
+  ]
+ },
+ "collocation": {
+  "classes": [
+   21698,
+   22147,
+   58228,
+   58233
+  ],
+  "documents": 1262,
+  "near_count": 54,
+  "positions": 1268,
+  "sentence_rows": 56,
+  "teacher": [
+   0.0,
+   3.0,
+   0.0,
+   0.0
+  ],
+  "train_exact": 0,
+  "views": {
+   "both": {
+    "changes": [
+     3,
+     0
+    ],
+    "diagnosis": 12,
+    "fresh": 33,
+    "groups": [
+     8,
+     8,
+     8,
+     8,
+     1
+    ],
+    "previous": 29,
+    "prison_weight": 0.8802443742752075,
+    "second_winner": 22147
+   },
+   "frozen": {
+    "changes": [
+     0,
+     0
+    ],
+    "diagnosis": 11,
+    "fresh": 31,
+    "groups": [
+     6,
+     8,
+     8,
+     8,
+     1
+    ],
+    "previous": 29,
+    "prison_weight": 0.2345077246427536,
+    "second_winner": 28836
+   },
+   "lesson": {
+    "changes": [
+     2,
+     0
+    ],
+    "diagnosis": 12,
+    "fresh": 32,
+    "groups": [
+     7,
+     8,
+     8,
+     8,
+     1
+    ],
+    "previous": 29,
+    "prison_weight": 0.514242947101593,
+    "second_winner": 22147
+   },
+   "shift": {
+    "changes": [
+     1,
+     4
+    ],
+    "diagnosis": 11,
+    "fresh": 29,
+    "groups": [
+     4,
+     8,
+     8,
+     8,
+     1
+    ],
+    "previous": 28,
+    "prison_weight": 0.07847513258457184,
+    "second_winner": 58228
+   },
+   "weak": {
+    "changes": [
+     3,
+     0
+    ],
+    "diagnosis": 12,
+    "fresh": 33,
+    "groups": [
+     8,
+     8,
+     8,
+     8,
+     1
+    ],
+    "previous": 29,
+    "prison_weight": 0.6802080273628235,
+    "second_winner": 22147
+   }
+  },
+  "weak": [
+   0.0,
+   12.0,
+   0.0,
+   0.0
+  ]
+ },
+ "effective_operator_edits": 444,
+ "form_count": 8,
+ "pairs": {
+  "full": {
+   "adverbs": {
+    "both": 181,
+    "cut": 256,
+    "eos": 512,
+    "events": 432,
+    "frame": 432,
+    "gained_lost": [
+     24,
+     5
+    ],
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     511,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 433,
+    "status": 512,
+    "utf": 512
+   },
+   "edit_inner": {
+    "both": 256,
+    "eos": 512,
+    "events": 512,
+    "gained_lost": [
+     0,
+     0
+    ],
+    "utf": 512
+   },
+   "edit_operator": {
+    "both": 256,
+    "eos": 512,
+    "events": 512,
+    "gained_lost": [
+     0,
+     0
+    ],
+    "utf": 512
+   },
+   "edit_reversed": {
+    "both": 256,
+    "eos": 512,
+    "events": 512,
+    "gained_lost": [
+     0,
+     0
+    ],
+    "utf": 512
+   },
+   "edit_upper": {
+    "both": 256,
+    "eos": 512,
+    "events": 512,
+    "gained_lost": [
+     0,
+     0
+    ],
+    "utf": 512
+   },
+   "inner": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "gained_lost": [
+     0,
+     0
+    ],
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "newsyntax": {
+    "both": 249,
+    "cut": 256,
+    "eos": 512,
+    "events": 505,
+    "frame": 505,
+    "gained_lost": [
+     18,
+     0
+    ],
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 505,
+    "status": 512,
+    "utf": 512
+   },
+   "newverbs": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "gained_lost": [
+     0,
+     0
+    ],
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "plain": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "gained_lost": [
+     0,
+     0
+    ],
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "positive": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "gained_lost": [
+     0,
+     0
+    ],
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "reversed": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "gained_lost": [
+     0,
+     0
+    ],
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "triple": 512,
+   "upper": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "gained_lost": [
+     0,
+     0
+    ],
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   }
+  },
+  "lex": {
+   "adverbs": {
+    "both": 164,
+    "cut": 256,
+    "eos": 512,
+    "events": 413,
+    "frame": 414,
+    "off": 2,
+    "op": 512,
+    "roles": [
+     512,
+     507,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 419,
+    "status": 512,
+    "utf": 512
+   },
+   "edit_inner": {
+    "both": 256,
+    "eos": 512,
+    "events": 512,
+    "utf": 512
+   },
+   "edit_operator": {
+    "both": 256,
+    "eos": 512,
+    "events": 512,
+    "utf": 512
+   },
+   "edit_reversed": {
+    "both": 256,
+    "eos": 512,
+    "events": 512,
+    "utf": 512
+   },
+   "edit_upper": {
+    "both": 256,
+    "eos": 512,
+    "events": 512,
+    "utf": 512
+   },
+   "inner": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "newsyntax": {
+    "both": 232,
+    "cut": 253,
+    "eos": 509,
+    "events": 487,
+    "frame": 487,
+    "off": 0,
+    "op": 509,
+    "roles": [
+     512,
+     509,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 493,
+    "status": 512,
+    "utf": 512
+   },
+   "newverbs": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "plain": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "positive": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "reversed": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "triple": 512,
+   "upper": {
+    "both": 256,
+    "cut": 256,
+    "eos": 512,
+    "events": 512,
+    "frame": 512,
+    "off": 0,
+    "op": 512,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   }
+  }
+ },
+ "prior_documents": 286,
+ "served": {
+  "actual": 11,
+  "best": [
+   58228,
+   28836,
+   58228,
+   22147,
+   58228,
+   22147,
+   58228,
+   22147,
+   58228,
+   22147,
+   58228,
+   22147
+  ],
+  "local0": 2,
+  "local2": 3,
+  "local8": 5,
+  "norm_delta": [
+   0.7803338766098022,
+   1.3400121927261353,
+   1.5915714502334595,
+   1.0224679708480835,
+   1.2972841262817383,
+   0.8815045356750488
+  ],
+  "weights": [
+   [
+    0.8034010529518127,
+    0.007493459153920412
+   ],
+   [
+    0.08647308498620987,
+    0.2345077395439148
+   ],
+   [
+    0.5760021209716797,
+    0.04295697808265686
+   ],
+   [
+    0.0009969816310331225,
+    0.9756601452827454
+   ],
+   [
+    0.951058566570282,
+    0.0038656725082546473
+   ],
+   [
+    0.0015228354604914784,
+    0.9768269658088684
+   ],
+   [
+    0.4937621057033539,
+    0.1917380392551422
+   ],
+   [
+    0.00268638227134943,
+    0.8793614506721497
+   ],
+   [
+    0.5907101035118103,
+    0.00785046722739935
+   ],
+   [
+    0.027631917968392372,
+    0.8340144753456116
+   ],
+   [
+    0.8424586653709412,
+    0.013384225778281689
+   ],
+   [
+    0.048729460686445236,
+    0.3487493097782135
+   ]
+  ]
+ },
+ "stream": {
+  "1065": {
+   "chain": {
+    "cut_match": 383,
+    "cuts": 383,
+    "doc_exact": 0,
+    "docs": 1,
+    "eos": 384,
+    "exact": 383,
+    "factual": 32,
+    "max_action_if_factual": 32,
+    "n": 384,
+    "net_scope": 318,
+    "scope": 384,
+    "status": 384,
+    "utf": 384
+   },
+   "hard": {
+    "cut_match": 100,
+    "cuts": 100,
+    "doc_exact": 78,
+    "docs": 100,
+    "eos": 200,
+    "exact": 175,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 200,
+    "net_scope": 180,
+    "scope": 200,
+    "status": 200,
+    "utf": 200
+   },
+   "mixed": {
+    "cut_match": 1023,
+    "cuts": 1023,
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 1024,
+    "exact": 1024,
+    "factual": 94,
+    "max_action_if_factual": 94,
+    "n": 1024,
+    "net_scope": 1024,
+    "scope": 1024,
+    "status": 1024,
+    "utf": 1024
+   },
+   "newverbs": {
+    "cut_match": 88,
+    "cuts": 88,
+    "doc_exact": 88,
+    "docs": 88,
+    "eos": 176,
+    "exact": 176,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 176,
+    "net_scope": 176,
+    "scope": 176,
+    "status": 176,
+    "utf": 176
+   },
+   "old_adverbs": {
+    "doc_exact": 255,
+    "docs": 256,
+    "eos": 512,
+    "exact": 511,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 512,
+    "net_scope": 433,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "old_closed": {
+    "doc_exact": 168,
+    "docs": 168,
+    "eos": 168,
+    "exact": 168,
+    "factual": 168,
+    "max_action_if_factual": 168,
+    "n": 168,
+    "net_scope": 144,
+    "scope": 168,
+    "status": 168,
+    "utf": 168
+   },
+   "old_newsyntax": {
+    "doc_exact": 256,
+    "docs": 256,
+    "eos": 512,
+    "exact": 512,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 512,
+    "net_scope": 512,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "old_open": {
+    "doc_exact": 144,
+    "docs": 144,
+    "eos": 144,
+    "exact": 144,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 144,
+    "net_scope": 144,
+    "scope": 144,
+    "status": 144,
+    "utf": 144
+   },
+   "role_transfer": {
+    "cut_match": 252,
+    "cuts": 252,
+    "doc_exact": 36,
+    "docs": 36,
+    "eos": 288,
+    "exact": 288,
+    "factual": 22,
+    "max_action_if_factual": 22,
+    "n": 288,
+    "net_scope": 288,
+    "scope": 288,
+    "status": 288,
+    "utf": 288
+   }
+  },
+  "1069": {
+   "adv_long": {
+    "cut_match": 511,
+    "cuts": 511,
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 512,
+    "exact": 512,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 512,
+    "net_scope": 504,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "adv_pair": {
+    "cut_match": 192,
+    "cuts": 192,
+    "doc_exact": 192,
+    "docs": 192,
+    "eos": 384,
+    "exact": 384,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 384,
+    "net_scope": 382,
+    "scope": 384,
+    "status": 384,
+    "utf": 384
+   },
+   "chain": {
+    "cut_match": 383,
+    "cuts": 383,
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 384,
+    "exact": 384,
+    "factual": 32,
+    "max_action_if_factual": 32,
+    "n": 384,
+    "net_scope": 318,
+    "scope": 384,
+    "status": 384,
+    "utf": 384
+   },
+   "effort": {
+    "doc_exact": 0,
+    "docs": 24,
+    "eos": 24,
+    "exact": 0,
+    "factual": 0,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 0,
+    "scope": 0,
+    "status": 0,
+    "utf": 24
+   },
+   "hard": {
+    "cut_match": 100,
+    "cuts": 100,
+    "doc_exact": 100,
+    "docs": 100,
+    "eos": 200,
+    "exact": 200,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 200,
+    "net_scope": 180,
+    "scope": 200,
+    "status": 200,
+    "utf": 200
+   },
+   "intention": {
+    "doc_exact": 0,
+    "docs": 24,
+    "eos": 24,
+    "exact": 0,
+    "factual": 0,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 0,
+    "status": 0,
+    "utf": 24
+   },
+   "mixed": {
+    "cut_match": 1023,
+    "cuts": 1023,
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 1024,
+    "exact": 1024,
+    "factual": 94,
+    "max_action_if_factual": 94,
+    "n": 1024,
+    "net_scope": 1024,
+    "scope": 1024,
+    "status": 1024,
+    "utf": 1024
+   },
+   "newverbs": {
+    "cut_match": 88,
+    "cuts": 88,
+    "doc_exact": 88,
+    "docs": 88,
+    "eos": 176,
+    "exact": 176,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 176,
+    "net_scope": 176,
+    "scope": 176,
+    "status": 176,
+    "utf": 176
+   },
+   "old_adverbs": {
+    "doc_exact": 256,
+    "docs": 256,
+    "eos": 512,
+    "exact": 512,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 512,
+    "net_scope": 433,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "old_closed": {
+    "doc_exact": 168,
+    "docs": 168,
+    "eos": 168,
+    "exact": 168,
+    "factual": 168,
+    "max_action_if_factual": 168,
+    "n": 168,
+    "net_scope": 144,
+    "scope": 168,
+    "status": 168,
+    "utf": 168
+   },
+   "old_newsyntax": {
+    "doc_exact": 256,
+    "docs": 256,
+    "eos": 512,
+    "exact": 512,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 512,
+    "net_scope": 512,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "old_open": {
+    "doc_exact": 144,
+    "docs": 144,
+    "eos": 144,
+    "exact": 144,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 144,
+    "net_scope": 144,
+    "scope": 144,
+    "status": 144,
+    "utf": 144
+   },
+   "past_plan": {
+    "doc_exact": 0,
+    "docs": 24,
+    "eos": 24,
+    "exact": 0,
+    "factual": 0,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 0,
+    "status": 0,
+    "utf": 24
+   },
+   "role_transfer": {
+    "cut_match": 252,
+    "cuts": 252,
+    "doc_exact": 36,
+    "docs": 36,
+    "eos": 288,
+    "exact": 288,
+    "factual": 22,
+    "max_action_if_factual": 22,
+    "n": 288,
+    "net_scope": 288,
+    "scope": 288,
+    "status": 288,
+    "utf": 288
+   },
+   "without_adv_long": {
+    "cut_match": 511,
+    "cuts": 511,
+    "doc_exact": 0,
+    "docs": 1,
+    "eos": 512,
+    "exact": 431,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 512,
+    "net_scope": 504,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "without_adv_pair": {
+    "cut_match": 192,
+    "cuts": 192,
+    "doc_exact": 120,
+    "docs": 192,
+    "eos": 384,
+    "exact": 306,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 384,
+    "net_scope": 382,
+    "scope": 384,
+    "status": 384,
+    "utf": 384
+   },
+   "without_effort": {
+    "doc_exact": 0,
+    "docs": 24,
+    "eos": 24,
+    "exact": 0,
+    "factual": 0,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 0,
+    "scope": 0,
+    "status": 0,
+    "utf": 24
+   },
+   "without_intention": {
+    "doc_exact": 0,
+    "docs": 24,
+    "eos": 24,
+    "exact": 0,
+    "factual": 0,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 0,
+    "status": 0,
+    "utf": 24
+   },
+   "without_past_plan": {
+    "doc_exact": 0,
+    "docs": 24,
+    "eos": 24,
+    "exact": 0,
+    "factual": 0,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 0,
+    "status": 0,
+    "utf": 24
+   }
+  },
+  "1071": {
+   "blend": {
+    "cut_match": 761,
+    "cuts": 762,
+    "doc_exact": 6,
+    "docs": 6,
+    "eos": 768,
+    "exact": 768,
+    "factual": 768,
+    "max_action_if_factual": 768,
+    "n": 768,
+    "net_scope": 768,
+    "scope": 768,
+    "status": 768,
+    "utf": 768
+   },
+   "chained": {
+    "cut_match": 511,
+    "cuts": 511,
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 512,
+    "exact": 512,
+    "factual": 512,
+    "max_action_if_factual": 512,
+    "n": 512,
+    "net_scope": 512,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "controls": {
+    "cut_match": 156,
+    "cuts": 156,
+    "doc_exact": 156,
+    "docs": 156,
+    "eos": 312,
+    "exact": 312,
+    "factual": 312,
+    "max_action_if_factual": 312,
+    "n": 312,
+    "net_scope": 291,
+    "scope": 312,
+    "status": 312,
+    "utf": 312
+   },
+   "former_blend": {
+    "cut_match": 506,
+    "cuts": 508,
+    "doc_exact": 4,
+    "docs": 4,
+    "eos": 512,
+    "exact": 512,
+    "factual": 512,
+    "max_action_if_factual": 512,
+    "n": 512,
+    "net_scope": 512,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "former_controls": {
+    "cut_match": 156,
+    "cuts": 156,
+    "doc_exact": 156,
+    "docs": 156,
+    "eos": 312,
+    "exact": 312,
+    "factual": 312,
+    "max_action_if_factual": 312,
+    "n": 312,
+    "net_scope": 288,
+    "scope": 312,
+    "status": 312,
+    "utf": 312
+   },
+   "former_diagnostic": {
+    "cut_match": 1,
+    "cuts": 1,
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 2,
+    "exact": 2,
+    "factual": 2,
+    "max_action_if_factual": 2,
+    "n": 2,
+    "net_scope": 2,
+    "scope": 2,
+    "status": 2,
+    "utf": 2
+   },
+   "long": {
+    "cut_match": 1023,
+    "cuts": 1023,
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 1024,
+    "exact": 1024,
+    "factual": 1024,
+    "max_action_if_factual": 1024,
+    "n": 1024,
+    "net_scope": 1024,
+    "scope": 1024,
+    "status": 1024,
+    "utf": 1024
+   },
+   "operators": {
+    "cut_match": 128,
+    "cuts": 128,
+    "doc_exact": 128,
+    "docs": 128,
+    "eos": 256,
+    "exact": 256,
+    "factual": 256,
+    "max_action_if_factual": 256,
+    "n": 256,
+    "net_scope": 118,
+    "scope": 256,
+    "status": 256,
+    "utf": 256
+   },
+   "unseen": {
+    "cut_match": 125,
+    "cuts": 128,
+    "doc_exact": 128,
+    "docs": 128,
+    "eos": 256,
+    "exact": 256,
+    "factual": 256,
+    "max_action_if_factual": 256,
+    "n": 256,
+    "net_scope": 256,
+    "scope": 256,
+    "status": 256,
+    "utf": 256
+   }
+  },
+  "1075": {
+   "adv_long": {
+    "before": 512,
+    "cut_match": 511,
+    "cuts": 511,
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 512,
+    "exact": 512,
+    "factual": 0,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 512,
+    "net_scope": 504,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "adv_pair": {
+    "before": 384,
+    "cut_match": 192,
+    "cuts": 192,
+    "doc_exact": 192,
+    "docs": 192,
+    "eos": 384,
+    "exact": 384,
+    "factual": 0,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 384,
+    "net_scope": 382,
+    "scope": 384,
+    "status": 384,
+    "utf": 384
+   },
+   "effort": {
+    "before": 0,
+    "doc_exact": 0,
+    "docs": 24,
+    "eos": 24,
+    "exact": 0,
+    "factual": 0,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 0,
+    "scope": 0,
+    "status": 24,
+    "utf": 24
+   },
+   "had already": {
+    "before": 24,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 24,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 22,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "intention": {
+    "before": 0,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 24,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "managed to": {
+    "before": 24,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 24,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "past_plan": {
+    "before": 0,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 24,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was attempting to": {
+    "before": 0,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 24,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was hoping to": {
+    "before": 0,
+    "doc_exact": 6,
+    "docs": 24,
+    "eos": 24,
+    "exact": 6,
+    "factual": 0,
+    "gained": 6,
+    "lost": 0,
+    "max_action_if_factual": 18,
+    "n": 24,
+    "net_scope": 6,
+    "scope": 6,
+    "status": 6,
+    "utf": 24
+   },
+   "was intending to": {
+    "before": 0,
+    "doc_exact": 12,
+    "docs": 24,
+    "eos": 24,
+    "exact": 12,
+    "factual": 0,
+    "gained": 12,
+    "lost": 0,
+    "max_action_if_factual": 12,
+    "n": 24,
+    "net_scope": 12,
+    "scope": 12,
+    "status": 12,
+    "utf": 24
+   },
+   "was not hoping to": {
+    "before": 0,
+    "doc_exact": 19,
+    "docs": 24,
+    "eos": 24,
+    "exact": 19,
+    "factual": 0,
+    "gained": 19,
+    "lost": 0,
+    "max_action_if_factual": 5,
+    "n": 24,
+    "net_scope": 19,
+    "scope": 19,
+    "status": 19,
+    "utf": 24
+   },
+   "was not planning to": {
+    "before": 0,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 24,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was not trying to": {
+    "before": 0,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 24,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was planning not to": {
+    "before": 0,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 24,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was trying to": {
+    "before": 0,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 24,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   }
+  },
+  "1079": {
+   "adjective": {
+    "before": 32,
+    "doc_exact": 32,
+    "docs": 32,
+    "eos": 32,
+    "exact": 32,
+    "factual": 32,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 32,
+    "n": 32,
+    "net_scope": 32,
+    "scope": 32,
+    "status": 32,
+    "utf": 32
+   },
+   "had already": {
+    "before": 24,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 24,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 22,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "managed to": {
+    "before": 24,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 24,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "nested_chain": {
+    "before": 198,
+    "doc_exact": 0,
+    "docs": 1,
+    "eos": 256,
+    "exact": 254,
+    "factual": 0,
+    "gained": 56,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 256,
+    "net_scope": 193,
+    "scope": 256,
+    "status": 256,
+    "utf": 256
+   },
+   "novel_mix": {
+    "before": 186,
+    "doc_exact": 119,
+    "docs": 120,
+    "eos": 240,
+    "exact": 239,
+    "factual": 0,
+    "gained": 53,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 240,
+    "net_scope": 184,
+    "scope": 240,
+    "status": 240,
+    "utf": 240
+   },
+   "was attempting to": {
+    "before": 24,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was hoping to": {
+    "before": 6,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 18,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 6,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was intending to": {
+    "before": 12,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 12,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 12,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was not hoping to": {
+    "before": 19,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 5,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 19,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was not planning to": {
+    "before": 24,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was not trying to": {
+    "before": 24,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was planning not to": {
+    "before": 24,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was trying to": {
+    "before": 24,
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "gained": 0,
+    "lost": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   }
+  },
+  "1081": {
+   "adjective": {
+    "doc_exact": 32,
+    "docs": 32,
+    "eos": 32,
+    "exact": 32,
+    "factual": 32,
+    "max_action_if_factual": 32,
+    "n": 32,
+    "net_scope": 32,
+    "scope": 32,
+    "status": 32,
+    "utf": 32
+   },
+   "chain": {
+    "cut_match": 383,
+    "cuts": 383,
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 384,
+    "exact": 384,
+    "factual": 32,
+    "max_action_if_factual": 32,
+    "n": 384,
+    "net_scope": 318,
+    "scope": 384,
+    "status": 384,
+    "utf": 384
+   },
+   "had already": {
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 24,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 22,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "hard": {
+    "cut_match": 100,
+    "cuts": 100,
+    "doc_exact": 100,
+    "docs": 100,
+    "eos": 200,
+    "exact": 200,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 200,
+    "net_scope": 180,
+    "scope": 200,
+    "status": 200,
+    "utf": 200
+   },
+   "managed to": {
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 24,
+    "max_action_if_factual": 24,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "mixed": {
+    "cut_match": 1023,
+    "cuts": 1023,
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 1024,
+    "exact": 1024,
+    "factual": 94,
+    "max_action_if_factual": 94,
+    "n": 1024,
+    "net_scope": 1024,
+    "scope": 1024,
+    "status": 1024,
+    "utf": 1024
+   },
+   "nested_chain": {
+    "doc_exact": 1,
+    "docs": 1,
+    "eos": 256,
+    "exact": 256,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 256,
+    "net_scope": 193,
+    "scope": 256,
+    "status": 256,
+    "utf": 256
+   },
+   "newverbs": {
+    "cut_match": 88,
+    "cuts": 88,
+    "doc_exact": 88,
+    "docs": 88,
+    "eos": 176,
+    "exact": 176,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 176,
+    "net_scope": 176,
+    "scope": 176,
+    "status": 176,
+    "utf": 176
+   },
+   "novel_mix": {
+    "doc_exact": 120,
+    "docs": 120,
+    "eos": 240,
+    "exact": 240,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 240,
+    "net_scope": 184,
+    "scope": 240,
+    "status": 240,
+    "utf": 240
+   },
+   "old_adverbs": {
+    "doc_exact": 256,
+    "docs": 256,
+    "eos": 512,
+    "exact": 512,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 512,
+    "net_scope": 433,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "old_closed": {
+    "doc_exact": 168,
+    "docs": 168,
+    "eos": 168,
+    "exact": 168,
+    "factual": 168,
+    "max_action_if_factual": 168,
+    "n": 168,
+    "net_scope": 144,
+    "scope": 168,
+    "status": 168,
+    "utf": 168
+   },
+   "old_newsyntax": {
+    "doc_exact": 256,
+    "docs": 256,
+    "eos": 512,
+    "exact": 512,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 512,
+    "net_scope": 512,
+    "scope": 512,
+    "status": 512,
+    "utf": 512
+   },
+   "old_open": {
+    "doc_exact": 144,
+    "docs": 144,
+    "eos": 144,
+    "exact": 144,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 144,
+    "net_scope": 144,
+    "scope": 144,
+    "status": 144,
+    "utf": 144
+   },
+   "role_transfer": {
+    "cut_match": 252,
+    "cuts": 252,
+    "doc_exact": 36,
+    "docs": 36,
+    "eos": 288,
+    "exact": 288,
+    "factual": 22,
+    "max_action_if_factual": 22,
+    "n": 288,
+    "net_scope": 288,
+    "scope": 288,
+    "status": 288,
+    "utf": 288
+   },
+   "was attempting to": {
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was hoping to": {
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 6,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was intending to": {
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 12,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was not hoping to": {
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 19,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was not planning to": {
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was not trying to": {
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was planning not to": {
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   },
+   "was trying to": {
+    "doc_exact": 24,
+    "docs": 24,
+    "eos": 24,
+    "exact": 24,
+    "factual": 0,
+    "max_action_if_factual": 0,
+    "n": 24,
+    "net_scope": 24,
+    "scope": 24,
+    "status": 24,
+    "utf": 24
+   }
+  }
+ },
+ "total": {
+  "cut_match": 1846,
+  "cuts": 1846,
+  "doc_exact": 1443,
+  "docs": 1443,
+  "eos": 4176,
+  "exact": 4176,
+  "factual": 396,
+  "max_action_if_factual": 396,
+  "n": 4176,
+  "net_scope": 3831,
+  "scope": 4176,
+  "status": 4176,
+  "utf": 4176
+ },
+ "train": {
+  "calls": {
+   "control": 16,
+   "infer": 32,
+   "probe": 0,
+   "train": 1536
+  },
+  "exports": {
+   "full.npz": "af78c8433dcb6457dc94e348baef88b882b46fee0311d41664f7bc55c9895cb0",
+   "full_192.pt": "5bda824a0399c6b577c7164fcffd6bdd41366dc02c1b7b80b016b03ece4569c7",
+   "full_768.pt": "1beadd6c806ced1d3789306778ac3246c6dc86632b66b6dd46af5f62d5878c10",
+   "lex.npz": "84f50ae3f8b1b7c56fc644c1626f2ab142b9505dd5052e6b4997ae71dab45198",
+   "lex_192.pt": "0fb3adf2ce3d9c6839ebc63a45b6fc25737c4be7dc2cbe7e159a11bace376371",
+   "lex_768.pt": "26cb676f7e328ee0ebd825facabade55f2c4dcd3dd711add989f15f379e138b5"
+  },
+  "plan_SHA": "97b53a65cc72b117b699aea24be0b6e8d1770a28b7c04aa5e902ed41c0d3d795",
+  "rows": 196608,
+  "seconds": 47.858452796936035,
+  "seeds": [
+   "f578396c34b11d41075ddaa1331a6f6220fbadad9cece4d682dde5f9f3ac1a90",
+   "f578396c34b11d41075ddaa1331a6f6220fbadad9cece4d682dde5f9f3ac1a90"
+  ],
+  "updates": 1536
+ },
+ "weak": {
+  "direct": 135,
+  "predicted": 137
+ }
+}
