@@ -1,0 +1,107 @@
+{
+ "usage": {
+  "train": {
+   "p": {
+    "active": 1024,
+    "positions": 177184,
+    "populated": 138603,
+    "mean": 18.77411052916742,
+    "maximum": 24,
+    "effective": 333.9911424527666
+   },
+   "c": {
+    "active": 1024,
+    "positions": 177184,
+    "populated": 175664,
+    "mean": 23.794112335199568,
+    "maximum": 24,
+    "effective": 605.7390369340117
+   }
+  },
+  "dev": {
+   "p": {
+    "active": 1023,
+    "positions": 25147,
+    "populated": 19247,
+    "mean": 18.369109635344177,
+    "maximum": 24,
+    "effective": 340.5363143705508
+   },
+   "c": {
+    "active": 1024,
+    "positions": 25147,
+    "populated": 24656,
+    "mean": 23.53139539507695,
+    "maximum": 24,
+    "effective": 611.0616051855206
+   }
+  },
+  "held": {
+   "p": {
+    "active": 1023,
+    "positions": 21879,
+    "populated": 17118,
+    "mean": 18.777457836281364,
+    "maximum": 24,
+    "effective": 331.321060869104
+   },
+   "c": {
+    "active": 1024,
+    "positions": 21879,
+    "populated": 21714,
+    "mean": 23.81900452488688,
+    "maximum": 24,
+    "effective": 609.5865329655301
+   }
+  }
+ },
+ "order": {
+  "aux": 293,
+  "inverted": 36,
+  "inverted_right": 0,
+  "count": 697,
+  "types": 135,
+  "conflicting": 22,
+  "upper": 604,
+  "unavoidable": 93,
+  "realized": 578
+ },
+ "aux_only": [
+  [
+   [
+    0,
+    3,
+    1,
+    2
+   ],
+   40
+  ],
+  [
+   [
+    2,
+    3,
+    0,
+    1
+   ],
+   10
+  ],
+  [
+   [
+    3,
+    0,
+    1,
+    2
+   ],
+   5
+  ],
+  [
+   [
+    2,
+    0,
+    3,
+    1
+   ],
+   4
+  ]
+ ]
+}
