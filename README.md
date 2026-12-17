@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [Where an event happens and how long before or after](docs/2026-12-17/semantic-binding.md) | [Study package](studies/semantic-binding/README.md)
+
 **17 December 2026** | [English event modifiers, role interventions and sense transfer](docs/2026-12-17/event-context.md) | [Study package](studies/event-context/README.md)
 
 **17 December 2026** | [How prior coverage affects English word selection across contexts](docs/2026-12-17/output-transfer.md) | [Study package](studies/output-transfer/README.md)

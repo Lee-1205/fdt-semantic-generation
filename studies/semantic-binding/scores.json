@@ -1,0 +1,883 @@
+{
+ "web": {
+  "dev": {
+   "old": {
+    "n": 665,
+    "location": 72,
+    "role": 67,
+    "pass_all": 315,
+    "core_ok": 334,
+    "false_add": 5,
+    "pass_ext": 46,
+    "existing_host": 67,
+    "gains": 0,
+    "losses": 0
+   },
+   "syntax_real_gate": {
+    "n": 665,
+    "location": 79,
+    "role": 71,
+    "pass_all": 316,
+    "core_ok": 334,
+    "false_add": 5,
+    "pass_ext": 47,
+    "existing_host": 67,
+    "gains": 1,
+    "losses": 0
+   },
+   "local_real_gate": {
+    "n": 665,
+    "location": 81,
+    "role": 72,
+    "pass_all": 317,
+    "core_ok": 334,
+    "false_add": 5,
+    "pass_ext": 48,
+    "existing_host": 67,
+    "gains": 2,
+    "losses": 0
+   },
+   "context_real_gate": {
+    "n": 665,
+    "location": 81,
+    "role": 72,
+    "pass_all": 317,
+    "core_ok": 334,
+    "false_add": 5,
+    "pass_ext": 48,
+    "existing_host": 67,
+    "gains": 2,
+    "losses": 0
+   },
+   "context_zero_gate": {
+    "n": 665,
+    "location": 81,
+    "role": 72,
+    "pass_all": 317,
+    "core_ok": 334,
+    "false_add": 5,
+    "pass_ext": 48,
+    "existing_host": 67,
+    "gains": 2,
+    "losses": 0
+   },
+   "context_shuffle_gate": {
+    "n": 665,
+    "location": 80,
+    "role": 71,
+    "pass_all": 317,
+    "core_ok": 334,
+    "false_add": 5,
+    "pass_ext": 48,
+    "existing_host": 67,
+    "gains": 2,
+    "losses": 0
+   },
+   "cyclic_context_real_gate": {
+    "n": 665,
+    "location": 75,
+    "role": 67,
+    "pass_all": 314,
+    "core_ok": 334,
+    "false_add": 6,
+    "pass_ext": 46,
+    "existing_host": 67,
+    "gains": 0,
+    "losses": 1
+   },
+   "raw": {
+    "n": 665,
+    "location": 72,
+    "role": 67,
+    "pass_all": 311,
+    "core_ok": 334,
+    "false_add": 10,
+    "pass_ext": 46,
+    "existing_host": 67,
+    "gains": 0,
+    "losses": 4
+   },
+   "post": {
+    "n": 665,
+    "location": 72,
+    "role": 67,
+    "pass_all": 315,
+    "core_ok": 334,
+    "false_add": 5,
+    "pass_ext": 46,
+    "existing_host": 67,
+    "gains": 0,
+    "losses": 0
+   },
+   "accept": {
+    "n": 665,
+    "location": 72,
+    "role": 67,
+    "pass_all": 313,
+    "core_ok": 334,
+    "false_add": 7,
+    "pass_ext": 46,
+    "existing_host": 67,
+    "gains": 0,
+    "losses": 2
+   },
+   "rich": {
+    "n": 665,
+    "location": 81,
+    "role": 72,
+    "pass_all": 316,
+    "core_ok": 334,
+    "false_add": 5,
+    "pass_ext": 47,
+    "existing_host": 67
+   },
+   "front": {
+    "raw": 5,
+    "raw_governor": 2,
+    "raw_strict_event_and_phrase": 2,
+    "linked": 2,
+    "linked_governor": 2,
+    "linked_strict_event_and_phrase": 2,
+    "eligible": 3
+   }
+  },
+  "transfer": {
+   "old": {
+    "n": 530,
+    "existing_host": 57,
+    "location": 66,
+    "role": 57,
+    "pass_all": 237,
+    "core_ok": 256,
+    "false_add": 4,
+    "pass_ext": 32,
+    "gains": 0,
+    "losses": 0
+   },
+   "syntax_real_gate": {
+    "n": 530,
+    "existing_host": 57,
+    "location": 68,
+    "role": 58,
+    "pass_all": 236,
+    "core_ok": 256,
+    "false_add": 5,
+    "pass_ext": 32,
+    "gains": 0,
+    "losses": 1
+   },
+   "local_real_gate": {
+    "n": 530,
+    "existing_host": 57,
+    "location": 68,
+    "role": 58,
+    "pass_all": 236,
+    "core_ok": 256,
+    "false_add": 5,
+    "pass_ext": 32,
+    "gains": 0,
+    "losses": 1
+   },
+   "context_real_gate": {
+    "n": 530,
+    "existing_host": 57,
+    "location": 68,
+    "role": 58,
+    "pass_all": 236,
+    "core_ok": 256,
+    "false_add": 5,
+    "pass_ext": 32,
+    "gains": 0,
+    "losses": 1
+   },
+   "context_zero_gate": {
+    "n": 530,
+    "existing_host": 57,
+    "location": 68,
+    "role": 58,
+    "pass_all": 236,
+    "core_ok": 256,
+    "false_add": 5,
+    "pass_ext": 32,
+    "gains": 0,
+    "losses": 1
+   },
+   "context_shuffle_gate": {
+    "n": 530,
+    "existing_host": 57,
+    "location": 68,
+    "role": 58,
+    "pass_all": 236,
+    "core_ok": 256,
+    "false_add": 5,
+    "pass_ext": 32,
+    "gains": 0,
+    "losses": 1
+   },
+   "cyclic_context_real_gate": {
+    "n": 530,
+    "existing_host": 57,
+    "location": 67,
+    "role": 58,
+    "pass_all": 237,
+    "core_ok": 256,
+    "false_add": 5,
+    "pass_ext": 33,
+    "gains": 1,
+    "losses": 1
+   },
+   "raw": {
+    "n": 530,
+    "existing_host": 57,
+    "location": 66,
+    "role": 57,
+    "pass_all": 235,
+    "core_ok": 256,
+    "false_add": 9,
+    "pass_ext": 32,
+    "gains": 0,
+    "losses": 2
+   },
+   "post": {
+    "n": 530,
+    "existing_host": 57,
+    "location": 66,
+    "role": 57,
+    "pass_all": 237,
+    "core_ok": 256,
+    "false_add": 4,
+    "pass_ext": 32,
+    "gains": 0,
+    "losses": 0
+   },
+   "accept": {
+    "n": 530,
+    "existing_host": 57,
+    "location": 66,
+    "role": 57,
+    "pass_all": 237,
+    "core_ok": 256,
+    "false_add": 6,
+    "pass_ext": 32,
+    "gains": 0,
+    "losses": 0
+   },
+   "rich": {
+    "n": 530,
+    "existing_host": 55,
+    "location": 68,
+    "role": 56,
+    "pass_all": 235,
+    "core_ok": 256,
+    "false_add": 5,
+    "pass_ext": 31
+   },
+   "front": {
+    "raw": 6,
+    "raw_governor": 4,
+    "raw_strict_event_and_phrase": 2,
+    "linked": 3,
+    "linked_governor": 3,
+    "linked_strict_event_and_phrase": 1,
+    "amount_preserved": 1,
+    "entire_output": 0,
+    "eligible": 3
+   }
+  }
+ },
+ "paired": {
+  "extended": {
+   "counts": {
+    "total": 768,
+    "heads": 768,
+    "sites": 768,
+    "place": 768,
+    "role": 768,
+    "core": 768,
+    "phrase": 768,
+    "normal": 768,
+    "intervened": 768,
+    "resolved": 768
+   },
+   "extra": 0,
+   "groups": {
+    "pairs": 384,
+    "both_heads": 384,
+    "equal_core": 384,
+    "equal_pp": 384,
+    "only_role_changed_in_readout": 384,
+    "both_normal": 384,
+    "both_resolved": 384,
+    "both_resolved_same": 384
+   },
+   "subgroups": {
+    "mode2": {
+     "total": 384,
+     "heads": 384,
+     "sites": 384,
+     "place": 384,
+     "role": 384,
+     "core": 384,
+     "phrase": 384,
+     "normal": 384,
+     "intervened": 384,
+     "resolved": 384
+    },
+    "plural0": {
+     "total": 768,
+     "heads": 768,
+     "sites": 768,
+     "place": 768,
+     "role": 768,
+     "core": 768,
+     "phrase": 768,
+     "normal": 768,
+     "intervened": 768,
+     "resolved": 768
+    },
+    "neg1": {
+     "total": 384,
+     "heads": 384,
+     "sites": 384,
+     "place": 384,
+     "role": 384,
+     "core": 384,
+     "phrase": 384,
+     "normal": 384,
+     "intervened": 384,
+     "resolved": 384
+    },
+    "mode1": {
+     "total": 384,
+     "heads": 384,
+     "sites": 384,
+     "place": 384,
+     "role": 384,
+     "core": 384,
+     "phrase": 384,
+     "normal": 384,
+     "intervened": 384,
+     "resolved": 384
+    },
+    "neg0": {
+     "total": 384,
+     "heads": 384,
+     "sites": 384,
+     "place": 384,
+     "role": 384,
+     "core": 384,
+     "phrase": 384,
+     "normal": 384,
+     "intervened": 384,
+     "resolved": 384
+    }
+   }
+  },
+  "future": {
+   "counts": {
+    "total": 1280,
+    "heads": 1240,
+    "sites": 1240,
+    "place": 1032,
+    "role": 1032,
+    "core": 1240,
+    "phrase": 1032,
+    "normal": 1032,
+    "intervened": 1032,
+    "resolved": 1032
+   },
+   "extra": 0,
+   "groups": {
+    "pairs": 640,
+    "both_heads": 620,
+    "equal_core": 590,
+    "equal_pp": 620,
+    "only_role_changed_in_readout": 492,
+    "both_normal": 516,
+    "both_resolved": 516,
+    "both_resolved_same": 492
+   },
+   "subgroups": {
+    "mode1": {
+     "total": 640,
+     "heads": 620,
+     "sites": 620,
+     "place": 516,
+     "role": 516,
+     "core": 620,
+     "phrase": 516,
+     "normal": 516,
+     "intervened": 516,
+     "resolved": 516
+    },
+    "plural0": {
+     "total": 640,
+     "heads": 620,
+     "sites": 620,
+     "place": 516,
+     "role": 516,
+     "core": 620,
+     "phrase": 516,
+     "normal": 516,
+     "intervened": 516,
+     "resolved": 516
+    },
+    "neg1": {
+     "total": 640,
+     "heads": 640,
+     "sites": 640,
+     "place": 536,
+     "role": 536,
+     "core": 640,
+     "phrase": 536,
+     "normal": 536,
+     "intervened": 536,
+     "resolved": 536
+    },
+    "plural1": {
+     "total": 640,
+     "heads": 620,
+     "sites": 620,
+     "place": 516,
+     "role": 516,
+     "core": 620,
+     "phrase": 516,
+     "normal": 516,
+     "intervened": 516,
+     "resolved": 516
+    },
+    "neg0": {
+     "total": 640,
+     "heads": 600,
+     "sites": 600,
+     "place": 496,
+     "role": 496,
+     "core": 600,
+     "phrase": 496,
+     "normal": 496,
+     "intervened": 496,
+     "resolved": 496
+    },
+    "mode2": {
+     "total": 640,
+     "heads": 620,
+     "sites": 620,
+     "place": 516,
+     "role": 516,
+     "core": 620,
+     "phrase": 516,
+     "normal": 516,
+     "intervened": 516,
+     "resolved": 516
+    }
+   }
+  },
+  "repair": {
+   "counts": {
+    "total": 1280,
+    "heads": 1280,
+    "sites": 1280,
+    "place": 1280,
+    "role": 1280,
+    "core": 1280,
+    "phrase": 1280,
+    "normal": 1280,
+    "intervened": 1280,
+    "resolved": 1280
+   },
+   "extra": 0,
+   "groups": {
+    "pairs": 640,
+    "both_heads": 640,
+    "equal_core": 640,
+    "equal_pp": 640,
+    "only_role_changed_in_readout": 640,
+    "both_normal": 640,
+    "both_resolved": 640,
+    "both_resolved_same": 640
+   },
+   "subgroups": {
+    "mode1": {
+     "total": 640,
+     "heads": 640,
+     "sites": 640,
+     "place": 640,
+     "role": 640,
+     "core": 640,
+     "phrase": 640,
+     "normal": 640,
+     "intervened": 640,
+     "resolved": 640
+    },
+    "plural0": {
+     "total": 640,
+     "heads": 640,
+     "sites": 640,
+     "place": 640,
+     "role": 640,
+     "core": 640,
+     "phrase": 640,
+     "normal": 640,
+     "intervened": 640,
+     "resolved": 640
+    },
+    "neg1": {
+     "total": 640,
+     "heads": 640,
+     "sites": 640,
+     "place": 640,
+     "role": 640,
+     "core": 640,
+     "phrase": 640,
+     "normal": 640,
+     "intervened": 640,
+     "resolved": 640
+    },
+    "plural1": {
+     "total": 640,
+     "heads": 640,
+     "sites": 640,
+     "place": 640,
+     "role": 640,
+     "core": 640,
+     "phrase": 640,
+     "normal": 640,
+     "intervened": 640,
+     "resolved": 640
+    },
+    "neg0": {
+     "total": 640,
+     "heads": 640,
+     "sites": 640,
+     "place": 640,
+     "role": 640,
+     "core": 640,
+     "phrase": 640,
+     "normal": 640,
+     "intervened": 640,
+     "resolved": 640
+    },
+    "mode2": {
+     "total": 640,
+     "heads": 640,
+     "sites": 640,
+     "place": 640,
+     "role": 640,
+     "core": 640,
+     "phrase": 640,
+     "normal": 640,
+     "intervened": 640,
+     "resolved": 640
+    }
+   }
+  },
+  "novel": {
+   "counts": {
+    "total": 1536,
+    "heads": 1536,
+    "sites": 1536,
+    "place": 1536,
+    "role": 1536,
+    "core": 1536,
+    "phrase": 1536,
+    "normal": 1536,
+    "intervened": 1536,
+    "resolved": 1536
+   },
+   "extra": 0,
+   "groups": {
+    "pairs": 768,
+    "both_heads": 768,
+    "equal_core": 768,
+    "equal_pp": 768,
+    "only_role_changed_in_readout": 768,
+    "both_normal": 768,
+    "both_resolved": 768,
+    "both_resolved_same": 768
+   },
+   "subgroups": {
+    "mode1": {
+     "total": 768,
+     "heads": 768,
+     "sites": 768,
+     "place": 768,
+     "role": 768,
+     "core": 768,
+     "phrase": 768,
+     "normal": 768,
+     "intervened": 768,
+     "resolved": 768
+    },
+    "plural0": {
+     "total": 768,
+     "heads": 768,
+     "sites": 768,
+     "place": 768,
+     "role": 768,
+     "core": 768,
+     "phrase": 768,
+     "normal": 768,
+     "intervened": 768,
+     "resolved": 768
+    },
+    "neg1": {
+     "total": 768,
+     "heads": 768,
+     "sites": 768,
+     "place": 768,
+     "role": 768,
+     "core": 768,
+     "phrase": 768,
+     "normal": 768,
+     "intervened": 768,
+     "resolved": 768
+    },
+    "mode2": {
+     "total": 768,
+     "heads": 768,
+     "sites": 768,
+     "place": 768,
+     "role": 768,
+     "core": 768,
+     "phrase": 768,
+     "normal": 768,
+     "intervened": 768,
+     "resolved": 768
+    },
+    "plural1": {
+     "total": 768,
+     "heads": 768,
+     "sites": 768,
+     "place": 768,
+     "role": 768,
+     "core": 768,
+     "phrase": 768,
+     "normal": 768,
+     "intervened": 768,
+     "resolved": 768
+    },
+    "neg0": {
+     "total": 768,
+     "heads": 768,
+     "sites": 768,
+     "place": 768,
+     "role": 768,
+     "core": 768,
+     "phrase": 768,
+     "normal": 768,
+     "intervened": 768,
+     "resolved": 768
+    }
+   }
+  }
+ },
+ "temporal": {
+  "1304_time": {
+   "n": 512,
+   "heads": 510,
+   "full": 1,
+   "core": 278,
+   "kept": 13,
+   "duplicated": 232,
+   "phrase": 510,
+   "amount": 13,
+   "changed": 444,
+   "cycle_ok": 0,
+   "sets": 128,
+   "all_four": 0,
+   "outputs": 512
+  },
+  "1306_time": {
+   "n": 512,
+   "heads": 512,
+   "full": 512,
+   "core": 512,
+   "kept": 512,
+   "duplicated": 0,
+   "phrase": 512,
+   "amount": 512,
+   "changed": 446,
+   "cycle_ok": 446,
+   "sets": 128,
+   "all_four": 128,
+   "outputs": 512
+  },
+  "1309_time": {
+   "n": 512,
+   "heads": 512,
+   "full": 449,
+   "core": 512,
+   "kept": 449,
+   "duplicated": 0,
+   "phrase": 512,
+   "amount": 449,
+   "changed": 449,
+   "cycle_ok": 347,
+   "sets": 128,
+   "all_four": 102,
+   "outputs": 512
+  },
+  "1312_time": {
+   "n": 512,
+   "heads": 512,
+   "full": 511,
+   "core": 512,
+   "kept": 511,
+   "duplicated": 0,
+   "phrase": 512,
+   "amount": 511,
+   "changed": 449,
+   "cycle_ok": 447,
+   "sets": 128,
+   "all_four": 127,
+   "outputs": 512
+  },
+  "1312_ahead": {
+   "n": 512,
+   "heads": 512,
+   "full": 507,
+   "core": 509,
+   "kept": 507,
+   "duplicated": 3,
+   "phrase": 512,
+   "amount": 507,
+   "changed": 432,
+   "cycle_ok": 422,
+   "sets": 128,
+   "all_four": 126,
+   "outputs": 512
+  },
+  "1314_time": {
+   "n": 512,
+   "heads": 512,
+   "full": 512,
+   "core": 512,
+   "kept": 512,
+   "duplicated": 0,
+   "phrase": 512,
+   "amount": 512,
+   "changed": 449,
+   "cycle_ok": 449,
+   "sets": 128,
+   "all_four": 128,
+   "outputs": 512
+  },
+  "1314_ahead": {
+   "n": 512,
+   "heads": 512,
+   "full": 512,
+   "core": 512,
+   "kept": 512,
+   "duplicated": 0,
+   "phrase": 512,
+   "amount": 512,
+   "changed": 432,
+   "cycle_ok": 432,
+   "sets": 128,
+   "all_four": 128,
+   "outputs": 512
+  }
+ },
+ "boundary": {
+  "yes": 128,
+  "yes_head": 128,
+  "yes_core": 128,
+  "yes_plain": 128,
+  "yes_plain_attached": 128,
+  "yes_before": 128,
+  "yes_before_attached": 128,
+  "no": 128,
+  "no_head": 128,
+  "no_core": 128,
+  "no_plain": 128,
+  "no_plain_attached": 0,
+  "no_before": 0,
+  "no_before_attached": 128,
+  "pair_n": 128,
+  "events": 256,
+  "pairs_before": 0,
+  "pairs_after": 128
+ },
+ "fit": {
+  "candidates": 1736,
+  "docs": 344,
+  "arms": {
+   "syntax": {
+    "n": 1736,
+    "hit": 1596,
+    "recall_pos": 1187,
+    "false_pos": 89,
+    "accepted_weak": 1163,
+    "accepted_good": 1097
+   },
+   "local": {
+    "n": 1736,
+    "hit": 1606,
+    "recall_pos": 1196,
+    "false_pos": 88,
+    "accepted_weak": 1110,
+    "accepted_good": 1061
+   },
+   "context": {
+    "n": 1736,
+    "hit": 1609,
+    "recall_pos": 1198,
+    "false_pos": 87,
+    "accepted_weak": 1115,
+    "accepted_good": 1067
+   },
+   "orient": {
+    "n": 1238,
+    "hit": 980,
+    "recall_pos": 498,
+    "false_pos": 129,
+    "accepted_weak": 360,
+    "accepted_good": 316
+   },
+   "rich": {
+    "n": 1238,
+    "hit": 981,
+    "recall_pos": 502,
+    "false_pos": 132,
+    "accepted_weak": 357,
+    "accepted_good": 313
+   }
+  }
+ },
+ "syntax": {
+  "training_positions": 177184,
+  "sentences": 10281,
+  "counts": {
+   "initial": {
+    "phrase core": 590
+   },
+   "break": {
+    "other": 358,
+    "comma": 232
+   },
+   "plural": {
+    "are": 7,
+    "se": 1
+   },
+   "relative": {
+    "who": 16
+   },
+   "order": {
+    "core relative cop phrase": 16
+   },
+   "complement": {
+    "with_case": 3,
+    "other": 13
+   },
+   "singular": {
+    "is": 8
+   }
+  }
+ },
+ "baseline": {
+  "total": 768,
+  "heads": 723,
+  "core": 723,
+  "candidates": 0
+ }
+}
