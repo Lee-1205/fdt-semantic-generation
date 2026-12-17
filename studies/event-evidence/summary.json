@@ -1,0 +1,155 @@
+{
+ "missing": 131,
+ "both_arcs": 94,
+ "paired_drop": 576,
+ "median": -4.090425491333008,
+ "train_neg_inv": 11,
+ "train_total": 4676,
+ "fit_agreement": 4450,
+ "contrast_agreement": 2533,
+ "frequency": {
+  "wait": [
+   4,
+   63
+  ],
+  "prefer": [
+   6,
+   10
+  ],
+  "rest": [
+   0,
+   5
+  ],
+  "return": [
+   10,
+   50
+  ],
+  "leave": [
+   78,
+   118
+  ]
+ },
+ "valency": {
+  "cross": {
+   "removed": 0,
+   "marked": 24,
+   "weak": 0,
+   "n": 1170
+  },
+  "fresh": {
+   "removed": 0,
+   "marked": 0,
+   "weak": 0,
+   "n": 1117
+  },
+  "dev": {
+   "removed": 0,
+   "marked": 0,
+   "weak": 23,
+   "n": 659
+  },
+  "transfer": {
+   "removed": 0,
+   "marked": 0,
+   "weak": 20,
+   "n": 545
+  },
+  "new": {
+   "removed": 0,
+   "marked": 0,
+   "weak": 0,
+   "n": 1120
+  },
+  "names": {
+   "removed": 0,
+   "marked": 0,
+   "weak": 0,
+   "n": 1152
+  },
+  "challenge": {
+   "removed": 26,
+   "marked": 26,
+   "weak": 98,
+   "n": 2012
+  },
+  "temporal": {
+   "removed": 83,
+   "marked": 586,
+   "weak": 83,
+   "n": 586
+  }
+ },
+ "shared": {
+  "shape": [
+   1024,
+   192
+  ],
+  "address": [
+   79,
+   137,
+   176
+  ],
+  "strength": [
+   0.32944390177726746,
+   0.259521484375,
+   0.25418680906295776
+  ],
+  "lexical": [
+   79,
+   552,
+   987,
+   688,
+   419,
+   817
+  ]
+ },
+ "actual": {
+  "row": 25,
+  "roles": [
+   2,
+   3,
+   4
+  ],
+  "out": "when can gregory greet adam",
+  "counter": "when can adam greet gregory"
+ },
+ "equal_history": 18,
+ "after": {
+  "train_rows": 3890,
+  "train_events": 2876,
+  "train_tokens": 26057,
+  "eval_rows": 2386,
+  "unique": 2314,
+  "eval_tokens": 19215,
+  "max_tokens": 720,
+  "eval_events": 1986,
+  "families": {
+   "novel0": 144,
+   "adverb0": 144,
+   "preposition0": 108,
+   "intransitive0": 108,
+   "copula0": 108,
+   "reverse0": 144,
+   "quantity0": 144,
+   "time0": 144,
+   "novel1": 144,
+   "adverb1": 144,
+   "preposition1": 108,
+   "intransitive1": 108,
+   "copula1": 108,
+   "reverse1": 144,
+   "quantity1": 144,
+   "time1": 144,
+   "fragment0": 24,
+   "homograph0": 108,
+   "isolated": 90,
+   "chain": 4,
+   "history0": 18,
+   "repeat0": 18,
+   "history1": 18,
+   "repeat1": 18
+  },
+  "controls": 780,
+  "frozen": true
+ }
+}
