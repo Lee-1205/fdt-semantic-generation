@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [Context training, fuzzy collisions and English readout](docs/2026-12-17/context-transfer.md) | [Study package](studies/context-transfer/README.md)
+
 **17 December 2026** | [Data scale, rare meanings and context controls](docs/2026-12-17/sense-exposure.md) | [Study package](studies/sense-exposure/README.md)
 
 **17 December 2026** | [Word senses in context, clause boundaries and matched controls](docs/2026-12-17/sense-branches.md) | [Study package](studies/sense-branches/README.md)
