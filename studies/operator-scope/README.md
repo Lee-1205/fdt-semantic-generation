@@ -1,0 +1,7 @@
+# Three views of the shared anchor table
+
+[Architecture and results in Korean](../../docs/2026-12-17/operator-scope.md) | [Previous study](../event-evidence/README.md)
+
+Run `python verify.py` to check hashes and counts, including scope intervention and argument exchange. The trace uses two authored examples. Only the aggregate evaluation and the authored trace are shared. The underlying corpora, per-example logs, model weights and operating system records stay local. The research scripts use prior modules and local assets. Do not rerun the sealed experiments in place.
+
+V1216 checks new stimuli against the byte-identical output of V1215, which stopped after saving due to a clock variable collision. The earlier worker is omitted. V1217–1221 compare a frozen baseline to a local grammar intervention. Scope is a hand-specified relative order feature. V1222 fits a linear map on 5,221 roots. V1223–1224 inspect number agreement and compare lexical outputs, and V1225 checks equal candidate counts and a direct-coordinate control. V1226–1227 compare proposed verb roots by regenerating the observed inflection inside the encoder. V1228–1229 verify results including actual address selections. The neural role weights remain fixed. The synthetic material is development data. Web scores require correctly bound arguments, supported modifiers, order and English output on selected transitive events. Repeated short clauses test segmentation. Sense disambiguation and long-range dependence remain open.

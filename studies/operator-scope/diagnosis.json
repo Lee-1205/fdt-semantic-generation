@@ -1,0 +1,194 @@
+{
+ "pair": {
+  "old_scope": {
+   "pairs": 288,
+   "both_detected": 286,
+   "same_raw": 0,
+   "same_unordered_without_edges": 282,
+   "same_out": 282
+  },
+  "old_state": {
+   "pairs": 72,
+   "both_detected": 72,
+   "same_raw": 0,
+   "same_unordered_without_edges": 72,
+   "same_out": 72
+  },
+  "old_focus": {
+   "pairs": 144,
+   "both_detected": 104,
+   "same_raw": 0,
+   "same_unordered_without_edges": 0,
+   "same_out": 0
+  },
+  "old_actors": {
+   "pairs": 72,
+   "both_detected": 32,
+   "same_raw": 0,
+   "same_unordered_without_edges": 0,
+   "same_out": 0
+  },
+  "old_amount": {
+   "pairs": 72,
+   "both_detected": 72,
+   "same_raw": 0,
+   "same_unordered_without_edges": 0,
+   "same_out": 0
+  },
+  "old_history": {
+   "pairs": 16,
+   "both_detected": 16,
+   "same_raw": 0,
+   "same_unordered_without_edges": 16,
+   "same_out": 16
+  },
+  "old_repeat": {
+   "pairs": 16,
+   "both_detected": 16,
+   "same_raw": 16,
+   "same_unordered_without_edges": 16,
+   "same_out": 16
+  },
+  "current_scope": {
+   "pairs": 288,
+   "both_detected": 286,
+   "same_raw": 0,
+   "same_unordered_without_edges": 285,
+   "same_out": 0,
+   "same_unordered_with_edges": 0,
+   "cross_output": 285,
+   "cross_exact": 285
+  },
+  "current_state": {
+   "pairs": 72,
+   "both_detected": 72,
+   "same_raw": 0,
+   "same_unordered_without_edges": 72,
+   "same_out": 0,
+   "same_unordered_with_edges": 0,
+   "cross_output": 72,
+   "cross_exact": 72
+  },
+  "current_focus": {
+   "pairs": 144,
+   "both_detected": 134,
+   "same_raw": 0,
+   "same_unordered_without_edges": 0,
+   "same_out": 0,
+   "same_unordered_with_edges": 0
+  },
+  "current_actors": {
+   "pairs": 72,
+   "both_detected": 71,
+   "same_raw": 0,
+   "same_unordered_without_edges": 0,
+   "same_out": 0,
+   "same_unordered_with_edges": 0
+  },
+  "current_amount": {
+   "pairs": 72,
+   "both_detected": 72,
+   "same_raw": 0,
+   "same_unordered_without_edges": 0,
+   "same_out": 0,
+   "same_unordered_with_edges": 0
+  },
+  "current_history": {
+   "pairs": 16,
+   "both_detected": 16,
+   "same_raw": 0,
+   "same_unordered_without_edges": 16,
+   "same_out": 0,
+   "same_unordered_with_edges": 0
+  },
+  "current_repeat": {
+   "pairs": 16,
+   "both_detected": 16,
+   "same_raw": 16,
+   "same_unordered_without_edges": 16,
+   "same_out": 16,
+   "same_unordered_with_edges": 16
+  }
+ },
+ "permutation": {
+  "cross": {
+   "permuted_rows": 0
+  },
+  "fresh": {
+   "permuted_rows": 0
+  },
+  "dev": {
+   "permuted_rows": 0
+  },
+  "transfer": {
+   "permuted_rows": 2,
+   "relation_delta": 0,
+   "exchange_delta": 0
+  },
+  "new": {
+   "permuted_rows": 0
+  },
+  "names": {
+   "permuted_rows": 0
+  },
+  "challenge": {
+   "permuted_rows": 480,
+   "relation_delta": 0,
+   "exchange_delta": 0
+  },
+  "temporal": {
+   "permuted_rows": 0
+  },
+  "scope": {
+   "permuted_rows": 1826,
+   "relation_delta": 0,
+   "exchange_delta": 0
+  }
+ },
+ "grammar": {
+  "cross": {
+   "changed": 4,
+   "calls": 19
+  },
+  "fresh": {
+   "changed": 8,
+   "calls": 18
+  },
+  "dev": {
+   "changed": 0,
+   "calls": 34
+  },
+  "transfer": {
+   "changed": 0,
+   "calls": 26
+  },
+  "new": {
+   "changed": 0,
+   "calls": 18
+  },
+  "names": {
+   "changed": 0,
+   "calls": 18
+  },
+  "challenge": {
+   "changed": 144,
+   "calls": 44
+  },
+  "temporal": {
+   "changed": 0,
+   "calls": 27
+  },
+  "scope": {
+   "changed": 174,
+   "calls": 28
+  }
+ },
+ "data": {
+  "rows": 1363,
+  "unique": 1299,
+  "atomic_unique": 1296,
+  "events": 1744,
+  "tokens": 13411,
+  "longest": 940
+ }
+}

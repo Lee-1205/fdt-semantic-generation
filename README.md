@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [Follow a word through three anchor selections and intervene on negation order](docs/2026-12-17/operator-scope.md) | [Study package](studies/operator-scope/README.md)
+
 **17 December 2026** | [How shared anchors and grammatical relations shape English output](docs/2026-12-17/event-evidence.md) | [Study package](studies/event-evidence/README.md)
 
 **17 December 2026** | [Shared anchors, negation and name sensitivity in English questions](docs/2026-12-17/question-scope.md) | [Study package](studies/question-scope/README.md)

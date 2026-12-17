@@ -1,0 +1,238 @@
+{
+ "pin_previous": "eefe9ac3b54824c8deab87ca4ee25d5f642f42091452f1614ecc0f37c4b8ee04",
+ "code": "e9f9f7ab092e2c71da1c1fed28640c32b01d1efcbb87c82bbfcf3842a49bc984",
+ "pins": {
+  "1096/model.npz": "d1febf974b658b25b3092c1e06b3f62772a7adafb9e5139b4c7a38deefcd9e94",
+  "1096/roots.json": "ee33e8988582ea7399bf54e7073b9b492fe5837fd6191d61ad001abb79eb191d",
+  "1165/codes.npz": "96b72a775dc600470eb28f58089f04a5921da6ce3924cb844fa551a596d90e2e",
+  "1216/source.json": "6d332346b54cd89478e9149a649e697d5b76c7d20fb9b5ba7dec89338e3c657d",
+  "1219/scope_trusted_packet.npz": "5e3a1cb5f840a6f4a34e1bd1c71189b3b01f99817df5d982c80e84a5de1bb1da",
+  "1219/scope_trusted_audit.npz": "c6d13d844052323a1926f3871dbe4602d65ece7102ac664a3f1f9df2d4c041fb",
+  "1218/canonical.json": "108b5554b7382978586da4e380bb27c82f499ad8319cc1a1823d6052c6d809e2",
+  "1220/scope_invert.json": "fcb817643b4a015355c9528dcfb93bbc5c27b86130976329b92581bcd7aa82e3",
+  "1224/scope_family.json": "e9a5ac8e4c846f307c702e8f62534d325077ae637b249f98dde2022e1dbea475"
+ },
+ "shape": [
+  1024,
+  192
+ ],
+ "links": 338328,
+ "trace": [
+  {
+   "source": [
+    "Dora",
+    "would",
+    "not",
+    "always",
+    "check",
+    "the",
+    "bracelet",
+    "."
+   ],
+   "role": [
+    [
+     130,
+     0.2863
+    ],
+    [
+     142,
+     0.243
+    ],
+    [
+     336,
+     0.2139
+    ],
+    [
+     630,
+     0.2029
+    ],
+    [
+     1021,
+     0.1749
+    ]
+   ],
+   "context": [
+    [
+     765,
+     0.1623
+    ],
+    [
+     465,
+     0.1552
+    ],
+    [
+     23,
+     0.1488
+    ],
+    [
+     663,
+     0.1452
+    ],
+    [
+     176,
+     0.1423
+    ]
+   ],
+   "lexical": [
+    130,
+    630,
+    573,
+    215,
+    333
+   ],
+   "union": 68,
+   "sizes": [
+    24,
+    24,
+    24
+   ],
+   "values": [
+    "dora",
+    "check",
+    "bracelet",
+    "would",
+    "not",
+    "always",
+    "the"
+   ],
+   "scope": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "kind": [
+    0,
+    1,
+    2,
+    13,
+    15,
+    15,
+    21
+   ],
+   "order": [
+    0,
+    3,
+    4,
+    5,
+    1,
+    6,
+    2
+   ],
+   "output": "dora would not always check the bracelet",
+   "inverted": "dora would always not check the bracelet",
+   "previous": "dora would not always check the bracelet"
+  },
+  {
+   "source": [
+    "Dora",
+    "would",
+    "always",
+    "not",
+    "check",
+    "the",
+    "bracelet",
+    "."
+   ],
+   "role": [
+    [
+     130,
+     0.2863
+    ],
+    [
+     142,
+     0.243
+    ],
+    [
+     336,
+     0.2139
+    ],
+    [
+     630,
+     0.2029
+    ],
+    [
+     1021,
+     0.1749
+    ]
+   ],
+   "context": [
+    [
+     765,
+     0.163
+    ],
+    [
+     465,
+     0.1584
+    ],
+    [
+     23,
+     0.15
+    ],
+    [
+     176,
+     0.1465
+    ],
+    [
+     663,
+     0.1422
+    ]
+   ],
+   "lexical": [
+    130,
+    630,
+    573,
+    215,
+    333
+   ],
+   "union": 68,
+   "sizes": [
+    24,
+    24,
+    24
+   ],
+   "values": [
+    "dora",
+    "check",
+    "bracelet",
+    "would",
+    "always",
+    "not",
+    "the"
+   ],
+   "scope": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   "kind": [
+    0,
+    1,
+    2,
+    13,
+    15,
+    15,
+    21
+   ],
+   "order": [
+    0,
+    3,
+    4,
+    5,
+    1,
+    6,
+    2
+   ],
+   "output": "dora would always not check the bracelet",
+   "inverted": "dora would not always check the bracelet",
+   "previous": "dora would not always check the bracelet"
+  }
+ ]
+}

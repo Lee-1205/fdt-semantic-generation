@@ -1,0 +1,206 @@
+{
+ "maps": {
+  "calibration": {
+   "n": 1259,
+   "old": 1207,
+   "family": 1258,
+   "gained": 51,
+   "lost": 0,
+   "shuffled": 0
+  },
+  "held": {
+   "n": 6856,
+   "old": 6564,
+   "family": 6856,
+   "gained": 292,
+   "lost": 0,
+   "shuffled": 0
+  },
+  "missing_form": {
+   "n": 685,
+   "family": 685,
+   "shuffled": 0
+  }
+ },
+ "fixed": {
+  "scores": {
+   "surface_surface": {
+    "held": 6777,
+    "calibration": 1237
+   },
+   "surface_family": {
+    "held": 6855,
+    "calibration": 1258
+   },
+   "family_surface": {
+    "held": 6752,
+    "calibration": 1226
+   },
+   "family_family": {
+    "held": 6856,
+    "calibration": 1258
+   },
+   "first_half_surface": {
+    "held": 6745,
+    "calibration": 1223
+   },
+   "first_half_family": {
+    "held": 6855,
+    "calibration": 1258
+   }
+  },
+  "candidates": 13336,
+  "held": 6856,
+  "calibration": 1259
+ },
+ "number": {
+  "cross": {
+   "changed": 0,
+   "calls": 0
+  },
+  "fresh": {
+   "changed": 0,
+   "calls": 0
+  },
+  "dev": {
+   "changed": 0,
+   "calls": 0
+  },
+  "transfer": {
+   "changed": 0,
+   "calls": 0
+  },
+  "new": {
+   "changed": 0,
+   "calls": 0
+  },
+  "names": {
+   "changed": 0,
+   "calls": 0
+  },
+  "challenge": {
+   "changed": 24,
+   "calls": 44
+  },
+  "temporal": {
+   "changed": 0,
+   "calls": 0
+  },
+  "scope": {
+   "changed": 0,
+   "calls": 0
+  }
+ },
+ "changes": {
+  "cross": {
+   "rows": 7075,
+   "weak": 2320,
+   "exceptions": 0,
+   "applied": 2320,
+   "changes": 0
+  },
+  "fresh": {
+   "rows": 6636,
+   "weak": 2246,
+   "exceptions": 0,
+   "applied": 2246,
+   "changes": 0
+  },
+  "dev": {
+   "rows": 3283,
+   "weak": 59,
+   "exceptions": 0,
+   "applied": 59,
+   "changes": 1
+  },
+  "transfer": {
+   "rows": 2725,
+   "weak": 42,
+   "exceptions": 1,
+   "applied": 42,
+   "changes": 3
+  },
+  "new": {
+   "rows": 6808,
+   "weak": 1883,
+   "exceptions": 0,
+   "applied": 1883,
+   "changes": 0
+  },
+  "names": {
+   "rows": 6912,
+   "weak": 1152,
+   "exceptions": 0,
+   "applied": 1152,
+   "changes": 0
+  },
+  "challenge": {
+   "rows": 11901,
+   "weak": 3330,
+   "exceptions": 0,
+   "applied": 3330,
+   "changes": 72
+  },
+  "temporal": {
+   "rows": 2320,
+   "weak": 192,
+   "exceptions": 0,
+   "applied": 192,
+   "changes": 0
+  },
+  "scope": {
+   "rows": 11574,
+   "weak": 3143,
+   "exceptions": 16,
+   "applied": 3143,
+   "changes": 16
+  }
+ },
+ "stems": {
+  "cross": {
+   "changed": 0,
+   "calls": 0
+  },
+  "fresh": {
+   "changed": 0,
+   "calls": 0
+  },
+  "dev": {
+   "changed": 1,
+   "calls": 34
+  },
+  "transfer": {
+   "changed": 0,
+   "calls": 0
+  },
+  "new": {
+   "changed": 0,
+   "calls": 0
+  },
+  "names": {
+   "changed": 0,
+   "calls": 0
+  },
+  "challenge": {
+   "changed": 0,
+   "calls": 0
+  },
+  "temporal": {
+   "changed": 0,
+   "calls": 0
+  },
+  "scope": {
+   "changed": 0,
+   "calls": 0
+  }
+ },
+ "revised": {
+  "dev": {
+   "rows": 3283,
+   "weak": 58,
+   "exceptions": 0,
+   "applied": 58,
+   "changes": 0
+  }
+ }
+}
