@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [Auxiliary forms, argument exchange and long clauses](docs/2026-12-17/auxiliary-scope.md) | [Study package](studies/auxiliary-scope/README.md)
+
 **17 December 2026** | [Where an event happens and how long before or after](docs/2026-12-17/semantic-binding.md) | [Study package](studies/semantic-binding/README.md)
 
 **17 December 2026** | [English event modifiers, role interventions and sense transfer](docs/2026-12-17/event-context.md) | [Study package](studies/event-context/README.md)
