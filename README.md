@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [Scope, long event chains and uncertainty in English reconstruction](docs/2026-12-17/scope-events.md) | [Study package](studies/scope-events/README.md)
+
 **17 December 2026** | [How context and polarity change the interpretation of serve](docs/2026-12-17/serve-transfer.md) | [Study package](studies/serve-transfer/README.md)
 
 **17 December 2026** | [Context training, fuzzy collisions and English readout](docs/2026-12-17/context-transfer.md) | [Study package](studies/context-transfer/README.md)

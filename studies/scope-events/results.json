@@ -1,0 +1,3049 @@
+{
+ "foldcase": {
+  "cut": {
+   "base": 256,
+   "combine": 147,
+   "day": 256,
+   "number": 256,
+   "predicate": 256,
+   "reverse": 256,
+   "scope": 256,
+   "seen": 256,
+   "shared": 256,
+   "syntax": 235,
+   "thing": 256,
+   "voice": 256
+  },
+  "middle": {
+   "base": 256,
+   "combine": 148,
+   "day": 256,
+   "number": 256,
+   "predicate": 254,
+   "reverse": 254,
+   "scope": 255,
+   "seen": 256,
+   "shared": 256,
+   "syntax": 254,
+   "thing": 256,
+   "voice": 256
+  }
+ },
+ "new": {
+  "action": 3128,
+  "actor": 3128,
+  "aligned": 3128,
+  "correct": 420,
+  "day": 3128,
+  "docs": 420,
+  "eos": 3128,
+  "events": 3128,
+  "exact": 3128,
+  "fn": 182,
+  "foldcase": 420,
+  "fp": 182,
+  "frame": 3128,
+  "generated": 3128,
+  "matched_block": 3128,
+  "negative": 1529,
+  "number": 3128,
+  "object": 3128,
+  "polarity": 3128,
+  "recipient": 3128,
+  "utf8": 3128,
+  "wrong_negative": 0,
+  "wrong_positive": 0
+ },
+ "new_shifts": {
+  "-1 , -> drums": 1,
+  "-1 . -> Pat": 1,
+  "-1 . -> jackets": 1,
+  "-1 ; -> Monday": 1,
+  "-1 ; -> Sunday": 1,
+  "1 , -> whereas": 177
+ },
+ "new_unique_answers": 3127,
+ "open": {
+  "no": 24,
+  "yes": 120
+ },
+ "pairs": {
+  "cut": {
+   "base": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "combine": {
+    "actions": 512,
+    "both": 147,
+    "cut": 256,
+    "cut_gain_loss": [
+     2,
+     3
+    ],
+    "eos": 465,
+    "events": 403,
+    "good_internal_bad_output": 6,
+    "internal": 409,
+    "internal_both": 153,
+    "modes": {
+     "0": [
+      174,
+      146
+     ],
+     "1": [
+      170,
+      128
+     ],
+     "2": [
+      168,
+      129
+     ]
+    },
+    "paired": 147,
+    "roles": [
+     512,
+     473,
+     509,
+     512,
+     512
+    ],
+    "signed": 448,
+    "utf8": 512,
+    "verb": 512
+   },
+   "day": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "edit_day": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "edit_number": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "edit_predicate": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "edit_reverse": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "edit_scope": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "edit_thing": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "no_bpe": {
+    "actions": 512,
+    "both": 0,
+    "cut": 238,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 503,
+    "events": 0,
+    "good_internal_bad_output": 496,
+    "internal": 496,
+    "internal_both": 247,
+    "modes": {
+     "0": [
+      174,
+      0
+     ],
+     "1": [
+      170,
+      0
+     ],
+     "2": [
+      168,
+      0
+     ]
+    },
+    "paired": 0,
+    "roles": [
+     512,
+     510,
+     512,
+     512,
+     512
+    ],
+    "signed": 498,
+    "utf8": 497,
+    "verb": 512
+   },
+   "no_context": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     2,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "no_memory": {
+    "actions": 512,
+    "both": 256,
+    "cut": 254,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "number": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "predicate": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     2,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "reverse": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     2,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "scope": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     1,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "seen": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "shared": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "syntax": {
+    "actions": 512,
+    "both": 171,
+    "cut": 87,
+    "cut_gain_loss": [
+     0,
+     19
+    ],
+    "eos": 511,
+    "events": 410,
+    "good_internal_bad_output": 67,
+    "internal": 477,
+    "internal_both": 236,
+    "modes": {
+     "6": [
+      128,
+      126
+     ],
+     "7": [
+      128,
+      49
+     ],
+     "8": [
+      128,
+      122
+     ],
+     "9": [
+      128,
+      113
+     ]
+    },
+    "paired": 171,
+    "roles": [
+     512,
+     508,
+     511,
+     512,
+     511
+    ],
+    "signed": 482,
+    "utf8": 512,
+    "verb": 512
+   },
+   "thing": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "voice": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "3": [
+      256,
+      256
+     ],
+     "4": [
+      256,
+      256
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   }
+  },
+  "middle": {
+   "base": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "combine": {
+    "actions": 512,
+    "both": 148,
+    "cut": 256,
+    "cut_gain_loss": [
+     2,
+     3
+    ],
+    "eos": 512,
+    "events": 403,
+    "good_internal_bad_output": 5,
+    "internal": 408,
+    "internal_both": 153,
+    "modes": {
+     "0": [
+      174,
+      148
+     ],
+     "1": [
+      170,
+      128
+     ],
+     "2": [
+      168,
+      127
+     ]
+    },
+    "paired": 148,
+    "roles": [
+     512,
+     472,
+     509,
+     512,
+     512
+    ],
+    "signed": 447,
+    "utf8": 512,
+    "verb": 512
+   },
+   "day": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "edit_day": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "edit_number": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "edit_predicate": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "edit_reverse": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "edit_scope": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "edit_thing": {
+    "both": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "paired": 256,
+    "utf8": 512
+   },
+   "no_bpe": {
+    "actions": 512,
+    "both": 0,
+    "cut": 232,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 0,
+    "good_internal_bad_output": 491,
+    "internal": 491,
+    "internal_both": 235,
+    "modes": {
+     "0": [
+      174,
+      0
+     ],
+     "1": [
+      170,
+      0
+     ],
+     "2": [
+      168,
+      0
+     ]
+    },
+    "paired": 0,
+    "roles": [
+     512,
+     492,
+     510,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 505,
+    "verb": 512
+   },
+   "no_context": {
+    "actions": 512,
+    "both": 254,
+    "cut": 256,
+    "cut_gain_loss": [
+     2,
+     0
+    ],
+    "eos": 512,
+    "events": 510,
+    "good_internal_bad_output": 0,
+    "internal": 510,
+    "internal_both": 254,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      169
+     ],
+     "2": [
+      168,
+      167
+     ]
+    },
+    "paired": 254,
+    "roles": [
+     512,
+     510,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "no_memory": {
+    "actions": 512,
+    "both": 256,
+    "cut": 255,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "number": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "predicate": {
+    "actions": 512,
+    "both": 254,
+    "cut": 256,
+    "cut_gain_loss": [
+     2,
+     0
+    ],
+    "eos": 512,
+    "events": 510,
+    "good_internal_bad_output": 0,
+    "internal": 510,
+    "internal_both": 254,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      169
+     ],
+     "2": [
+      168,
+      167
+     ]
+    },
+    "paired": 254,
+    "roles": [
+     512,
+     510,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "reverse": {
+    "actions": 512,
+    "both": 254,
+    "cut": 256,
+    "cut_gain_loss": [
+     2,
+     0
+    ],
+    "eos": 512,
+    "events": 510,
+    "good_internal_bad_output": 0,
+    "internal": 510,
+    "internal_both": 254,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      168
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 254,
+    "roles": [
+     512,
+     510,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "scope": {
+    "actions": 512,
+    "both": 255,
+    "cut": 256,
+    "cut_gain_loss": [
+     1,
+     0
+    ],
+    "eos": 512,
+    "events": 511,
+    "good_internal_bad_output": 0,
+    "internal": 511,
+    "internal_both": 255,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      169
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 255,
+    "roles": [
+     512,
+     511,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "seen": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "shared": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "syntax": {
+    "actions": 512,
+    "both": 190,
+    "cut": 15,
+    "cut_gain_loss": [
+     0,
+     19
+    ],
+    "eos": 512,
+    "events": 446,
+    "good_internal_bad_output": 64,
+    "internal": 510,
+    "internal_both": 254,
+    "modes": {
+     "6": [
+      128,
+      128
+     ],
+     "7": [
+      128,
+      64
+     ],
+     "8": [
+      128,
+      126
+     ],
+     "9": [
+      128,
+      128
+     ]
+    },
+    "paired": 190,
+    "roles": [
+     512,
+     510,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "thing": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "0": [
+      174,
+      174
+     ],
+     "1": [
+      170,
+      170
+     ],
+     "2": [
+      168,
+      168
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   },
+   "voice": {
+    "actions": 512,
+    "both": 256,
+    "cut": 256,
+    "cut_gain_loss": [
+     0,
+     0
+    ],
+    "eos": 512,
+    "events": 512,
+    "good_internal_bad_output": 0,
+    "internal": 512,
+    "internal_both": 256,
+    "modes": {
+     "3": [
+      256,
+      256
+     ],
+     "4": [
+      256,
+      256
+     ]
+    },
+    "paired": 256,
+    "roles": [
+     512,
+     512,
+     512,
+     512,
+     512
+    ],
+    "signed": 512,
+    "utf8": 512,
+    "verb": 512
+   }
+  }
+ },
+ "status_challenge": {
+  "almost": {
+   "identical": 0,
+   "near": 0,
+   "no": 24,
+   "rows": 24,
+   "same_hard": 0,
+   "single": 24
+  },
+  "attempt": {
+   "identical": 0,
+   "near": 24,
+   "rows": 24,
+   "same_hard": 24,
+   "single": 24,
+   "yes": 24
+  },
+  "attitude": {
+   "identical": 0,
+   "near": 24,
+   "rows": 24,
+   "same_hard": 24,
+   "single": 24,
+   "yes": 24
+  },
+  "even": {
+   "identical": 0,
+   "near": 0,
+   "no": 24,
+   "rows": 24,
+   "same_hard": 0,
+   "single": 24
+  },
+  "failure": {
+   "identical": 0,
+   "near": 0,
+   "no": 24,
+   "rows": 24,
+   "same_hard": 0,
+   "single": 24
+  },
+  "nearly": {
+   "identical": 0,
+   "near": 0,
+   "no": 24,
+   "rows": 24,
+   "same_hard": 0,
+   "single": 24
+  },
+  "neg_failure": {
+   "identical": 0,
+   "near": 24,
+   "rows": 24,
+   "same_hard": 24,
+   "single": 24,
+   "yes": 24
+  },
+  "neg_manner": {
+   "identical": 0,
+   "near": 0,
+   "no": 24,
+   "rows": 24,
+   "same_hard": 0,
+   "single": 24
+  },
+  "neg_promise": {
+   "identical": 0,
+   "near": 0,
+   "no": 24,
+   "rows": 24,
+   "same_hard": 0,
+   "single": 24
+  },
+  "negative": {
+   "identical": 0,
+   "near": 0,
+   "no": 24,
+   "rows": 24,
+   "same_hard": 0,
+   "single": 24
+  },
+  "past": {
+   "identical": 24,
+   "near": 24,
+   "rows": 24,
+   "same_hard": 24,
+   "single": 24,
+   "yes": 24
+  },
+  "plan": {
+   "identical": 0,
+   "near": 24,
+   "rows": 24,
+   "same_hard": 24,
+   "single": 24,
+   "yes": 24
+  },
+  "possibility": {
+   "identical": 0,
+   "near": 24,
+   "rows": 24,
+   "same_hard": 24,
+   "single": 24,
+   "yes": 24
+  },
+  "promise": {
+   "identical": 0,
+   "near": 24,
+   "rows": 24,
+   "same_hard": 24,
+   "single": 24,
+   "yes": 24
+  },
+  "want": {
+   "identical": 0,
+   "near": 24,
+   "rows": 24,
+   "same_hard": 24,
+   "single": 24,
+   "yes": 24
+  }
+ },
+ "stream": {
+  "1040": {
+   "lengths": [
+    [
+     "single",
+     128,
+     1,
+     14,
+     14,
+     66
+    ],
+    [
+     "double",
+     96,
+     2,
+     28,
+     29,
+     132
+    ],
+    [
+     "three",
+     64,
+     3,
+     39,
+     40,
+     185
+    ],
+    [
+     "six",
+     32,
+     6,
+     78,
+     78,
+     368
+    ],
+    [
+     "twenty",
+     12,
+     20,
+     240,
+     240,
+     1151
+    ],
+    [
+     "hundred",
+     2,
+     100,
+     1181,
+     1181,
+     5733
+    ],
+    [
+     "long",
+     1,
+     1024,
+     11951,
+     11951,
+     57968
+    ],
+    [
+     "chained",
+     1,
+     512,
+     6014,
+     6014,
+     29388
+    ],
+    [
+     "unseen",
+     128,
+     2,
+     25,
+     25,
+     129
+    ],
+    [
+     "operators",
+     128,
+     2,
+     28,
+     28,
+     140
+    ]
+   ],
+   "scores": {
+    "chained": {
+     "correct": 0,
+     "docs": 1,
+     "eos": 510,
+     "events": 512,
+     "fn": 2,
+     "foldcase": 0,
+     "fp": 0,
+     "generated": 510,
+     "matched_block": 508,
+     "utf8": 510
+    },
+    "double": {
+     "action": 192,
+     "actor": 192,
+     "aligned": 192,
+     "correct": 96,
+     "day": 192,
+     "docs": 96,
+     "eos": 192,
+     "events": 192,
+     "exact": 192,
+     "fn": 0,
+     "foldcase": 96,
+     "fp": 0,
+     "frame": 192,
+     "generated": 192,
+     "matched_block": 192,
+     "negative": 99,
+     "number": 192,
+     "object": 192,
+     "polarity": 192,
+     "recipient": 192,
+     "utf8": 192,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "hundred": {
+     "action": 200,
+     "actor": 200,
+     "aligned": 200,
+     "correct": 2,
+     "day": 200,
+     "docs": 2,
+     "eos": 200,
+     "events": 200,
+     "exact": 200,
+     "fn": 0,
+     "foldcase": 2,
+     "fp": 0,
+     "frame": 200,
+     "generated": 200,
+     "matched_block": 200,
+     "negative": 108,
+     "number": 200,
+     "object": 200,
+     "polarity": 200,
+     "recipient": 200,
+     "utf8": 200,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "long": {
+     "correct": 0,
+     "docs": 1,
+     "eos": 1018,
+     "events": 1024,
+     "fn": 6,
+     "foldcase": 0,
+     "fp": 0,
+     "generated": 1018,
+     "matched_block": 1012,
+     "utf8": 1018
+    },
+    "operators": {
+     "action": 256,
+     "actor": 239,
+     "aligned": 256,
+     "correct": 91,
+     "day": 256,
+     "docs": 128,
+     "eos": 240,
+     "events": 256,
+     "exact": 217,
+     "fn": 0,
+     "foldcase": 91,
+     "fp": 0,
+     "frame": 217,
+     "generated": 256,
+     "matched_block": 217,
+     "negative": 103,
+     "number": 256,
+     "object": 256,
+     "polarity": 234,
+     "recipient": 255,
+     "utf8": 256,
+     "wrong_negative": 0,
+     "wrong_positive": 22
+    },
+    "single": {
+     "action": 128,
+     "actor": 128,
+     "aligned": 128,
+     "correct": 128,
+     "day": 128,
+     "docs": 128,
+     "eos": 128,
+     "events": 128,
+     "exact": 128,
+     "fn": 0,
+     "foldcase": 128,
+     "fp": 0,
+     "frame": 128,
+     "generated": 128,
+     "matched_block": 128,
+     "negative": 73,
+     "number": 128,
+     "object": 128,
+     "polarity": 128,
+     "recipient": 128,
+     "utf8": 128,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "six": {
+     "action": 192,
+     "actor": 192,
+     "aligned": 192,
+     "correct": 32,
+     "day": 192,
+     "docs": 32,
+     "eos": 192,
+     "events": 192,
+     "exact": 192,
+     "fn": 0,
+     "foldcase": 32,
+     "fp": 0,
+     "frame": 192,
+     "generated": 192,
+     "matched_block": 192,
+     "negative": 94,
+     "number": 192,
+     "object": 192,
+     "polarity": 192,
+     "recipient": 192,
+     "utf8": 192,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "three": {
+     "action": 192,
+     "actor": 192,
+     "aligned": 192,
+     "correct": 64,
+     "day": 192,
+     "docs": 64,
+     "eos": 192,
+     "events": 192,
+     "exact": 192,
+     "fn": 0,
+     "foldcase": 64,
+     "fp": 0,
+     "frame": 192,
+     "generated": 192,
+     "matched_block": 192,
+     "negative": 91,
+     "number": 192,
+     "object": 192,
+     "polarity": 192,
+     "recipient": 192,
+     "utf8": 192,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "twenty": {
+     "action": 240,
+     "actor": 240,
+     "aligned": 240,
+     "correct": 12,
+     "day": 240,
+     "docs": 12,
+     "eos": 240,
+     "events": 240,
+     "exact": 240,
+     "fn": 0,
+     "foldcase": 12,
+     "fp": 0,
+     "frame": 240,
+     "generated": 240,
+     "matched_block": 240,
+     "negative": 127,
+     "number": 240,
+     "object": 240,
+     "polarity": 240,
+     "recipient": 240,
+     "utf8": 240,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "unseen": {
+     "action": 33,
+     "actor": 33,
+     "aligned": 34,
+     "correct": 10,
+     "day": 33,
+     "docs": 128,
+     "eos": 147,
+     "events": 256,
+     "exact": 26,
+     "fn": 119,
+     "foldcase": 15,
+     "fp": 10,
+     "frame": 31,
+     "generated": 147,
+     "matched_block": 31,
+     "negative": 18,
+     "number": 33,
+     "object": 33,
+     "polarity": 32,
+     "recipient": 32,
+     "utf8": 147,
+     "wrong_negative": 0,
+     "wrong_positive": 2
+    }
+   },
+   "shifts": {
+    ", -> Oscar": 2,
+    ", -> whereas": 7
+   }
+  },
+  "1042": {
+   "lengths": [
+    [
+     "single",
+     128,
+     1,
+     14,
+     14,
+     66
+    ],
+    [
+     "double",
+     96,
+     2,
+     28,
+     29,
+     132
+    ],
+    [
+     "three",
+     64,
+     3,
+     39,
+     40,
+     185
+    ],
+    [
+     "six",
+     32,
+     6,
+     78,
+     78,
+     368
+    ],
+    [
+     "twenty",
+     12,
+     20,
+     240,
+     240,
+     1151
+    ],
+    [
+     "hundred",
+     2,
+     100,
+     1181,
+     1181,
+     5733
+    ],
+    [
+     "long",
+     1,
+     1024,
+     11951,
+     11951,
+     57968
+    ],
+    [
+     "chained",
+     1,
+     512,
+     6014,
+     6014,
+     29388
+    ],
+    [
+     "unseen",
+     128,
+     2,
+     25,
+     25,
+     129
+    ],
+    [
+     "operators",
+     128,
+     2,
+     28,
+     28,
+     140
+    ]
+   ],
+   "scores": {
+    "chained": {
+     "action": 512,
+     "actor": 512,
+     "aligned": 512,
+     "correct": 1,
+     "day": 512,
+     "docs": 1,
+     "eos": 512,
+     "events": 512,
+     "exact": 512,
+     "fn": 0,
+     "foldcase": 1,
+     "fp": 0,
+     "frame": 512,
+     "generated": 512,
+     "matched_block": 512,
+     "negative": 261,
+     "number": 512,
+     "object": 512,
+     "polarity": 512,
+     "recipient": 512,
+     "utf8": 512,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "double": {
+     "action": 192,
+     "actor": 192,
+     "aligned": 192,
+     "correct": 96,
+     "day": 192,
+     "docs": 96,
+     "eos": 192,
+     "events": 192,
+     "exact": 192,
+     "fn": 0,
+     "foldcase": 96,
+     "fp": 0,
+     "frame": 192,
+     "generated": 192,
+     "matched_block": 192,
+     "negative": 99,
+     "number": 192,
+     "object": 192,
+     "polarity": 192,
+     "recipient": 192,
+     "utf8": 192,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "hundred": {
+     "action": 200,
+     "actor": 200,
+     "aligned": 200,
+     "correct": 2,
+     "day": 200,
+     "docs": 2,
+     "eos": 200,
+     "events": 200,
+     "exact": 200,
+     "fn": 0,
+     "foldcase": 2,
+     "fp": 0,
+     "frame": 200,
+     "generated": 200,
+     "matched_block": 200,
+     "negative": 108,
+     "number": 200,
+     "object": 200,
+     "polarity": 200,
+     "recipient": 200,
+     "utf8": 200,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "long": {
+     "action": 1024,
+     "actor": 1024,
+     "aligned": 1024,
+     "correct": 1,
+     "day": 1024,
+     "docs": 1,
+     "eos": 1024,
+     "events": 1024,
+     "exact": 1024,
+     "fn": 0,
+     "foldcase": 1,
+     "fp": 0,
+     "frame": 1024,
+     "generated": 1024,
+     "matched_block": 1024,
+     "negative": 518,
+     "number": 1024,
+     "object": 1024,
+     "polarity": 1024,
+     "recipient": 1024,
+     "utf8": 1024,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "operators": {
+     "action": 256,
+     "actor": 239,
+     "aligned": 256,
+     "correct": 91,
+     "day": 256,
+     "docs": 128,
+     "eos": 240,
+     "events": 256,
+     "exact": 217,
+     "fn": 0,
+     "foldcase": 91,
+     "fp": 0,
+     "frame": 217,
+     "generated": 256,
+     "matched_block": 217,
+     "negative": 103,
+     "number": 256,
+     "object": 256,
+     "polarity": 234,
+     "recipient": 255,
+     "utf8": 256,
+     "wrong_negative": 0,
+     "wrong_positive": 22
+    },
+    "single": {
+     "action": 128,
+     "actor": 128,
+     "aligned": 128,
+     "correct": 128,
+     "day": 128,
+     "docs": 128,
+     "eos": 128,
+     "events": 128,
+     "exact": 128,
+     "fn": 0,
+     "foldcase": 128,
+     "fp": 0,
+     "frame": 128,
+     "generated": 128,
+     "matched_block": 128,
+     "negative": 73,
+     "number": 128,
+     "object": 128,
+     "polarity": 128,
+     "recipient": 128,
+     "utf8": 128,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "six": {
+     "action": 192,
+     "actor": 192,
+     "aligned": 192,
+     "correct": 32,
+     "day": 192,
+     "docs": 32,
+     "eos": 192,
+     "events": 192,
+     "exact": 192,
+     "fn": 0,
+     "foldcase": 32,
+     "fp": 0,
+     "frame": 192,
+     "generated": 192,
+     "matched_block": 192,
+     "negative": 94,
+     "number": 192,
+     "object": 192,
+     "polarity": 192,
+     "recipient": 192,
+     "utf8": 192,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "three": {
+     "action": 192,
+     "actor": 192,
+     "aligned": 192,
+     "correct": 64,
+     "day": 192,
+     "docs": 64,
+     "eos": 192,
+     "events": 192,
+     "exact": 192,
+     "fn": 0,
+     "foldcase": 64,
+     "fp": 0,
+     "frame": 192,
+     "generated": 192,
+     "matched_block": 192,
+     "negative": 91,
+     "number": 192,
+     "object": 192,
+     "polarity": 192,
+     "recipient": 192,
+     "utf8": 192,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "twenty": {
+     "action": 240,
+     "actor": 240,
+     "aligned": 240,
+     "correct": 12,
+     "day": 240,
+     "docs": 12,
+     "eos": 240,
+     "events": 240,
+     "exact": 240,
+     "fn": 0,
+     "foldcase": 12,
+     "fp": 0,
+     "frame": 240,
+     "generated": 240,
+     "matched_block": 240,
+     "negative": 127,
+     "number": 240,
+     "object": 240,
+     "polarity": 240,
+     "recipient": 240,
+     "utf8": 240,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "unseen": {
+     "action": 256,
+     "actor": 255,
+     "aligned": 256,
+     "correct": 95,
+     "day": 256,
+     "docs": 128,
+     "eos": 256,
+     "events": 256,
+     "exact": 223,
+     "fn": 90,
+     "foldcase": 127,
+     "fp": 90,
+     "frame": 255,
+     "generated": 256,
+     "matched_block": 223,
+     "negative": 123,
+     "number": 256,
+     "object": 256,
+     "polarity": 256,
+     "recipient": 256,
+     "utf8": 256,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    }
+   },
+   "shifts": {
+    ", -> Oscar": 2,
+    ", -> Ron": 1,
+    ", -> whereas": 87
+   }
+  },
+  "1045": {
+   "lengths": [
+    [
+     "single",
+     128,
+     1,
+     14,
+     14,
+     66
+    ],
+    [
+     "double",
+     96,
+     2,
+     28,
+     29,
+     132
+    ],
+    [
+     "three",
+     64,
+     3,
+     39,
+     40,
+     185
+    ],
+    [
+     "six",
+     32,
+     6,
+     78,
+     78,
+     368
+    ],
+    [
+     "twenty",
+     12,
+     20,
+     240,
+     240,
+     1151
+    ],
+    [
+     "hundred",
+     2,
+     100,
+     1181,
+     1181,
+     5733
+    ],
+    [
+     "long",
+     1,
+     1024,
+     11951,
+     11951,
+     57968
+    ],
+    [
+     "chained",
+     1,
+     512,
+     6014,
+     6014,
+     29388
+    ],
+    [
+     "unseen",
+     128,
+     2,
+     25,
+     25,
+     129
+    ],
+    [
+     "operators",
+     128,
+     2,
+     28,
+     28,
+     140
+    ]
+   ],
+   "scores": {
+    "chained": {
+     "action": 512,
+     "actor": 512,
+     "aligned": 512,
+     "correct": 1,
+     "day": 512,
+     "docs": 1,
+     "eos": 512,
+     "events": 512,
+     "exact": 512,
+     "fn": 0,
+     "foldcase": 1,
+     "fp": 0,
+     "frame": 512,
+     "generated": 512,
+     "matched_block": 512,
+     "negative": 261,
+     "number": 512,
+     "object": 512,
+     "polarity": 512,
+     "recipient": 512,
+     "utf8": 512,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "double": {
+     "action": 192,
+     "actor": 192,
+     "aligned": 192,
+     "correct": 96,
+     "day": 192,
+     "docs": 96,
+     "eos": 192,
+     "events": 192,
+     "exact": 192,
+     "fn": 0,
+     "foldcase": 96,
+     "fp": 0,
+     "frame": 192,
+     "generated": 192,
+     "matched_block": 192,
+     "negative": 99,
+     "number": 192,
+     "object": 192,
+     "polarity": 192,
+     "recipient": 192,
+     "utf8": 192,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "hundred": {
+     "action": 200,
+     "actor": 200,
+     "aligned": 200,
+     "correct": 2,
+     "day": 200,
+     "docs": 2,
+     "eos": 200,
+     "events": 200,
+     "exact": 200,
+     "fn": 0,
+     "foldcase": 2,
+     "fp": 0,
+     "frame": 200,
+     "generated": 200,
+     "matched_block": 200,
+     "negative": 108,
+     "number": 200,
+     "object": 200,
+     "polarity": 200,
+     "recipient": 200,
+     "utf8": 200,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "long": {
+     "action": 1024,
+     "actor": 1024,
+     "aligned": 1024,
+     "correct": 1,
+     "day": 1024,
+     "docs": 1,
+     "eos": 1024,
+     "events": 1024,
+     "exact": 1024,
+     "fn": 0,
+     "foldcase": 1,
+     "fp": 0,
+     "frame": 1024,
+     "generated": 1024,
+     "matched_block": 1024,
+     "negative": 518,
+     "number": 1024,
+     "object": 1024,
+     "polarity": 1024,
+     "recipient": 1024,
+     "utf8": 1024,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "operators": {
+     "action": 256,
+     "actor": 256,
+     "aligned": 256,
+     "correct": 128,
+     "day": 256,
+     "docs": 128,
+     "eos": 256,
+     "events": 256,
+     "exact": 256,
+     "fn": 0,
+     "foldcase": 128,
+     "fp": 0,
+     "frame": 256,
+     "generated": 256,
+     "matched_block": 256,
+     "negative": 103,
+     "number": 256,
+     "object": 256,
+     "polarity": 256,
+     "recipient": 256,
+     "utf8": 256,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "single": {
+     "action": 128,
+     "actor": 128,
+     "aligned": 128,
+     "correct": 128,
+     "day": 128,
+     "docs": 128,
+     "eos": 128,
+     "events": 128,
+     "exact": 128,
+     "fn": 0,
+     "foldcase": 128,
+     "fp": 0,
+     "frame": 128,
+     "generated": 128,
+     "matched_block": 128,
+     "negative": 73,
+     "number": 128,
+     "object": 128,
+     "polarity": 128,
+     "recipient": 128,
+     "utf8": 128,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "six": {
+     "action": 192,
+     "actor": 192,
+     "aligned": 192,
+     "correct": 32,
+     "day": 192,
+     "docs": 32,
+     "eos": 192,
+     "events": 192,
+     "exact": 192,
+     "fn": 0,
+     "foldcase": 32,
+     "fp": 0,
+     "frame": 192,
+     "generated": 192,
+     "matched_block": 192,
+     "negative": 94,
+     "number": 192,
+     "object": 192,
+     "polarity": 192,
+     "recipient": 192,
+     "utf8": 192,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "three": {
+     "action": 192,
+     "actor": 192,
+     "aligned": 192,
+     "correct": 64,
+     "day": 192,
+     "docs": 64,
+     "eos": 192,
+     "events": 192,
+     "exact": 192,
+     "fn": 0,
+     "foldcase": 64,
+     "fp": 0,
+     "frame": 192,
+     "generated": 192,
+     "matched_block": 192,
+     "negative": 91,
+     "number": 192,
+     "object": 192,
+     "polarity": 192,
+     "recipient": 192,
+     "utf8": 192,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "twenty": {
+     "action": 240,
+     "actor": 240,
+     "aligned": 240,
+     "correct": 12,
+     "day": 240,
+     "docs": 12,
+     "eos": 240,
+     "events": 240,
+     "exact": 240,
+     "fn": 0,
+     "foldcase": 12,
+     "fp": 0,
+     "frame": 240,
+     "generated": 240,
+     "matched_block": 240,
+     "negative": 127,
+     "number": 240,
+     "object": 240,
+     "polarity": 240,
+     "recipient": 240,
+     "utf8": 240,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "unseen": {
+     "action": 256,
+     "actor": 255,
+     "aligned": 256,
+     "correct": 127,
+     "day": 256,
+     "docs": 128,
+     "eos": 256,
+     "events": 256,
+     "exact": 255,
+     "fn": 90,
+     "foldcase": 127,
+     "fp": 90,
+     "frame": 255,
+     "generated": 256,
+     "matched_block": 255,
+     "negative": 123,
+     "number": 256,
+     "object": 256,
+     "polarity": 256,
+     "recipient": 256,
+     "utf8": 256,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    }
+   },
+   "shifts": {
+    ", -> Oscar": 2,
+    ", -> Ron": 1,
+    ", -> whereas": 87
+   }
+  },
+  "1048": {
+   "lengths": [
+    [
+     "long",
+     1,
+     1200,
+     13914,
+     13914,
+     67885
+    ],
+    [
+     "chained",
+     1,
+     600,
+     7084,
+     7084,
+     34534
+    ],
+    [
+     "blend",
+     4,
+     128,
+     1491,
+     1491,
+     7313
+    ],
+    [
+     "unseen",
+     160,
+     2,
+     25,
+     25,
+     129
+    ],
+    [
+     "operators",
+     160,
+     2,
+     30,
+     30,
+     144
+    ],
+    [
+     "controls",
+     156,
+     2,
+     23,
+     23,
+     126
+    ]
+   ],
+   "scores": {
+    "blend": {
+     "action": 512,
+     "actor": 510,
+     "aligned": 512,
+     "correct": 3,
+     "day": 512,
+     "docs": 4,
+     "eos": 512,
+     "events": 512,
+     "exact": 510,
+     "fn": 51,
+     "foldcase": 3,
+     "fp": 51,
+     "frame": 510,
+     "generated": 512,
+     "matched_block": 510,
+     "negative": 266,
+     "number": 512,
+     "object": 512,
+     "polarity": 512,
+     "recipient": 512,
+     "utf8": 512,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "chained": {
+     "action": 600,
+     "actor": 600,
+     "aligned": 600,
+     "correct": 1,
+     "day": 600,
+     "docs": 1,
+     "eos": 600,
+     "events": 600,
+     "exact": 600,
+     "fn": 1,
+     "foldcase": 1,
+     "fp": 1,
+     "frame": 600,
+     "generated": 600,
+     "matched_block": 600,
+     "negative": 309,
+     "number": 600,
+     "object": 600,
+     "polarity": 600,
+     "recipient": 600,
+     "utf8": 600,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "controls": {
+     "action": 310,
+     "actor": 310,
+     "aligned": 310,
+     "correct": 155,
+     "day": 310,
+     "docs": 156,
+     "eos": 313,
+     "events": 312,
+     "exact": 310,
+     "fn": 0,
+     "foldcase": 155,
+     "fp": 1,
+     "frame": 310,
+     "generated": 313,
+     "matched_block": 311,
+     "negative": 155,
+     "number": 310,
+     "object": 310,
+     "polarity": 310,
+     "recipient": 310,
+     "utf8": 313,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "diagnostic": {
+     "action": 2,
+     "actor": 2,
+     "aligned": 2,
+     "correct": 1,
+     "day": 2,
+     "docs": 1,
+     "eos": 2,
+     "events": 2,
+     "exact": 2,
+     "fn": 1,
+     "foldcase": 1,
+     "fp": 1,
+     "frame": 2,
+     "generated": 2,
+     "matched_block": 2,
+     "negative": 0,
+     "number": 2,
+     "object": 2,
+     "polarity": 2,
+     "recipient": 2,
+     "utf8": 2,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "long": {
+     "action": 1200,
+     "actor": 1200,
+     "aligned": 1200,
+     "correct": 1,
+     "day": 1200,
+     "docs": 1,
+     "eos": 1200,
+     "events": 1200,
+     "exact": 1200,
+     "fn": 0,
+     "foldcase": 1,
+     "fp": 0,
+     "frame": 1200,
+     "generated": 1200,
+     "matched_block": 1200,
+     "negative": 558,
+     "number": 1200,
+     "object": 1200,
+     "polarity": 1200,
+     "recipient": 1200,
+     "utf8": 1200,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "operators": {
+     "action": 320,
+     "actor": 320,
+     "aligned": 320,
+     "correct": 160,
+     "day": 320,
+     "docs": 160,
+     "eos": 320,
+     "events": 320,
+     "exact": 320,
+     "fn": 0,
+     "foldcase": 160,
+     "fp": 0,
+     "frame": 320,
+     "generated": 320,
+     "matched_block": 320,
+     "negative": 154,
+     "number": 320,
+     "object": 320,
+     "polarity": 320,
+     "recipient": 320,
+     "utf8": 320,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "unseen": {
+     "action": 320,
+     "actor": 320,
+     "aligned": 320,
+     "correct": 160,
+     "day": 320,
+     "docs": 160,
+     "eos": 320,
+     "events": 320,
+     "exact": 320,
+     "fn": 116,
+     "foldcase": 160,
+     "fp": 116,
+     "frame": 320,
+     "generated": 320,
+     "matched_block": 320,
+     "negative": 154,
+     "number": 320,
+     "object": 320,
+     "polarity": 320,
+     "recipient": 320,
+     "utf8": 320,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    }
+   },
+   "shifts": {
+    ", -> drums": 1,
+    ", -> on": 1,
+    ", -> whereas": 164,
+    ". -> scissors": 1,
+    "; -> Tuesday": 1,
+    "; -> umbrellas": 1
+   }
+  },
+  "1051": {
+   "lengths": [
+    [
+     "long",
+     1,
+     1024,
+     11779,
+     11779,
+     57383
+    ],
+    [
+     "chained",
+     1,
+     512,
+     5992,
+     5992,
+     29360
+    ],
+    [
+     "blend",
+     6,
+     128,
+     1509,
+     1509,
+     7358
+    ],
+    [
+     "unseen",
+     128,
+     2,
+     25,
+     25,
+     128
+    ],
+    [
+     "operators",
+     128,
+     2,
+     29,
+     29,
+     146
+    ],
+    [
+     "controls",
+     156,
+     2,
+     23,
+     23,
+     128
+    ]
+   ],
+   "scores": {
+    "blend": {
+     "action": 768,
+     "actor": 768,
+     "aligned": 768,
+     "correct": 6,
+     "day": 768,
+     "docs": 6,
+     "eos": 768,
+     "events": 768,
+     "exact": 768,
+     "fn": 88,
+     "foldcase": 6,
+     "fp": 88,
+     "frame": 768,
+     "generated": 768,
+     "matched_block": 768,
+     "negative": 386,
+     "number": 768,
+     "object": 768,
+     "polarity": 768,
+     "recipient": 768,
+     "utf8": 768,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "chained": {
+     "action": 512,
+     "actor": 512,
+     "aligned": 512,
+     "correct": 1,
+     "day": 512,
+     "docs": 1,
+     "eos": 512,
+     "events": 512,
+     "exact": 512,
+     "fn": 0,
+     "foldcase": 1,
+     "fp": 0,
+     "frame": 512,
+     "generated": 512,
+     "matched_block": 512,
+     "negative": 246,
+     "number": 512,
+     "object": 512,
+     "polarity": 512,
+     "recipient": 512,
+     "utf8": 512,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "controls": {
+     "action": 312,
+     "actor": 312,
+     "aligned": 312,
+     "correct": 156,
+     "day": 312,
+     "docs": 156,
+     "eos": 312,
+     "events": 312,
+     "exact": 312,
+     "fn": 0,
+     "foldcase": 156,
+     "fp": 0,
+     "frame": 312,
+     "generated": 312,
+     "matched_block": 312,
+     "negative": 156,
+     "number": 312,
+     "object": 312,
+     "polarity": 312,
+     "recipient": 312,
+     "utf8": 312,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "former_blend": {
+     "action": 512,
+     "actor": 512,
+     "aligned": 512,
+     "correct": 4,
+     "day": 512,
+     "docs": 4,
+     "eos": 512,
+     "events": 512,
+     "exact": 512,
+     "fn": 51,
+     "foldcase": 4,
+     "fp": 51,
+     "frame": 512,
+     "generated": 512,
+     "matched_block": 512,
+     "negative": 266,
+     "number": 512,
+     "object": 512,
+     "polarity": 512,
+     "recipient": 512,
+     "utf8": 512,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "former_controls": {
+     "action": 312,
+     "actor": 312,
+     "aligned": 312,
+     "correct": 156,
+     "day": 312,
+     "docs": 156,
+     "eos": 312,
+     "events": 312,
+     "exact": 312,
+     "fn": 0,
+     "foldcase": 156,
+     "fp": 0,
+     "frame": 312,
+     "generated": 312,
+     "matched_block": 312,
+     "negative": 156,
+     "number": 312,
+     "object": 312,
+     "polarity": 312,
+     "recipient": 312,
+     "utf8": 312,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "former_diagnostic": {
+     "action": 2,
+     "actor": 2,
+     "aligned": 2,
+     "correct": 1,
+     "day": 2,
+     "docs": 1,
+     "eos": 2,
+     "events": 2,
+     "exact": 2,
+     "fn": 1,
+     "foldcase": 1,
+     "fp": 1,
+     "frame": 2,
+     "generated": 2,
+     "matched_block": 2,
+     "negative": 0,
+     "number": 2,
+     "object": 2,
+     "polarity": 2,
+     "recipient": 2,
+     "utf8": 2,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "long": {
+     "action": 1024,
+     "actor": 1024,
+     "aligned": 1024,
+     "correct": 1,
+     "day": 1024,
+     "docs": 1,
+     "eos": 1024,
+     "events": 1024,
+     "exact": 1024,
+     "fn": 0,
+     "foldcase": 1,
+     "fp": 0,
+     "frame": 1024,
+     "generated": 1024,
+     "matched_block": 1024,
+     "negative": 493,
+     "number": 1024,
+     "object": 1024,
+     "polarity": 1024,
+     "recipient": 1024,
+     "utf8": 1024,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "operators": {
+     "action": 256,
+     "actor": 256,
+     "aligned": 256,
+     "correct": 128,
+     "day": 256,
+     "docs": 128,
+     "eos": 256,
+     "events": 256,
+     "exact": 256,
+     "fn": 0,
+     "foldcase": 128,
+     "fp": 0,
+     "frame": 256,
+     "generated": 256,
+     "matched_block": 256,
+     "negative": 125,
+     "number": 256,
+     "object": 256,
+     "polarity": 256,
+     "recipient": 256,
+     "utf8": 256,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    },
+    "unseen": {
+     "action": 256,
+     "actor": 256,
+     "aligned": 256,
+     "correct": 128,
+     "day": 256,
+     "docs": 128,
+     "eos": 256,
+     "events": 256,
+     "exact": 256,
+     "fn": 94,
+     "foldcase": 128,
+     "fp": 94,
+     "frame": 256,
+     "generated": 256,
+     "matched_block": 256,
+     "negative": 123,
+     "number": 256,
+     "object": 256,
+     "polarity": 256,
+     "recipient": 256,
+     "utf8": 256,
+     "wrong_negative": 0,
+     "wrong_positive": 0
+    }
+   },
+   "shifts": {
+    ", -> drums": 1,
+    ", -> whereas": 226,
+    ". -> Pat": 1,
+    ". -> jackets": 1,
+    ". -> potatoes": 1,
+    ". -> scissors": 1,
+    "; -> Monday": 1,
+    "; -> Sunday": 1,
+    "; -> umbrellas": 1
+   }
+  }
+ },
+ "train": {
+  "calls": {
+   "control": 24,
+   "infer": 60,
+   "probe": 0,
+   "train": 1536
+  },
+  "exports": {
+   "cut.npz": "d016c67174793c090f4a1affec138169bddb4a0bbfd2d707d7ff5e967e5299c9",
+   "cut_192.pt": "47b0db252acae9b51b55bc95175e6e8f2e853fc37c7945e517956c3042c06f58",
+   "cut_768.pt": "bc3637117b967cd31a80f32aeb974cf8e3cf7d46cf3521261384354874eb30a6",
+   "middle.npz": "a75a3cd5715eb00b0b39a4c58f71ccf0dfe4087def7db303318d7b9f8797be03",
+   "middle_192.pt": "b5150a0d55f76b83b90b5d0aaf386164815c623ec7dc67bdfd4d8929012854da",
+   "middle_768.pt": "3b7b9a60990aa6d63bac922be8ee8341128cadc4e379c9a32267f0cb798a6e37"
+  },
+  "plan_SHA": "939395e59245f31cf0f533be977fdb05a657172004071cd681cb60f8de8a7dc3",
+  "rows": 196608,
+  "seconds": 43.9966459274292,
+  "seeds": [
+   "3283c698b416ef345ba2938b1cd6889115bdd47a40903876ef970f369ca59efb",
+   "3283c698b416ef345ba2938b1cd6889115bdd47a40903876ef970f369ca59efb"
+  ],
+  "updates": 1536
+ }
+}
