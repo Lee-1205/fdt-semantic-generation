@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [How far do contextual sense distinctions transfer to other English words?](docs/2026-12-17/shared-context.md) | [Study package](studies/shared-context/README.md)
+
 **17 December 2026** | [Follow a word through three anchor selections and intervene on negation order](docs/2026-12-17/operator-scope.md) | [Study package](studies/operator-scope/README.md)
 
 **17 December 2026** | [How shared anchors and grammatical relations shape English output](docs/2026-12-17/event-evidence.md) | [Study package](studies/event-evidence/README.md)
