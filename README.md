@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [Anchor membership and contextual sense discrimination](docs/2026-12-17/anchor-sense.md) | [Study package](studies/anchor-sense/README.md)
+
 **17 December 2026** | [Role supervision and the semantic content of fuzzy addresses](docs/2026-12-17/role-context.md) | [Study package](studies/role-context/README.md)
 
 **17 December 2026** | [Auxiliary forms, argument exchange and long clauses](docs/2026-12-17/auxiliary-scope.md) | [Study package](studies/auxiliary-scope/README.md)
