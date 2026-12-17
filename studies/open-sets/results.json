@@ -1,0 +1,1060 @@
+{
+ "boundary": {
+  "n": 86478,
+  "docs": 66,
+  "pairs_diff_doc": 2012,
+  "all": {
+   "n": 16327,
+   "isolated": 12213,
+   "joined": 12194,
+   "changed": 726,
+   "lost": 280,
+   "gained": 261
+  },
+  "inner": {
+   "n": 13517,
+   "isolated": 10014,
+   "joined": 10003,
+   "changed": 580,
+   "lost": 224,
+   "gained": 213
+  },
+  "edge": {
+   "n": 2810,
+   "isolated": 2199,
+   "joined": 2191,
+   "changed": 146,
+   "lost": 56,
+   "gained": 48
+  },
+  "labels_equal": true
+ },
+ "events": {
+  "910": {
+   "old": {
+    "n": 1024,
+    "total": {
+     "base": 890,
+     "role": 947,
+     "graph": 932,
+     "both": 997,
+     "invert": 997,
+     "reverse": 997,
+     "negate": 997
+    },
+    "panel": {
+     "boundary": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "clause": {
+      "base": 32,
+      "role": 43,
+      "graph": 40,
+      "both": 59,
+      "invert": 59,
+      "reverse": 59,
+      "negate": 59
+     },
+     "combination": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "count": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "flipped": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "known": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "long": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "long_mix": {
+      "base": 58,
+      "role": 58,
+      "graph": 60,
+      "both": 60,
+      "invert": 60,
+      "reverse": 60,
+      "negate": 60
+     },
+     "novel": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "passive": {
+      "base": 0,
+      "role": 46,
+      "graph": 0,
+      "both": 46,
+      "invert": 46,
+      "reverse": 46,
+      "negate": 46
+     },
+     "query": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "reorder": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "reversed": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "same": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "synonym": {
+      "base": 32,
+      "role": 32,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "time": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     }
+    },
+    "lost": 0,
+    "fixed": 107
+   }
+  },
+  "912": {
+   "old": {
+    "n": 1024,
+    "total": {
+     "base": 890,
+     "role": 970,
+     "graph": 932,
+     "both": 1020,
+     "invert": 1020,
+     "reverse": 1020,
+     "negate": 1020
+    },
+    "panel": {
+     "boundary": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "clause": {
+      "base": 32,
+      "role": 48,
+      "graph": 40,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "combination": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "count": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "flipped": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "known": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "long": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "long_mix": {
+      "base": 58,
+      "role": 58,
+      "graph": 60,
+      "both": 60,
+      "invert": 60,
+      "reverse": 60,
+      "negate": 60
+     },
+     "novel": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "passive": {
+      "base": 0,
+      "role": 64,
+      "graph": 0,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "query": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "reorder": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "reversed": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "same": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "synonym": {
+      "base": 32,
+      "role": 32,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "time": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     }
+    },
+    "lost": 0,
+    "fixed": 130
+   },
+   "new": {
+    "n": 768,
+    "total": {
+     "base": 263,
+     "role": 485,
+     "graph": 322,
+     "both": 768,
+     "invert": 768,
+     "reverse": 768,
+     "negate": 768
+    },
+    "panel": {
+     "active": {
+      "base": 96,
+      "role": 96,
+      "graph": 96,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "cross": {
+      "base": 2,
+      "role": 48,
+      "graph": 4,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "gap": {
+      "base": 3,
+      "role": 24,
+      "graph": 5,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "lexical": {
+      "base": 48,
+      "role": 48,
+      "graph": 96,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "outside": {
+      "base": 1,
+      "role": 25,
+      "graph": 2,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "passive": {
+      "base": 6,
+      "role": 76,
+      "graph": 6,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "prep": {
+      "base": 11,
+      "role": 72,
+      "graph": 17,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "swap": {
+      "base": 96,
+      "role": 96,
+      "graph": 96,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     }
+    },
+    "lost": 0,
+    "fixed": 505
+   }
+  },
+  "920": {
+   "old": {
+    "n": 1024,
+    "total": {
+     "base": 890,
+     "role": 970,
+     "graph": 932,
+     "both": 1024,
+     "invert": 1024,
+     "reverse": 1024,
+     "negate": 1024
+    },
+    "panel": {
+     "boundary": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "clause": {
+      "base": 32,
+      "role": 48,
+      "graph": 40,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "combination": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "count": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "flipped": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "known": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "long": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "long_mix": {
+      "base": 58,
+      "role": 58,
+      "graph": 60,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "novel": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "passive": {
+      "base": 0,
+      "role": 64,
+      "graph": 0,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "query": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "reorder": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "reversed": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "same": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "synonym": {
+      "base": 32,
+      "role": 32,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     },
+     "time": {
+      "base": 64,
+      "role": 64,
+      "graph": 64,
+      "both": 64,
+      "invert": 64,
+      "reverse": 64,
+      "negate": 64
+     }
+    },
+    "lost": 0,
+    "fixed": 134
+   },
+   "new": {
+    "n": 768,
+    "total": {
+     "base": 263,
+     "role": 485,
+     "graph": 322,
+     "both": 768,
+     "invert": 768,
+     "reverse": 768,
+     "negate": 768
+    },
+    "panel": {
+     "active": {
+      "base": 96,
+      "role": 96,
+      "graph": 96,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "cross": {
+      "base": 2,
+      "role": 48,
+      "graph": 4,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "gap": {
+      "base": 3,
+      "role": 24,
+      "graph": 5,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "lexical": {
+      "base": 48,
+      "role": 48,
+      "graph": 96,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "outside": {
+      "base": 1,
+      "role": 25,
+      "graph": 2,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "passive": {
+      "base": 6,
+      "role": 76,
+      "graph": 6,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "prep": {
+      "base": 11,
+      "role": 72,
+      "graph": 17,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     },
+     "swap": {
+      "base": 96,
+      "role": 96,
+      "graph": 96,
+      "both": 96,
+      "invert": 96,
+      "reverse": 96,
+      "negate": 96
+     }
+    },
+    "lost": 0,
+    "fixed": 505
+   }
+  }
+ },
+ "tree": {
+  "leaves": 1567,
+  "stop": {
+   "validation_zero": 201,
+   "validation_gain": 612,
+   "rare": 256,
+   "single_form": 85,
+   "fold": 43,
+   "support": 367,
+   "penalty": 3
+  },
+  "train": [
+   138019,
+   0.9104318618774414,
+   6.041566740811048,
+   22,
+   1567
+  ],
+  "unlabeled": [
+   177907,
+   0.7947334051132202,
+   11.363437076674892,
+   26,
+   1567
+  ]
+ },
+ "detail": {
+  "train": {
+   "active": 1559,
+   "effective": 803.7528918625233,
+   "largest": 1778
+  },
+  "held": {
+   "active": 1535,
+   "effective": 300.9935526798282,
+   "largest": 8214
+  },
+  "annotated": {
+   "active": 1461,
+   "effective": 734.1225925588644,
+   "largest": 450
+  },
+  "annotated_total": 28375,
+  "omitted": 0,
+  "hard_majority": 20418,
+  "existing": 21142,
+  "leaves": 1567,
+  "depth": 20,
+  "train_forms": 17594,
+  "poly_forms": 2049,
+  "triples": {
+   "constant": {
+    "micro": 0.5,
+    "tie": 8535,
+    "macro": 0.5,
+    "words": 583,
+    "macro_ci": [
+     0.5,
+     0.5
+    ],
+    "n": 8535
+   },
+   "coarse": {
+    "micro": 0.5132981839484476,
+    "tie": 38,
+    "macro": 0.5215266723718093,
+    "words": 583,
+    "macro_ci": [
+     0.500059914929817,
+     0.5432555505508195
+    ],
+    "n": 8535
+   },
+   "neural": {
+    "micro": 0.5368482718219098,
+    "tie": 0,
+    "macro": 0.5349577073919108,
+    "words": 583,
+    "macro_ci": [
+     0.5126686529339282,
+     0.5563211861753063
+    ],
+    "n": 8535
+   },
+   "centroid": {
+    "micro": 0.5110720562390159,
+    "tie": 2508,
+    "macro": 0.5181318566517389,
+    "words": 583,
+    "macro_ci": [
+     0.4991764664876879,
+     0.5386131294084417
+    ],
+    "n": 8535
+   },
+   "leaf": {
+    "micro": 0.5230228471001758,
+    "tie": 634,
+    "macro": 0.5205510389744077,
+    "words": 583,
+    "macro_ci": [
+     0.49700992476251954,
+     0.5419813827783896
+    ],
+    "n": 8535
+   }
+  }
+ },
+ "topic": {
+  "kc": {
+   "micro": 0.5368482718219098,
+   "macro": 0.5349577073919108,
+   "interval": [
+    0.5121830104286303,
+    0.5569008429352874
+   ]
+  },
+  "natural": {
+   "micro": 0.5248974809607498,
+   "macro": 0.5336796796319456,
+   "interval": [
+    0.510459356652152,
+    0.5567499149660686
+   ]
+  },
+  "shuffle": {
+   "micro": 0.49630931458699473,
+   "macro": 0.49617505108624327,
+   "interval": [
+    0.473021214700586,
+    0.5189875419904364
+   ]
+  },
+  "auto": {
+   "micro": 0.5230228471001758,
+   "macro": 0.5205510389744077,
+   "interval": [
+    0.4981802547886894,
+    0.5431274845904386
+   ]
+  },
+  "joint_natural": {
+   "micro": 0.5298183948447569,
+   "macro": 0.5186605152673925,
+   "interval": [
+    0.4961577654212926,
+    0.5417713031445858
+   ]
+  },
+  "three_natural": {
+   "micro": 0.5428236672524898,
+   "macro": 0.5373647653882482,
+   "interval": [
+    0.5137499766765071,
+    0.5593857312692899
+   ]
+  },
+  "joint_shuffle": {
+   "micro": 0.5232571763327475,
+   "macro": 0.5143989094519152,
+   "interval": [
+    0.49104135636962665,
+    0.538044230984946
+   ]
+  },
+  "three_shuffle": {
+   "micro": 0.5398945518453427,
+   "macro": 0.5328178967977466,
+   "interval": [
+    0.5093358554690088,
+    0.5558977114270729
+   ]
+  },
+  "natural-shuffle": {
+   "micro": 0.028588166373755126,
+   "macro": 0.037504628545702426,
+   "interval": [
+    0.014803940140918952,
+    0.0618562481947534
+   ]
+  },
+  "joint_natural-auto": {
+   "micro": 0.006795547744581136,
+   "macro": -0.001890523707015313,
+   "interval": [
+    -0.0110560132085151,
+    0.007427990904461451
+   ]
+  },
+  "joint_natural-joint_shuffle": {
+   "micro": 0.006561218512009373,
+   "macro": 0.00426160581547721,
+   "interval": [
+    -0.00403787624905837,
+    0.012449160374334762
+   ]
+  },
+  "three_natural-kc": {
+   "micro": 0.005975395430579965,
+   "macro": 0.0024070579963375092,
+   "interval": [
+    -0.016147516118047742,
+    0.020074506036718797
+   ]
+  },
+  "three_natural-three_shuffle": {
+   "micro": 0.0029291154071470417,
+   "macro": 0.004546868590501567,
+   "interval": [
+    5.5061363170024964e-05,
+    0.009771276675662669
+   ]
+  }
+ },
+ "word": {
+  "eligible": 1706,
+  "types": 573,
+  "leaves": 1691,
+  "max_leaves": 51,
+  "train": 54533,
+  "held": 23785
+ },
+ "word_test": {
+  "covered": {
+   "queries": 6458,
+   "words": 234,
+   "metrics": {
+    "local": {
+     "micro": 0.5323629606689377,
+     "macro": 0.5367898442689806,
+     "interval": [
+      0.5057857694216845,
+      0.5664197505099271
+     ]
+    },
+    "kc": {
+     "micro": 0.5424279962836791,
+     "macro": 0.5672426036543056,
+     "interval": [
+      0.5404401515706867,
+      0.5954264940051606
+     ]
+    },
+    "topic": {
+     "micro": 0.5234592753174357,
+     "macro": 0.5412783558946309,
+     "interval": [
+      0.5120883819368883,
+      0.5711648636508122
+     ]
+    },
+    "uncompressed": {
+     "micro": 0.5483121709507588,
+     "macro": 0.572082127915029,
+     "interval": [
+      0.5451206176094374,
+      0.5988446924147951
+     ]
+    },
+    "residual": {
+     "micro": 0.5475379374419325,
+     "macro": 0.5669627949527849,
+     "interval": [
+      0.5379281761657317,
+      0.5950942192403016
+     ]
+    },
+    "local-kc": {
+     "micro": -0.010065035614741405,
+     "macro": -0.030452759385324914,
+     "interval": [
+      -0.06524197525728385,
+      0.003480848391953131
+     ]
+    },
+    "residual-kc": {
+     "micro": 0.0051099411582533295,
+     "macro": -0.0002798087015206019,
+     "interval": [
+      -0.023034961587204004,
+      0.02183282663213601
+     ]
+    },
+    "uncompressed-kc": {
+     "micro": 0.005884174667079591,
+     "macro": 0.004839524260723617,
+     "interval": [
+      -0.006224275176572022,
+      0.015561325753684194
+     ]
+    }
+   }
+  },
+  "all": {
+   "queries": 8535,
+   "words": 583,
+   "metrics": {
+    "local": {
+     "micro": 0.5244874048037492,
+     "macro": 0.5147664211988705,
+     "interval": [
+      0.5017717756685708,
+      0.526553789473703
+     ]
+    },
+    "kc": {
+     "micro": 0.5368482718219098,
+     "macro": 0.5349577073919108,
+     "interval": [
+      0.5121830104286303,
+      0.5569008429352874
+     ]
+    },
+    "topic": {
+     "micro": 0.5248974809607498,
+     "macro": 0.5336796796319456,
+     "interval": [
+      0.510459356652152,
+      0.5567499149660686
+     ]
+    },
+    "uncompressed": {
+     "micro": 0.5417691857059168,
+     "macro": 0.5371840816103672,
+     "interval": [
+      0.5155944769564121,
+      0.5583694906440074
+     ]
+    },
+    "residual": {
+     "micro": 0.5411833626244874,
+     "macro": 0.5351293236117991,
+     "interval": [
+      0.5123213001026253,
+      0.5566975173363722
+     ]
+    },
+    "local-kc": {
+     "micro": -0.012360867018160516,
+     "macro": -0.020191286193040312,
+     "interval": [
+      -0.044087037846262014,
+      0.0028810092983588757
+     ]
+    },
+    "residual-kc": {
+     "micro": 0.004335090802577621,
+     "macro": 0.00017161621988842721,
+     "interval": [
+      -0.011614933322094352,
+      0.011240253999243312
+     ]
+    },
+    "uncompressed-kc": {
+     "micro": 0.00492091388400703,
+     "macro": 0.0022263742184564323,
+     "interval": [
+      -0.006739529100694443,
+      0.011111113555999717
+     ]
+    }
+   }
+  }
+ }
+}
