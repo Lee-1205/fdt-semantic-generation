@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**17 December 2026** | [Shared semantic components and English morphology](docs/2026-12-17/root-components.md) | [Study package](studies/root-components/README.md)
+
 **17 December 2026** | [Word senses, event factuality and English reconstruction](docs/2026-12-17/event-factuality.md) | [Study package](studies/event-factuality/README.md)
 
 **17 December 2026** | [Scope, long event chains and uncertainty in English reconstruction](docs/2026-12-17/scope-events.md) | [Study package](studies/scope-events/README.md)
