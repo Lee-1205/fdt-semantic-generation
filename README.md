@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**21 December 2026** | [Event memory and verb interpretation](docs/2026-12-21/event-keys.md) | [Study package](studies/event-keys/README.md)
+
 **21 December 2026** | [Speaker binding and long context](docs/2026-12-21/document-memory.md) | [Study package](studies/document-memory/README.md)
 
 **21 December 2026** | [Fuzzy categories and role boundaries](docs/2026-12-21/role-boundary.md) | [Study package](studies/role-boundary/README.md)
