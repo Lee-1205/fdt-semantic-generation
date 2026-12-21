@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**21 December 2026** | [Clause ownership and separate negation](docs/2026-12-21/clause-graph.md) | [Study package](studies/clause-graph/README.md)
+
 **17 December 2026** | [Anchor membership and contextual sense discrimination](docs/2026-12-17/anchor-sense.md) | [Study package](studies/anchor-sense/README.md)
 
 **17 December 2026** | [Role supervision and the semantic content of fuzzy addresses](docs/2026-12-17/role-context.md) | [Study package](studies/role-context/README.md)
