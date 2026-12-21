@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**21 December 2026** | [Unseen arguments and the natural English output bottleneck](docs/2026-12-21/open-arguments.md) | [Study package](studies/open-arguments/README.md)
+
 **21 December 2026** | [Predicate readings and unseen actor collisions](docs/2026-12-21/predicate-roles.md) | [Study package](studies/predicate-roles/README.md)
 
 **21 December 2026** | [Fuzzy membership and verb sense disambiguation](docs/2026-12-21/verb-usage.md) | [Study package](studies/verb-usage/README.md)
