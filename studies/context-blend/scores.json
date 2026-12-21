@@ -1,0 +1,2266 @@
+{
+ "CONTEXT_BLEND": {
+  "authored": {
+   "correct_position": 80,
+   "donor": {
+    "after": 9,
+    "changes": 67,
+    "correct_switch": 37,
+    "follows": 53,
+    "own": 53
+   },
+   "groups": 20,
+   "routed": 80,
+   "rows": 80,
+   "stats": {
+    "alternative_combined": {
+     "affirmative": 7,
+     "both": 17,
+     "both_polarities": 7,
+     "changed": 33,
+     "consistent": 79,
+     "correct": 52,
+     "emitted": 79,
+     "flip": 52,
+     "negative": 10,
+     "original_repeated": 0,
+     "selected": 53
+    },
+    "alternative_context": {
+     "affirmative": 8,
+     "both": 18,
+     "both_polarities": 7,
+     "changed": 33,
+     "consistent": 79,
+     "correct": 53,
+     "emitted": 79,
+     "flip": 54,
+     "negative": 10,
+     "original_repeated": 0,
+     "selected": 54
+    },
+    "alternative_frequency": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 79,
+     "correct": 29,
+     "emitted": 79,
+     "flip": 29,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 30
+    },
+    "alternative_gate": {
+     "affirmative": 7,
+     "both": 18,
+     "both_polarities": 7,
+     "changed": 34,
+     "consistent": 79,
+     "correct": 53,
+     "emitted": 79,
+     "flip": 53,
+     "negative": 11,
+     "original_repeated": 0,
+     "selected": 54
+    },
+    "alternative_gate_only": {
+     "affirmative": 1,
+     "both": 3,
+     "both_polarities": 1,
+     "changed": 7,
+     "consistent": 79,
+     "correct": 34,
+     "emitted": 79,
+     "flip": 34,
+     "negative": 2,
+     "original_repeated": 0,
+     "selected": 35
+    },
+    "alternative_other_lexemes": {
+     "affirmative": 7,
+     "both": 17,
+     "both_polarities": 7,
+     "changed": 29,
+     "consistent": 79,
+     "correct": 51,
+     "emitted": 79,
+     "flip": 51,
+     "negative": 10,
+     "original_repeated": 0,
+     "selected": 52
+    },
+    "alternative_raw_prior": {
+     "affirmative": 7,
+     "both": 18,
+     "both_polarities": 7,
+     "changed": 34,
+     "consistent": 79,
+     "correct": 53,
+     "emitted": 79,
+     "flip": 53,
+     "negative": 11,
+     "original_repeated": 0,
+     "selected": 54
+    },
+    "alternative_shuffled": {
+     "affirmative": 4,
+     "both": 5,
+     "both_polarities": 1,
+     "changed": 23,
+     "consistent": 79,
+     "correct": 26,
+     "emitted": 79,
+     "flip": 26,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 26
+    },
+    "full_combined": {
+     "affirmative": 3,
+     "both": 8,
+     "both_polarities": 3,
+     "changed": 30,
+     "consistent": 56,
+     "correct": 39,
+     "emitted": 56,
+     "flip": 39,
+     "negative": 5,
+     "original_repeated": 0,
+     "selected": 39
+    },
+    "full_context": {
+     "affirmative": 4,
+     "both": 10,
+     "both_polarities": 3,
+     "changed": 31,
+     "consistent": 54,
+     "correct": 40,
+     "emitted": 54,
+     "flip": 40,
+     "negative": 6,
+     "original_repeated": 0,
+     "selected": 40
+    },
+    "full_frequency": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 52,
+     "correct": 18,
+     "emitted": 52,
+     "flip": 18,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 18
+    },
+    "full_gate": {
+     "affirmative": 3,
+     "both": 9,
+     "both_polarities": 3,
+     "changed": 29,
+     "consistent": 54,
+     "correct": 39,
+     "emitted": 54,
+     "flip": 39,
+     "negative": 6,
+     "original_repeated": 0,
+     "selected": 39
+    },
+    "full_gate_only": {
+     "affirmative": 1,
+     "both": 2,
+     "both_polarities": 1,
+     "changed": 13,
+     "consistent": 53,
+     "correct": 23,
+     "emitted": 53,
+     "flip": 23,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 23
+    },
+    "full_other_lexemes": {
+     "affirmative": 7,
+     "both": 17,
+     "both_polarities": 7,
+     "changed": 29,
+     "consistent": 77,
+     "correct": 51,
+     "emitted": 77,
+     "flip": 51,
+     "negative": 10,
+     "original_repeated": 0,
+     "selected": 52
+    },
+    "full_raw_prior": {
+     "affirmative": 3,
+     "both": 6,
+     "both_polarities": 2,
+     "changed": 30,
+     "consistent": 51,
+     "correct": 37,
+     "emitted": 51,
+     "flip": 37,
+     "negative": 3,
+     "original_repeated": 0,
+     "selected": 37
+    },
+    "full_shuffled": {
+     "affirmative": 2,
+     "both": 2,
+     "both_polarities": 0,
+     "changed": 20,
+     "consistent": 53,
+     "correct": 16,
+     "emitted": 53,
+     "flip": 16,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 16
+    },
+    "original": {
+     "affirmative": 19,
+     "both": 39,
+     "both_polarities": 19,
+     "changed": 0,
+     "consistent": 79,
+     "correct": 79,
+     "emitted": 79,
+     "flip": 79,
+     "negative": 20,
+     "original_repeated": 0,
+     "selected": null
+    }
+   }
+  },
+  "cpu": {
+   "all_gone": true,
+   "calls": 2921,
+   "completed": 12,
+   "min_free": 122248192000,
+   "neural_updates": 0,
+   "peak": 1253105664,
+   "seconds": 75.60899999982212,
+   "solves": 47,
+   "stops": [
+    1581
+   ],
+   "unlaunched": []
+  },
+  "diagnostic": {
+   "all": {
+    "both_delta_half95": [
+     [
+      -0.13034080548173688,
+      0.0,
+      0.11341022095487972,
+      0.1253989939000877,
+      -0.09526857039111938,
+      0.05312740715920902
+     ],
+     [
+      -0.024602354118285524,
+      0.0,
+      0.2768268365982077,
+      0.30492911022589736,
+      -0.013628802660665405,
+      0.16036641392668166
+     ]
+    ],
+    "both_delta_joint95": [
+     [
+      0.0,
+      0.0246023541182855,
+      0.18866582722738343,
+      0.198747089517281,
+      0.0,
+      0.10790836719621624
+     ],
+     [
+      0.0,
+      0.1303408054817368,
+      0.34794194456404653,
+      0.3759002234913092,
+      0.05709876543209877,
+      0.25102064849012273
+     ]
+    ],
+    "context_minus_half95": [
+     -0.026912875970191485,
+     0.10104134912612527
+    ],
+    "group_mean": [
+     [
+      0.5750431865451961,
+      0.5750431865451961,
+      0.5750431865451961,
+      0.6163084110879261,
+      0.5828039142217041,
+      0.6178319623523001
+     ],
+     [
+      0.04112954963287886,
+      0.11260249427262449,
+      0.3107363175942523,
+      0.3316498940122671,
+      0.06319956485357901,
+      0.22141009640684237
+     ],
+     [
+      0.49939009489881026,
+      0.5200097899141539,
+      0.5998200471297583,
+      0.5906544309548024,
+      0.5104251025091604,
+      0.553131329713776
+     ],
+     [
+      0.05436399977133618,
+      0.054363997270048287,
+      0.054363997191889724,
+      0.18642645184198828,
+      0.06799397146509707,
+      0.1234006554905854
+     ],
+     [
+      0.9165210905318629,
+      0.814814591283059,
+      0.5781674590710124,
+      0.5180090738850706,
+      0.8944510753111627,
+      0.6634424666138672
+     ]
+    ],
+    "groups": 73,
+    "rank_delta_half95": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      -0.026912875970191485,
+      -0.01171665499774768,
+      -0.007717242041309246
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.10104134912612527,
+      0.029046561220294875,
+      0.08834626111213
+     ]
+    ],
+    "spelling_mean": [
+     [
+      0.5766196410591785,
+      0.5766196410591785,
+      0.5766196410591785,
+      0.6132941760567399,
+      0.5844881566200824,
+      0.6148388877553413
+     ],
+     [
+      0.04170079337777996,
+      0.11416641780418872,
+      0.30864184337280487,
+      0.32735300863708144,
+      0.0640773365876565,
+      0.21754079219027073
+     ],
+     [
+      0.49938162399462704,
+      0.5202877036629617,
+      0.6014735306903212,
+      0.5874619533220522,
+      0.5105698955995653,
+      0.5515544500338748
+     ],
+     [
+      0.05530359515128442,
+      0.05530359280895029,
+      0.0553035926938861,
+      0.18365643727101136,
+      0.06913226352798128,
+      0.12206757737496576
+     ],
+     [
+      0.9153616612336943,
+      0.8122425717175459,
+      0.585663374635033,
+      0.5202178893699415,
+      0.8929851180238177,
+      0.6680273156872079
+     ]
+    ],
+    "spelling_rank95": [
+     [
+      0.48979588924625117,
+      0.48979588924625117,
+      0.48979588924625117,
+      0.5225773103817597,
+      0.4972255496508144,
+      0.5259113848311017
+     ],
+     [
+      0.6654510880144261,
+      0.6654510880144261,
+      0.6654510880144261,
+      0.7035612945522369,
+      0.6738631865233922,
+      0.7037629354679998
+     ]
+    ],
+    "spellings": 72
+   },
+   "cols": [
+    "full",
+    "half",
+    "zeroDirect",
+    "context",
+    "balanced",
+    "diverse"
+   ],
+   "docs": 32,
+   "folds": [
+    [
+     24750,
+     18897
+    ],
+    [
+     24542,
+     28909
+    ],
+    [
+     24506,
+     24740
+    ],
+    [
+     24350,
+     24366
+    ],
+    [
+     24104,
+     18969
+    ]
+   ],
+   "gate_means": [
+    0.9390403050751913,
+    0.5504043052691157
+   ],
+   "general_acc": [
+    [
+     0.8557625948930296,
+     0.850701633310329,
+     0.7230273752012882,
+     0.7662755923625488,
+     0.8562226823096388,
+     0.8394294916034046
+    ],
+    [
+     0.845513413506013,
+     0.851063829787234,
+     0.7090656799259945,
+     0.6258094357076781,
+     0.8469010175763182,
+     0.8140610545790934
+    ]
+   ],
+   "general_balanced": [
+    0.8506380041995213,
+    0.8508827315487815,
+    0.7160465275636414,
+    0.6960425140351134,
+    0.8515618499429785,
+    0.826745273091249
+   ],
+   "general_n": [
+    4347,
+    2162
+   ],
+   "more": {
+    "both_delta_half95": [
+     [
+      -0.2544378698224852,
+      0.0,
+      0.11116268922240317,
+      0.19128274825742053,
+      -0.24362116641528403,
+      0.046266092784541225
+     ],
+     [
+      -0.026143790849673203,
+      0.0,
+      0.33675384109258466,
+      0.46657225199862185,
+      -0.020381328073635768,
+      0.20332562665726184
+     ]
+    ],
+    "both_delta_joint95": [
+     [
+      0.0,
+      0.026143790849673203,
+      0.19605547620905803,
+      0.2682833442362407,
+      0.0,
+      0.10232192367522656
+     ],
+     [
+      0.0,
+      0.2544378698224852,
+      0.5156079246294178,
+      0.6454961126070397,
+      0.02564102564102564,
+      0.42228138217681105
+     ]
+    ],
+    "context_minus_half95": [
+     -0.027900097396959294,
+     0.06670337467641152
+    ],
+    "group_mean": [
+     [
+      0.6588944340595647,
+      0.6588944340595647,
+      0.6588944340595647,
+      0.6759837265776021,
+      0.6685578209423331,
+      0.6679446823665786
+     ],
+     [
+      0.0030165912518853697,
+      0.13073829137177553,
+      0.3469026470522637,
+      0.45359457235615747,
+      0.011563599798893915,
+      0.2518996615979882
+     ],
+     [
+      0.48944193061840124,
+      0.5555652241172603,
+      0.6192730383512554,
+      0.6727033260803108,
+      0.4937154348919055,
+      0.5949284250189227
+     ],
+     [
+      0.1156982192057158,
+      0.11569821957795888,
+      0.1156982217209335,
+      0.3525353140032567,
+      0.1189028531630347,
+      0.19570220327191487
+     ],
+     [
+      0.9728506787330317,
+      0.8496538654909696,
+      0.5447407825979831,
+      0.4382175074483066,
+      0.9643036701860231,
+      0.686057526841869
+     ]
+    ],
+    "groups": 13,
+    "rank_delta_half95": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      -0.027900097396959294,
+      -0.019564136648552725,
+      -0.01791280710714747
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.06670337467641152,
+      0.055128205128205154,
+      0.043567733512151804
+     ]
+    ],
+    "spelling_mean": [
+     [
+      0.6588944340595647,
+      0.6588944340595647,
+      0.6588944340595647,
+      0.6759837265776021,
+      0.6685578209423331,
+      0.6679446823665788
+     ],
+     [
+      0.0030165912518853697,
+      0.1307382913717755,
+      0.34690264705226365,
+      0.45359457235615747,
+      0.011563599798893915,
+      0.25189966159798816
+     ],
+     [
+      0.4894419306184012,
+      0.5555652241172603,
+      0.6192730383512551,
+      0.6727033260803108,
+      0.49371543489190545,
+      0.5949284250189227
+     ],
+     [
+      0.1156982192057158,
+      0.11569821957795887,
+      0.1156982217209335,
+      0.35253531400325666,
+      0.11890285316303467,
+      0.19570220327191487
+     ],
+     [
+      0.9728506787330317,
+      0.8496538654909696,
+      0.5447407825979832,
+      0.43821750744830645,
+      0.9643036701860231,
+      0.686057526841869
+     ]
+    ],
+    "spelling_rank95": [
+     [
+      0.5266557446903204,
+      0.5266557446903204,
+      0.5266557446903204,
+      0.527905398440137,
+      0.5366941357541489,
+      0.5397896525735443
+     ],
+     [
+      0.7956122056565875,
+      0.7956122056565875,
+      0.7956122056565875,
+      0.8168789504824586,
+      0.7978519572007123,
+      0.7986099957734573
+     ]
+    ],
+    "spellings": 13
+   },
+   "pairs": 1019,
+   "rows": [
+    "ranking",
+    "both",
+    "balanced",
+    "margin",
+    "same_side"
+   ],
+   "sites": 525,
+   "training": [
+    [
+     24750,
+     4490
+    ],
+    [
+     24542,
+     4631
+    ],
+    [
+     24506,
+     4527
+    ],
+    [
+     24350,
+     4424
+    ],
+    [
+     24104,
+     4728
+    ],
+    [
+     30563,
+     5700
+    ]
+   ]
+  },
+  "fixed": {
+   "correct_position": 80,
+   "donor": {
+    "after": 9,
+    "changes": 68,
+    "correct_switch": 38,
+    "follows": 54,
+    "own": 54
+   },
+   "groups": 20,
+   "routed": 80,
+   "rows": 80,
+   "stats": {
+    "alternative_combined": {
+     "affirmative": 8,
+     "both": 18,
+     "both_polarities": 8,
+     "changed": 33,
+     "consistent": 80,
+     "correct": 53,
+     "emitted": 80,
+     "flip": 53,
+     "negative": 10,
+     "original_repeated": 0,
+     "selected": 53
+    },
+    "alternative_context": {
+     "affirmative": 9,
+     "both": 19,
+     "both_polarities": 7,
+     "changed": 33,
+     "consistent": 80,
+     "correct": 54,
+     "emitted": 80,
+     "flip": 54,
+     "negative": 10,
+     "original_repeated": 0,
+     "selected": 54
+    },
+    "alternative_frequency": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 80,
+     "correct": 30,
+     "emitted": 80,
+     "flip": 30,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 30
+    },
+    "alternative_gate": {
+     "affirmative": 8,
+     "both": 19,
+     "both_polarities": 8,
+     "changed": 34,
+     "consistent": 80,
+     "correct": 54,
+     "emitted": 80,
+     "flip": 54,
+     "negative": 11,
+     "original_repeated": 0,
+     "selected": 54
+    },
+    "alternative_gate_only": {
+     "affirmative": 1,
+     "both": 3,
+     "both_polarities": 1,
+     "changed": 7,
+     "consistent": 80,
+     "correct": 35,
+     "emitted": 80,
+     "flip": 35,
+     "negative": 2,
+     "original_repeated": 0,
+     "selected": 35
+    },
+    "alternative_other_lexemes": {
+     "affirmative": 7,
+     "both": 17,
+     "both_polarities": 7,
+     "changed": 29,
+     "consistent": 80,
+     "correct": 52,
+     "emitted": 80,
+     "flip": 52,
+     "negative": 10,
+     "original_repeated": 0,
+     "selected": 52
+    },
+    "alternative_raw_prior": {
+     "affirmative": 8,
+     "both": 19,
+     "both_polarities": 8,
+     "changed": 34,
+     "consistent": 80,
+     "correct": 54,
+     "emitted": 80,
+     "flip": 54,
+     "negative": 11,
+     "original_repeated": 0,
+     "selected": 54
+    },
+    "alternative_shuffled": {
+     "affirmative": 4,
+     "both": 5,
+     "both_polarities": 1,
+     "changed": 23,
+     "consistent": 80,
+     "correct": 26,
+     "emitted": 80,
+     "flip": 26,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 26
+    },
+    "full_combined": {
+     "affirmative": 3,
+     "both": 8,
+     "both_polarities": 3,
+     "changed": 30,
+     "consistent": 56,
+     "correct": 39,
+     "emitted": 56,
+     "flip": 39,
+     "negative": 5,
+     "original_repeated": 0,
+     "selected": 39
+    },
+    "full_context": {
+     "affirmative": 4,
+     "both": 10,
+     "both_polarities": 3,
+     "changed": 31,
+     "consistent": 54,
+     "correct": 40,
+     "emitted": 54,
+     "flip": 40,
+     "negative": 6,
+     "original_repeated": 0,
+     "selected": 40
+    },
+    "full_frequency": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 52,
+     "correct": 18,
+     "emitted": 52,
+     "flip": 18,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 18
+    },
+    "full_gate": {
+     "affirmative": 3,
+     "both": 9,
+     "both_polarities": 3,
+     "changed": 29,
+     "consistent": 54,
+     "correct": 39,
+     "emitted": 54,
+     "flip": 39,
+     "negative": 6,
+     "original_repeated": 0,
+     "selected": 39
+    },
+    "full_gate_only": {
+     "affirmative": 1,
+     "both": 2,
+     "both_polarities": 1,
+     "changed": 13,
+     "consistent": 53,
+     "correct": 23,
+     "emitted": 53,
+     "flip": 23,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 23
+    },
+    "full_other_lexemes": {
+     "affirmative": 7,
+     "both": 17,
+     "both_polarities": 7,
+     "changed": 29,
+     "consistent": 78,
+     "correct": 52,
+     "emitted": 78,
+     "flip": 52,
+     "negative": 10,
+     "original_repeated": 0,
+     "selected": 52
+    },
+    "full_raw_prior": {
+     "affirmative": 3,
+     "both": 6,
+     "both_polarities": 2,
+     "changed": 30,
+     "consistent": 51,
+     "correct": 37,
+     "emitted": 51,
+     "flip": 37,
+     "negative": 3,
+     "original_repeated": 0,
+     "selected": 37
+    },
+    "full_shuffled": {
+     "affirmative": 2,
+     "both": 2,
+     "both_polarities": 0,
+     "changed": 20,
+     "consistent": 54,
+     "correct": 16,
+     "emitted": 54,
+     "flip": 16,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 16
+    },
+    "original": {
+     "affirmative": 20,
+     "both": 40,
+     "both_polarities": 20,
+     "changed": 0,
+     "consistent": 80,
+     "correct": 80,
+     "emitted": 80,
+     "flip": 80,
+     "negative": 20,
+     "original_repeated": 0,
+     "selected": null
+    }
+   }
+  },
+  "fixed_second": {
+   "correct_position": 80,
+   "donor": {
+    "after": 30,
+    "changes": 22,
+    "correct_switch": 6,
+    "follows": 38,
+    "own": 38
+   },
+   "groups": 20,
+   "routed": 80,
+   "rows": 80,
+   "stats": {
+    "alternative_balanced": {
+     "affirmative": 3,
+     "both": 7,
+     "both_polarities": 2,
+     "changed": 13,
+     "consistent": 80,
+     "correct": 39,
+     "emitted": 80,
+     "flip": 39,
+     "negative": 4,
+     "original_repeated": 0,
+     "selected": 39
+    },
+    "alternative_calibrated": {
+     "affirmative": 1,
+     "both": 3,
+     "both_polarities": 1,
+     "changed": 11,
+     "consistent": 80,
+     "correct": 38,
+     "emitted": 80,
+     "flip": 38,
+     "negative": 2,
+     "original_repeated": 0,
+     "selected": 38
+    },
+    "alternative_context_only": {
+     "affirmative": 4,
+     "both": 10,
+     "both_polarities": 3,
+     "changed": 23,
+     "consistent": 80,
+     "correct": 43,
+     "emitted": 80,
+     "flip": 43,
+     "negative": 6,
+     "original_repeated": 0,
+     "selected": 43
+    },
+    "alternative_gloss_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 80,
+     "correct": 32,
+     "emitted": 80,
+     "flip": 32,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 32
+    },
+    "alternative_mixed_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 80,
+     "correct": 30,
+     "emitted": 80,
+     "flip": 30,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 30
+    },
+    "alternative_natural_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 80,
+     "correct": 32,
+     "emitted": 80,
+     "flip": 32,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 32
+    },
+    "alternative_rotated": {
+     "affirmative": 1,
+     "both": 2,
+     "both_polarities": 0,
+     "changed": 11,
+     "consistent": 80,
+     "correct": 33,
+     "emitted": 80,
+     "flip": 33,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 33
+    },
+    "alternative_trained_prior": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 80,
+     "correct": 32,
+     "emitted": 80,
+     "flip": 32,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 32
+    },
+    "full_balanced": {
+     "affirmative": 2,
+     "both": 3,
+     "both_polarities": 1,
+     "changed": 14,
+     "consistent": 48,
+     "correct": 21,
+     "emitted": 48,
+     "flip": 21,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 21
+    },
+    "full_calibrated": {
+     "affirmative": 0,
+     "both": 1,
+     "both_polarities": 0,
+     "changed": 13,
+     "consistent": 49,
+     "correct": 22,
+     "emitted": 49,
+     "flip": 22,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 22
+    },
+    "full_context_only": {
+     "affirmative": 0,
+     "both": 2,
+     "both_polarities": 0,
+     "changed": 24,
+     "consistent": 53,
+     "correct": 28,
+     "emitted": 53,
+     "flip": 28,
+     "negative": 2,
+     "original_repeated": 0,
+     "selected": 28
+    },
+    "full_gloss_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 44,
+     "correct": 18,
+     "emitted": 44,
+     "flip": 18,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 18
+    },
+    "full_mixed_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 52,
+     "correct": 18,
+     "emitted": 52,
+     "flip": 18,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 18
+    },
+    "full_natural_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 44,
+     "correct": 14,
+     "emitted": 44,
+     "flip": 14,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 14
+    },
+    "full_rotated": {
+     "affirmative": 0,
+     "both": 1,
+     "both_polarities": 0,
+     "changed": 9,
+     "consistent": 49,
+     "correct": 20,
+     "emitted": 49,
+     "flip": 20,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 20
+    },
+    "full_trained_prior": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 44,
+     "correct": 16,
+     "emitted": 44,
+     "flip": 16,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 16
+    },
+    "original": {
+     "affirmative": 20,
+     "both": 40,
+     "both_polarities": 20,
+     "changed": 0,
+     "consistent": 80,
+     "correct": 80,
+     "emitted": 80,
+     "flip": 80,
+     "negative": 20,
+     "original_repeated": 0,
+     "selected": null
+    }
+   }
+  },
+  "grammar": {
+   "changes": 0,
+   "correct": 253,
+   "forms": [
+    [
+     "answer",
+     "answered"
+    ],
+    [
+     "deliver",
+     "delivered"
+    ],
+    [
+     "manage",
+     "managed"
+    ],
+    [
+     "place",
+     "placed"
+    ],
+    [
+     "save",
+     "saved"
+    ]
+   ],
+   "gained": 0,
+   "lost": 0,
+   "nat_correct": 253,
+   "produced": 509
+  },
+  "intrinsic": {
+   "all_triples": 8535,
+   "comparison": [
+    {
+     "changes": 0,
+     "means": [
+      [
+       0.06035159765600138,
+       0.7707521081895238,
+       23.942238267148014
+      ],
+      [
+       -0.006316133966340777,
+       0.922794055573713,
+       23.942238267148014
+      ]
+     ],
+     "micro": [
+      0.5317594586281145,
+      0.538988003691172,
+      0.53099046447247
+     ],
+     "rate": [
+      0.5194390771660758,
+      0.5352545884833169,
+      0.5208349030960417
+     ],
+     "residual_vs_archived95": [
+      -0.00702330047613734,
+      0.03936320760915371
+     ],
+     "step": 0
+    },
+    {
+     "changes": 0,
+     "means": [
+      [
+       0.21264069114861156,
+       0.708796580505014,
+       23.942238267148014
+      ],
+      [
+       -0.003090953542853238,
+       0.93015740902479,
+       23.942238267148014
+      ]
+     ],
+     "micro": [
+      0.540218394340203,
+      0.5386804060289142,
+      0.5394494001845586
+     ],
+     "rate": [
+      0.5507916318621006,
+      0.540327458064934,
+      0.539451307742249
+     ],
+     "residual_vs_archived95": [
+      -0.03481416290028565,
+      0.014108381995178092
+     ],
+     "step": 1
+    },
+    {
+     "changes": 0,
+     "means": [
+      [
+       0.31710689442053186,
+       0.6951304682755729,
+       23.942238267148014
+      ],
+      [
+       -0.0048270571380115744,
+       0.9122417645828022,
+       23.942238267148014
+      ]
+     ],
+     "micro": [
+      0.5383728083666565,
+      0.5452937557674562,
+      0.5417563826514918
+     ],
+     "rate": [
+      0.5249429594529288,
+      0.5429210647991074,
+      0.5312951051036314
+     ],
+     "residual_vs_archived95": [
+      -0.005112689932377912,
+      0.04110406570033441
+     ],
+     "step": 8
+    }
+   ],
+   "cosine_advantage": [
+    0.02553728152668251,
+    0.01361323311249791,
+    0.04724706966114929,
+    0.046707857079419796,
+    0.044107090798918266,
+    0.04307105636979206,
+    0.04151433917323787,
+    0.041100561411213356,
+    0.04176732524519093,
+    0.04228664888900284
+   ],
+   "deteriorated": 152,
+   "docs": 66,
+   "families": 327,
+   "final95": [
+    0.49624263539911434,
+    0.5531738871210713
+   ],
+   "final_margin95": [
+    0.016572697687993528,
+    0.06751535292663464
+   ],
+   "final_margin_minus_raw95": [
+    -0.0014410489174213766,
+    0.03514426156981037
+   ],
+   "final_minus_four95": [
+    -0.024061269849259596,
+    0.0001305945459651249
+   ],
+   "final_minus_initial95": [
+    -0.023361860329578654,
+    0.03520485800754017
+   ],
+   "final_minus_raw95": [
+    -0.04127549534409235,
+    0.008328661977498996
+   ],
+   "first95": [
+    0.5230456735034507,
+    0.578746871323925
+   ],
+   "first_to_final95": [
+    -0.04479699662966661,
+    -0.006763459739558136
+   ],
+   "hits": [
+    0.541981574295594,
+    0.5194390771660758,
+    0.5507916318621006,
+    0.546258146150361,
+    0.5412784179549703,
+    0.5368084195248823,
+    0.5334373796171613,
+    0.5258060722154583,
+    0.532289516628551,
+    0.5249429594529288
+   ],
+   "improved": 163,
+   "micro": [
+    0.5425253768071363,
+    0.5317594586281145,
+    0.540218394340203,
+    0.5423715779760074,
+    0.5385266071977853,
+    0.5397569978468164,
+    0.5380652107043986,
+    0.537603814211012,
+    0.5392956013534297,
+    0.5383728083666565
+   ],
+   "names": [
+    "raw",
+    "stage0",
+    "stage1",
+    "stage2",
+    "stage3",
+    "stage4",
+    "stage5",
+    "stage6",
+    "stage7",
+    "stage8"
+   ],
+   "protocol": {
+    "channels": [
+     "positive24",
+     "residual24",
+     "dense"
+    ],
+    "measure": [
+     "off_diag_cosine",
+     "alignment",
+     "nonzero"
+    ],
+    "primary": "spelling macro cosine ordering on the same 6502-triplet development slice. Random initial basis as control. No fit.",
+    "stability": [
+     [
+      [
+       3.9558857679367065e-05,
+       16,
+       0,
+       0
+      ],
+      [
+       4.4815242290496826e-05,
+       12,
+       0,
+       0
+      ],
+      [
+       4.4815242290496826e-05,
+       8,
+       0,
+       0
+      ]
+     ],
+     [
+      [
+       2.131238579750061e-05,
+       12,
+       0,
+       0
+      ],
+      [
+       2.72504985332489e-05,
+       9,
+       0,
+       0
+      ],
+      [
+       2.72504985332489e-05,
+       9,
+       0,
+       0
+      ]
+     ],
+     [
+      [
+       1.932680606842041e-05,
+       8,
+       0,
+       0
+      ],
+      [
+       1.932680606842041e-05,
+       9,
+       0,
+       0
+      ],
+      [
+       1.7354264855384827e-05,
+       1,
+       0,
+       0
+      ]
+     ]
+    ],
+    "steps": [
+     0,
+     1,
+     8
+    ]
+   },
+   "sites": 7479,
+   "spellings": 499,
+   "ties": [
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11
+   ],
+   "triples": 6502,
+   "unchanged": 184
+  },
+  "natural": {
+   "alternative": {
+    "all": {
+     "ceiling": 3718,
+     "damage": 446,
+     "delta_doc95_freq": [
+      -0.017597499996216685,
+      -0.0067442248075713605
+     ],
+     "delta_doc95_prior": [
+      -0.017597499996216685,
+      -0.0067442248075713605
+     ],
+     "delta_doc95_rotate": [
+      0.005909670769235801,
+      0.01227181817672317
+     ],
+     "docs": 32,
+     "flip": 1843,
+     "hits": [
+      2918,
+      2495,
+      2745,
+      2759,
+      2610,
+      2883,
+      2767,
+      2642
+     ],
+     "n": 12960,
+     "rescue": 287
+    },
+    "applicable": {
+     "ceiling": 3718,
+     "damage": 446,
+     "delta_doc95_freq": [
+      -0.029888813633561533,
+      -0.011357885560394281
+     ],
+     "delta_doc95_prior": [
+      -0.029888813633561533,
+      -0.011357885560394281
+     ],
+     "delta_doc95_rotate": [
+      0.010081864009456994,
+      0.020925402812169112
+     ],
+     "docs": 32,
+     "flip": 1843,
+     "hits": [
+      2918,
+      2495,
+      2745,
+      2759,
+      2610,
+      2883,
+      2767,
+      2642
+     ],
+     "n": 7606,
+     "rescue": 287
+    },
+    "changed": [
+     0.0,
+     0.582783080983343,
+     0.5201551875516346,
+     0.4867113298869093,
+     0.5313515352771062,
+     0.09369995973584828,
+     0.4680632855457986,
+     0.4877844706127517
+    ],
+    "groups": 380,
+    "multi": {
+     "ceiling": 2353,
+     "damage": 446,
+     "delta_doc95_freq": [
+      -0.05289790132939046,
+      -0.020273514475200587
+     ],
+     "delta_doc95_prior": [
+      -0.05289790132939046,
+      -0.020273514475200587
+     ],
+     "delta_doc95_rotate": [
+      0.018167825664123595,
+      0.036780988831482425
+     ],
+     "docs": 32,
+     "flip": 1843,
+     "hits": [
+      1553,
+      1130,
+      1380,
+      1394,
+      1245,
+      1518,
+      1402,
+      1277
+     ],
+     "n": 4282,
+     "rescue": 287
+    },
+    "paired": [
+     0.0,
+     0.05303111118173261,
+     0.06510518203112475,
+     0.06109111096931781,
+     0.047828611206118206,
+     0.00621059069028891,
+     0.06195783419596213,
+     0.04145342961000326
+    ],
+    "paired_supported": [
+     0.0,
+     0.1716766081148451,
+     0.1978334865813072,
+     0.1897204855627096,
+     0.15205332192729903,
+     0.0195481593036871,
+     0.19206171764998411,
+     0.13333636967026127
+    ],
+    "pairs": 10429,
+    "possible_groups": 176
+   },
+   "documents": 32,
+   "full": {
+    "all": {
+     "ceiling": 10392,
+     "damage": 1795,
+     "delta_doc95_freq": [
+      -0.07269900798511729,
+      -0.04111830306553086
+     ],
+     "delta_doc95_prior": [
+      -0.07269900798511729,
+      -0.04111830306553086
+     ],
+     "delta_doc95_rotate": [
+      0.019794060373977997,
+      0.031717359430545045
+     ],
+     "docs": 32,
+     "flip": 4187,
+     "hits": [
+      6868,
+      5116,
+      6148,
+      6134,
+      5760,
+      6561,
+      6129,
+      5801
+     ],
+     "n": 12960,
+     "rescue": 1061
+    },
+    "applicable": {
+     "ceiling": 10392,
+     "damage": 1795,
+     "delta_doc95_freq": [
+      -0.0860439476947784,
+      -0.04797420368426974
+     ],
+     "delta_doc95_prior": [
+      -0.0860439476947784,
+      -0.04797420368426974
+     ],
+     "delta_doc95_rotate": [
+      0.023250717463202716,
+      0.037342237810785016
+     ],
+     "docs": 32,
+     "flip": 4187,
+     "hits": [
+      6868,
+      5116,
+      6148,
+      6134,
+      5760,
+      6561,
+      6129,
+      5801
+     ],
+     "n": 11026,
+     "rescue": 1061
+    },
+    "changed": [
+     0.0,
+     0.732499245558316,
+     0.6460384028162685,
+     0.6214711508948357,
+     0.4319149181453017,
+     0.11060933058994639,
+     0.5990759084951236,
+     0.5909043179967305
+    ],
+    "groups": 666,
+    "multi": {
+     "ceiling": 8607,
+     "damage": 1795,
+     "delta_doc95_freq": [
+      -0.1054766149518582,
+      -0.058904082375887644
+     ],
+     "delta_doc95_prior": [
+      -0.1054766149518582,
+      -0.058904082375887644
+     ],
+     "delta_doc95_rotate": [
+      0.028945862988235867,
+      0.04539938396129412
+     ],
+     "docs": 32,
+     "flip": 4187,
+     "hits": [
+      5083,
+      3331,
+      4363,
+      4349,
+      3975,
+      4776,
+      4344,
+      4016
+     ],
+     "n": 8965,
+     "rescue": 1061
+    },
+    "paired": [
+     0.0,
+     0.10627646115158225,
+     0.12443764011328372,
+     0.11848011489751077,
+     0.04901584999009499,
+     0.016537774915352695,
+     0.11071090821806007,
+     0.07410255112188216
+    ],
+    "paired_supported": [
+     0.0,
+     0.11908644350092203,
+     0.13944087337400285,
+     0.1326748440120711,
+     0.05535321457167385,
+     0.018296903284660087,
+     0.12404244818175295,
+     0.08230815937105186
+    ],
+    "pairs": 15766,
+    "possible_groups": 610
+   },
+   "mapped": 12921,
+   "methods": [
+    "frequency",
+    "context",
+    "combined",
+    "gate",
+    "other_lexemes",
+    "gate_only",
+    "raw_prior",
+    "shuffled"
+   ]
+  },
+  "second": {
+   "correct_position": 80,
+   "donor": {
+    "after": 29,
+    "changes": 22,
+    "correct_switch": 6,
+    "follows": 38,
+    "own": 37
+   },
+   "groups": 20,
+   "routed": 80,
+   "rows": 80,
+   "stats": {
+    "alternative_balanced": {
+     "affirmative": 3,
+     "both": 7,
+     "both_polarities": 2,
+     "changed": 13,
+     "consistent": 79,
+     "correct": 38,
+     "emitted": 79,
+     "flip": 38,
+     "negative": 4,
+     "original_repeated": 0,
+     "selected": 39
+    },
+    "alternative_calibrated": {
+     "affirmative": 1,
+     "both": 3,
+     "both_polarities": 1,
+     "changed": 11,
+     "consistent": 79,
+     "correct": 37,
+     "emitted": 79,
+     "flip": 37,
+     "negative": 2,
+     "original_repeated": 0,
+     "selected": 38
+    },
+    "alternative_context_only": {
+     "affirmative": 3,
+     "both": 9,
+     "both_polarities": 3,
+     "changed": 23,
+     "consistent": 79,
+     "correct": 42,
+     "emitted": 79,
+     "flip": 43,
+     "negative": 6,
+     "original_repeated": 0,
+     "selected": 43
+    },
+    "alternative_gloss_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 79,
+     "correct": 31,
+     "emitted": 79,
+     "flip": 31,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 32
+    },
+    "alternative_mixed_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 79,
+     "correct": 29,
+     "emitted": 79,
+     "flip": 29,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 30
+    },
+    "alternative_natural_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 79,
+     "correct": 32,
+     "emitted": 79,
+     "flip": 32,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 32
+    },
+    "alternative_rotated": {
+     "affirmative": 1,
+     "both": 2,
+     "both_polarities": 0,
+     "changed": 11,
+     "consistent": 79,
+     "correct": 32,
+     "emitted": 79,
+     "flip": 32,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 33
+    },
+    "alternative_trained_prior": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 79,
+     "correct": 31,
+     "emitted": 79,
+     "flip": 31,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 32
+    },
+    "full_balanced": {
+     "affirmative": 2,
+     "both": 3,
+     "both_polarities": 1,
+     "changed": 14,
+     "consistent": 48,
+     "correct": 21,
+     "emitted": 48,
+     "flip": 21,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 21
+    },
+    "full_calibrated": {
+     "affirmative": 0,
+     "both": 1,
+     "both_polarities": 0,
+     "changed": 13,
+     "consistent": 49,
+     "correct": 22,
+     "emitted": 49,
+     "flip": 22,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 22
+    },
+    "full_context_only": {
+     "affirmative": 0,
+     "both": 2,
+     "both_polarities": 0,
+     "changed": 24,
+     "consistent": 52,
+     "correct": 27,
+     "emitted": 52,
+     "flip": 28,
+     "negative": 2,
+     "original_repeated": 0,
+     "selected": 28
+    },
+    "full_gloss_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 44,
+     "correct": 18,
+     "emitted": 44,
+     "flip": 18,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 18
+    },
+    "full_mixed_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 52,
+     "correct": 18,
+     "emitted": 52,
+     "flip": 18,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 18
+    },
+    "full_natural_counts": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 44,
+     "correct": 14,
+     "emitted": 44,
+     "flip": 14,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 14
+    },
+    "full_rotated": {
+     "affirmative": 0,
+     "both": 1,
+     "both_polarities": 0,
+     "changed": 9,
+     "consistent": 49,
+     "correct": 20,
+     "emitted": 49,
+     "flip": 20,
+     "negative": 1,
+     "original_repeated": 0,
+     "selected": 20
+    },
+    "full_trained_prior": {
+     "affirmative": 0,
+     "both": 0,
+     "both_polarities": 0,
+     "changed": 0,
+     "consistent": 44,
+     "correct": 16,
+     "emitted": 44,
+     "flip": 16,
+     "negative": 0,
+     "original_repeated": 0,
+     "selected": 16
+    },
+    "original": {
+     "affirmative": 19,
+     "both": 39,
+     "both_polarities": 19,
+     "changed": 0,
+     "consistent": 79,
+     "correct": 79,
+     "emitted": 79,
+     "flip": 79,
+     "negative": 20,
+     "original_repeated": 0,
+     "selected": null
+    }
+   }
+  },
+  "source": {
+   "ambiguous": 32635,
+   "comparisons": 137611,
+   "exact_train": 0,
+   "excluded": 491,
+   "folds": [
+    8303,
+    7654,
+    7696,
+    7813,
+    7562
+   ],
+   "frequency_changes": {
+    "alternative": [
+     53,
+     24
+    ],
+    "full": [
+     6,
+     6
+    ]
+   },
+   "gloss": 192482,
+   "scope": "fixed train-derived inventory. Only the natural evidence statistics are excluded by document. Selection of alternatives uses all training annotations.",
+   "sign_agreement": true,
+   "train_docs": 154,
+   "used": 39028
+  },
+  "support": {
+   "alternative_multi": 928,
+   "locations": 232001,
+   "multi": 3832,
+   "pairs": 16912,
+   "senses": 14292,
+   "sources": [
+    39519,
+    192482
+   ],
+   "valid": 4700,
+   "words": 8232
+  },
+  "weighted": {
+   "alternative": {
+    "all": {
+     "ceiling": 3718,
+     "damage": 148,
+     "delta_doc95_freq": [
+      -0.002922934979375881,
+      0.004431290942811491
+     ],
+     "delta_doc95_prior": [
+      -0.0019064506443859615,
+      0.0045311007246359395
+     ],
+     "delta_doc95_rotate": [
+      -7.528171463842328e-05,
+      0.004255436643548204
+     ],
+     "docs": 32,
+     "flip": 805,
+     "hits": [
+      2920,
+      2710,
+      2792,
+      2914,
+      2931,
+      2904,
+      2470,
+      2889
+     ],
+     "n": 12960,
+     "rescue": 159
+    },
+    "applicable": {
+     "ceiling": 3718,
+     "damage": 148,
+     "delta_doc95_freq": [
+      -0.005032282550613448,
+      0.0073433572150273805
+     ],
+     "delta_doc95_prior": [
+      -0.003299077942755961,
+      0.0075690623134228915
+     ],
+     "delta_doc95_rotate": [
+      -0.00012892206227876207,
+      0.0071604557045501244
+     ],
+     "docs": 32,
+     "flip": 805,
+     "hits": [
+      2920,
+      2710,
+      2792,
+      2914,
+      2931,
+      2904,
+      2470,
+      2889
+     ],
+     "n": 7606,
+     "rescue": 159
+    },
+    "changed": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.16038285645935513,
+     0.1496497720775672,
+     0.5176313932522445,
+     0.24347434702675746
+    ],
+    "groups": 380,
+    "multi": {
+     "ceiling": 2353,
+     "damage": 148,
+     "delta_doc95_freq": [
+      -0.009195508041747295,
+      0.01288510125124825
+     ],
+     "delta_doc95_prior": [
+      -0.005947099353586708,
+      0.013240558533242259
+     ],
+     "delta_doc95_rotate": [
+      -0.0002300027266021597,
+      0.012603079079417812
+     ],
+     "docs": 32,
+     "flip": 805,
+     "hits": [
+      1555,
+      1345,
+      1427,
+      1549,
+      1566,
+      1539,
+      1105,
+      1524
+     ],
+     "n": 4282,
+     "rescue": 159
+    },
+    "paired": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.022580952296144822,
+     0.013485377390743762,
+     0.05385420613826546,
+     0.03270948776965222
+    ],
+    "paired_supported": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.07762133913689591,
+     0.04515581495059192,
+     0.1600657257326941,
+     0.1152227530171198
+    ],
+    "pairs": 10429,
+    "possible_groups": 176
+   },
+   "documents": 32,
+   "full": {
+    "all": {
+     "ceiling": 10392,
+     "damage": 464,
+     "delta_doc95_freq": [
+      0.0032812426064693584,
+      0.020958936939650084
+     ],
+     "delta_doc95_prior": [
+      0.0018142552863328178,
+      0.011292165620639805
+     ],
+     "delta_doc95_rotate": [
+      0.002921498837472656,
+      0.0096038039203764
+     ],
+     "docs": 32,
+     "flip": 1564,
+     "hits": [
+      6868,
+      6232,
+      6340,
+      6936,
+      7019,
+      6938,
+      5110,
+      6886
+     ],
+     "n": 12960,
+     "rescue": 615
+    },
+    "applicable": {
+     "ceiling": 10392,
+     "damage": 464,
+     "delta_doc95_freq": [
+      0.003866226683360085,
+      0.024389542525440677
+     ],
+     "delta_doc95_prior": [
+      0.0021479713304062595,
+      0.013182433872076252
+     ],
+     "delta_doc95_rotate": [
+      0.0034266434247721095,
+      0.011264718442397351
+     ],
+     "docs": 32,
+     "flip": 1564,
+     "hits": [
+      6868,
+      6232,
+      6340,
+      6936,
+      7019,
+      6938,
+      5110,
+      6886
+     ],
+     "n": 11026,
+     "rescue": 615
+    },
+    "changed": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.16409998434144302,
+     0.169387620835148,
+     0.5756399700781464,
+     0.20936725289160762
+    ],
+    "groups": 666,
+    "multi": {
+     "ceiling": 8607,
+     "damage": 464,
+     "delta_doc95_freq": [
+      0.004712128074826926,
+      0.030027352668747308
+     ],
+     "delta_doc95_prior": [
+      0.0026508114111672048,
+      0.0161570309136067
+     ],
+     "delta_doc95_rotate": [
+      0.004268555973937678,
+      0.013721770760426452
+     ],
+     "docs": 32,
+     "flip": 1564,
+     "hits": [
+      5083,
+      4447,
+      4555,
+      5151,
+      5234,
+      5153,
+      3325,
+      5101
+     ],
+     "n": 8965,
+     "rescue": 615
+    },
+    "paired": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03888864861170976,
+     0.0271607466565772,
+     0.08794516645811674,
+     0.05136166807263417
+    ],
+    "paired_supported": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.04401388160749117,
+     0.02991703630070483,
+     0.09791911156815349,
+     0.05782029806315063
+    ],
+    "pairs": 15766,
+    "possible_groups": 610
+   },
+   "mapped": 12921,
+   "methods": [
+    "mixed_counts",
+    "natural_counts",
+    "gloss_counts",
+    "trained_prior",
+    "calibrated",
+    "rotated",
+    "context_only",
+    "balanced"
+   ]
+  }
+ }
+}

@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**21 December 2026** | [Contextual meaning](docs/2026-12-21/context-blend.md) | [Study package](studies/context-blend/README.md)
+
 **21 December 2026** | [Transfer roles and word senses](docs/2026-12-21/transfer-roles.md) | [Study package](studies/transfer-roles/README.md)
 
 **21 December 2026** | [Anchor learning and transaction roles](docs/2026-12-21/anchor-trajectory.md) | [Study package](studies/anchor-trajectory/README.md)
