@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**21 December 2026** | [Context and English output](docs/2026-12-21/context-output.md) | [Study package](studies/context-output/README.md)
+
 **21 December 2026** | [Four-document sense matching](docs/2026-12-21/four-documents.md) | [Study package](studies/four-documents/README.md)
 
 **21 December 2026** | [Contextual meaning](docs/2026-12-21/context-blend.md) | [Study package](studies/context-blend/README.md)
