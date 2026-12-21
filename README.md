@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**21 December 2026** | [Document-fold precision study](docs/2026-12-21/clause-precision.md) | [Study package](studies/clause-precision/README.md)
+
 **21 December 2026** | [Clause transfer and recipient roles](docs/2026-12-21/clause-scope.md) | [Study package](studies/clause-scope/README.md)
 
 **21 December 2026** | [Clause ownership and separate negation](docs/2026-12-21/clause-graph.md) | [Study package](studies/clause-graph/README.md)
