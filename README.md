@@ -1,5 +1,7 @@
 # FDT · English event representations and semantic generation
 
+**21 December 2026** | [Clause transfer and recipient roles](docs/2026-12-21/clause-scope.md) | [Study package](studies/clause-scope/README.md)
+
 **21 December 2026** | [Clause ownership and separate negation](docs/2026-12-21/clause-graph.md) | [Study package](studies/clause-graph/README.md)
 
 **17 December 2026** | [Anchor membership and contextual sense discrimination](docs/2026-12-17/anchor-sense.md) | [Study package](studies/anchor-sense/README.md)

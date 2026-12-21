@@ -1,0 +1,9 @@
+# Directed clauses, recipient roles and long insertions
+
+The frozen parser's argument and attachment scores feed three lightweight classifiers fitted on English EWT training sentences. A six-role output links a matrix speaker and predicate with a marker and a child event. Local modifiers and a bounded subordinate graph have independent interventions. Exact memory and diffusion were disabled.
+
+The existing EWT panels went from 6 correct out of 7 predictions to 16 out of 33, with 27 reference links. The first LinES development comparison went from 1 of 2 to 3 of 14, with 8 reference links. The increase in false positives limits deployment. The final EWT reader reproduced a whole normalized sentence with the intended link once. The 160/160 intervention study used a restricted authored grammar and known token boundaries.
+
+Run `python verify.py` here for offline file and aggregate checks. See [the technical report](../../docs/2026-12-21/clause-scope.md) for denominators, attribution, negative controls and limitations. The study snapshot includes source from successful local experiments. The workers depend on prior local assets and immutable proposal paths. Stopped drafts, private checkpoints and corpus files are excluded. V1477 and V1490 include local equality checks against preserved interrupted drafts. This directory is intended for inspection and verification of the aggregate evidence.
+
+English LinES by Lars Ahrenberg and the UD contributors was used locally under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [LinES r2.17](https://github.com/UniversalDependencies/UD_English-LinES/tree/r2.17) and [English EWT](https://universaldependencies.org/treebanks/en_ewt/index.html). Only development material was added in this study. Scoring used integer-token forms with exact lowercase sentence deduplication.
