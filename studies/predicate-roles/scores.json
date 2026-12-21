@@ -1,0 +1,3634 @@
+{
+ "cross": {
+  "mode0_full": {
+   "bothPairs": 4,
+   "by": {
+    "beat": [
+     4,
+     0,
+     12,
+     0
+    ],
+    "break": [
+     10,
+     2,
+     0,
+     4
+    ],
+    "cast": [
+     8,
+     6,
+     2,
+     0
+    ],
+    "catch": [
+     8,
+     0,
+     0,
+     8
+    ],
+    "cut": [
+     8,
+     0,
+     0,
+     8
+    ],
+    "hold": [
+     0,
+     8,
+     8,
+     0
+    ],
+    "issue": [
+     4,
+     0,
+     0,
+     12
+    ],
+    "lift": [
+     8,
+     0,
+     0,
+     8
+    ],
+    "plant": [
+     0,
+     0,
+     8,
+     8
+    ],
+    "ring": [
+     8,
+     8,
+     0,
+     0
+    ],
+    "sign": [
+     12,
+     0,
+     4,
+     0
+    ],
+    "strike": [
+     8,
+     0,
+     0,
+     8
+    ]
+   },
+   "cross": [
+    78,
+    24,
+    34,
+    56
+   ],
+   "lex": 80,
+   "lexPairs": 4,
+   "sense": 90,
+   "sensePairs": 16,
+   "variants": [
+    [
+     0,
+     10,
+     2,
+     0,
+     4
+    ],
+    [
+     1,
+     8,
+     0,
+     0,
+     8
+    ],
+    [
+     2,
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     3,
+     4,
+     0,
+     12,
+     0
+    ],
+    [
+     4,
+     12,
+     0,
+     4,
+     0
+    ],
+    [
+     5,
+     8,
+     0,
+     0,
+     8
+    ],
+    [
+     6,
+     8,
+     0,
+     0,
+     8
+    ],
+    [
+     7,
+     0,
+     8,
+     8,
+     0
+    ],
+    [
+     8,
+     8,
+     8,
+     0,
+     0
+    ],
+    [
+     9,
+     4,
+     0,
+     0,
+     12
+    ],
+    [
+     10,
+     8,
+     6,
+     2,
+     0
+    ],
+    [
+     11,
+     8,
+     0,
+     0,
+     8
+    ]
+   ]
+  },
+  "mode0_previous": {
+   "bothPairs": 0,
+   "by": {
+    "beat": [
+     10,
+     1,
+     2,
+     3
+    ],
+    "break": [
+     11,
+     5,
+     0,
+     0
+    ],
+    "cast": [
+     10,
+     6,
+     0,
+     0
+    ],
+    "catch": [
+     13,
+     2,
+     1,
+     0
+    ],
+    "cut": [
+     8,
+     5,
+     0,
+     3
+    ],
+    "hold": [
+     9,
+     0,
+     7,
+     0
+    ],
+    "issue": [
+     8,
+     1,
+     0,
+     7
+    ],
+    "lift": [
+     8,
+     0,
+     0,
+     8
+    ],
+    "plant": [
+     7,
+     1,
+     8,
+     0
+    ],
+    "ring": [
+     8,
+     8,
+     0,
+     0
+    ],
+    "sign": [
+     8,
+     0,
+     8,
+     0
+    ],
+    "strike": [
+     12,
+     4,
+     0,
+     0
+    ]
+   },
+   "cross": [
+    112,
+    33,
+    26,
+    21
+   ],
+   "lex": 54,
+   "lexPairs": 1,
+   "sense": 47,
+   "sensePairs": 0,
+   "variants": [
+    [
+     0,
+     11,
+     5,
+     0,
+     0
+    ],
+    [
+     1,
+     8,
+     0,
+     0,
+     8
+    ],
+    [
+     2,
+     7,
+     1,
+     8,
+     0
+    ],
+    [
+     3,
+     10,
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     8,
+     0,
+     8,
+     0
+    ],
+    [
+     5,
+     8,
+     5,
+     0,
+     3
+    ],
+    [
+     6,
+     13,
+     2,
+     1,
+     0
+    ],
+    [
+     7,
+     9,
+     0,
+     7,
+     0
+    ],
+    [
+     8,
+     8,
+     8,
+     0,
+     0
+    ],
+    [
+     9,
+     8,
+     1,
+     0,
+     7
+    ],
+    [
+     10,
+     10,
+     6,
+     0,
+     0
+    ],
+    [
+     11,
+     12,
+     4,
+     0,
+     0
+    ]
+   ]
+  },
+  "mode0_role": {
+   "bothPairs": 4,
+   "by": {
+    "beat": [
+     4,
+     0,
+     12,
+     0
+    ],
+    "break": [
+     12,
+     0,
+     0,
+     4
+    ],
+    "cast": [
+     13,
+     0,
+     3,
+     0
+    ],
+    "catch": [
+     8,
+     0,
+     0,
+     8
+    ],
+    "cut": [
+     4,
+     4,
+     0,
+     8
+    ],
+    "hold": [
+     0,
+     8,
+     8,
+     0
+    ],
+    "issue": [
+     4,
+     0,
+     0,
+     12
+    ],
+    "lift": [
+     8,
+     0,
+     0,
+     8
+    ],
+    "plant": [
+     0,
+     0,
+     8,
+     8
+    ],
+    "ring": [
+     8,
+     8,
+     0,
+     0
+    ],
+    "sign": [
+     12,
+     0,
+     4,
+     0
+    ],
+    "strike": [
+     8,
+     4,
+     0,
+     4
+    ]
+   },
+   "cross": [
+    81,
+    24,
+    35,
+    52
+   ],
+   "lex": 76,
+   "lexPairs": 8,
+   "sense": 87,
+   "sensePairs": 16,
+   "variants": [
+    [
+     0,
+     12,
+     0,
+     0,
+     4
+    ],
+    [
+     1,
+     8,
+     0,
+     0,
+     8
+    ],
+    [
+     2,
+     0,
+     0,
+     8,
+     8
+    ],
+    [
+     3,
+     4,
+     0,
+     12,
+     0
+    ],
+    [
+     4,
+     12,
+     0,
+     4,
+     0
+    ],
+    [
+     5,
+     4,
+     4,
+     0,
+     8
+    ],
+    [
+     6,
+     8,
+     0,
+     0,
+     8
+    ],
+    [
+     7,
+     0,
+     8,
+     8,
+     0
+    ],
+    [
+     8,
+     8,
+     8,
+     0,
+     0
+    ],
+    [
+     9,
+     4,
+     0,
+     0,
+     12
+    ],
+    [
+     10,
+     13,
+     0,
+     3,
+     0
+    ],
+    [
+     11,
+     8,
+     4,
+     0,
+     4
+    ]
+   ]
+  },
+  "mode1_full": {
+   "bothPairs": 1,
+   "by": {
+    "beat": [
+     14,
+     0,
+     0,
+     2
+    ],
+    "break": [
+     16,
+     0,
+     0,
+     0
+    ],
+    "cast": [
+     13,
+     0,
+     0,
+     3
+    ],
+    "catch": [
+     16,
+     0,
+     0,
+     0
+    ],
+    "cut": [
+     9,
+     7,
+     0,
+     0
+    ],
+    "hold": [
+     12,
+     0,
+     4,
+     0
+    ],
+    "issue": [
+     4,
+     0,
+     6,
+     6
+    ],
+    "lift": [
+     12,
+     0,
+     4,
+     0
+    ],
+    "plant": [
+     12,
+     0,
+     4,
+     0
+    ],
+    "ring": [
+     12,
+     4,
+     0,
+     0
+    ],
+    "sign": [
+     12,
+     4,
+     0,
+     0
+    ],
+    "strike": [
+     12,
+     4,
+     0,
+     0
+    ]
+   },
+   "cross": [
+    144,
+    19,
+    18,
+    11
+   ],
+   "lex": 30,
+   "lexPairs": 1,
+   "sense": 29,
+   "sensePairs": 4,
+   "variants": [
+    [
+     0,
+     16,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     12,
+     0,
+     4,
+     0
+    ],
+    [
+     2,
+     12,
+     0,
+     4,
+     0
+    ],
+    [
+     3,
+     14,
+     0,
+     0,
+     2
+    ],
+    [
+     4,
+     12,
+     4,
+     0,
+     0
+    ],
+    [
+     5,
+     9,
+     7,
+     0,
+     0
+    ],
+    [
+     6,
+     16,
+     0,
+     0,
+     0
+    ],
+    [
+     7,
+     12,
+     0,
+     4,
+     0
+    ],
+    [
+     8,
+     12,
+     4,
+     0,
+     0
+    ],
+    [
+     9,
+     4,
+     0,
+     6,
+     6
+    ],
+    [
+     10,
+     13,
+     0,
+     0,
+     3
+    ],
+    [
+     11,
+     12,
+     4,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "grouped": {
+  "mode0_full": {
+   "all_correct_both": 14,
+   "all_correct_sense": 22,
+   "combinations": 48,
+   "inconsistent_correct_sense": 1,
+   "matched_both_per_4": [
+    34,
+    0,
+    0,
+    0,
+    14
+   ],
+   "number_with_4variants": 48,
+   "same_predicted_sense_4": 38
+  },
+  "mode0_previous": {
+   "all_correct_both": 3,
+   "all_correct_sense": 8,
+   "combinations": 48,
+   "inconsistent_correct_sense": 7,
+   "matched_both_per_4": [
+    41,
+    1,
+    1,
+    2,
+    3
+   ],
+   "number_with_4variants": 48,
+   "same_predicted_sense_4": 26
+  },
+  "mode0_role": {
+   "all_correct_both": 13,
+   "all_correct_sense": 21,
+   "combinations": 48,
+   "inconsistent_correct_sense": 1,
+   "matched_both_per_4": [
+    35,
+    0,
+    0,
+    0,
+    13
+   ],
+   "number_with_4variants": 48,
+   "same_predicted_sense_4": 44
+  },
+  "mode1_full": {
+   "all_correct_both": 1,
+   "all_correct_sense": 4,
+   "combinations": 48,
+   "inconsistent_correct_sense": 5,
+   "matched_both_per_4": [
+    43,
+    2,
+    1,
+    1,
+    1
+   ],
+   "number_with_4variants": 48,
+   "same_predicted_sense_4": 32
+  }
+ },
+ "runs": [
+  {
+   "adaptive_range": [
+    2245104981,
+    3286417408
+   ],
+   "all_gone": true,
+   "bytes": 141625934,
+   "completed": 20,
+   "linear_solves": 18,
+   "max_system_load": 65,
+   "min_available": 11538018304,
+   "min_commit": 29449797632,
+   "neural_updates": 0,
+   "seconds": 62.889999999897555,
+   "steps": 1276,
+   "stops": [
+    1803
+   ],
+   "successful_min_drive": 107289366528,
+   "successful_peak_private": 1183318016
+  },
+  {
+   "all_gone": true,
+   "bytes": 22991749,
+   "completed": 15,
+   "linear_solves": 0,
+   "max_system_load": 63,
+   "min_available": 12261732352,
+   "min_commit": 30131347456,
+   "neural_updates": 0,
+   "seconds": 38.079000000143424,
+   "steps": 371,
+   "stops": [
+    1819,
+    1823
+   ],
+   "successful_min_drive": 112052256768,
+   "successful_peak_private": 1209384960
+  }
+ ],
+ "summary": {
+  "controls": {
+   "contrast": {
+    "delta_ci": [
+     0.09375,
+     0.3489583333333333
+    ],
+    "loss": 1,
+    "tie": 2,
+    "win": 9
+   },
+   "english": {
+    "mode0_direct": {
+     "lemma": 75,
+     "missing": 6,
+     "new": {
+      "correct": 75,
+      "pairs": 12,
+      "per_polarity": [
+       37,
+       38
+      ],
+      "per_verb": [
+       4,
+       8,
+       4,
+       0,
+       0,
+       16,
+       4,
+       8,
+       8,
+       12,
+       3,
+       8
+      ],
+      "per_voice": [
+       37,
+       38
+      ]
+     },
+     "previous": 60
+    },
+    "mode0_full": {
+     "lemma": 80,
+     "missing": 8,
+     "new": {
+      "correct": 80,
+      "pairs": 4,
+      "per_polarity": [
+       39,
+       41
+      ],
+      "per_verb": [
+       6,
+       8,
+       8,
+       0,
+       0,
+       8,
+       8,
+       8,
+       8,
+       12,
+       6,
+       8
+      ],
+      "per_voice": [
+       40,
+       40
+      ]
+     },
+     "previous": 52
+    },
+    "mode0_global": {
+     "lemma": 32,
+     "missing": 6,
+     "new": {
+      "correct": 32,
+      "pairs": 4,
+      "per_polarity": [
+       16,
+       16
+      ],
+      "per_verb": [
+       4,
+       0,
+       0,
+       0,
+       0,
+       12,
+       0,
+       0,
+       8,
+       8,
+       0,
+       0
+      ],
+      "per_voice": [
+       16,
+       16
+      ]
+     },
+     "previous": 68
+    },
+    "mode0_previous": {
+     "lemma": 54,
+     "missing": 6,
+     "new": {
+      "correct": 54,
+      "pairs": 1,
+      "per_polarity": [
+       27,
+       27
+      ],
+      "per_verb": [
+       5,
+       8,
+       1,
+       4,
+       0,
+       8,
+       2,
+       0,
+       8,
+       8,
+       6,
+       4
+      ],
+      "per_voice": [
+       26,
+       28
+      ]
+     },
+     "previous": 60
+    },
+    "mode0_role": {
+     "lemma": 76,
+     "missing": 10,
+     "new": {
+      "correct": 76,
+      "pairs": 8,
+      "per_polarity": [
+       38,
+       38
+      ],
+      "per_verb": [
+       4,
+       8,
+       8,
+       0,
+       0,
+       12,
+       8,
+       8,
+       8,
+       12,
+       0,
+       8
+      ],
+      "per_voice": [
+       38,
+       38
+      ]
+     },
+     "previous": 56
+    },
+    "mode0_specific": {
+     "lemma": 68,
+     "missing": 8,
+     "new": {
+      "correct": 68,
+      "pairs": 0,
+      "per_polarity": [
+       34,
+       34
+      ],
+      "per_verb": [
+       4,
+       8,
+       4,
+       0,
+       8,
+       8,
+       4,
+       8,
+       8,
+       8,
+       0,
+       8
+      ],
+      "per_voice": [
+       34,
+       34
+      ]
+     },
+     "previous": 52
+    },
+    "mode0_swap_direct": {
+     "lemma": 24,
+     "missing": 6,
+     "new": {
+      "correct": 24,
+      "pairs": 0,
+      "per_polarity": [
+       12,
+       12
+      ],
+      "per_verb": [
+       0,
+       4,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       0,
+       8
+      ],
+      "per_voice": [
+       12,
+       12
+      ]
+     },
+     "previous": 8
+    },
+    "mode0_swap_full": {
+     "lemma": 25,
+     "missing": 8,
+     "new": {
+      "correct": 25,
+      "pairs": 0,
+      "per_polarity": [
+       12,
+       13
+      ],
+      "per_verb": [
+       0,
+       8,
+       2,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       3,
+       8
+      ],
+      "per_voice": [
+       13,
+       12
+      ]
+     },
+     "previous": 20
+    },
+    "mode0_swap_global": {
+     "lemma": 16,
+     "missing": 6,
+     "new": {
+      "correct": 16,
+      "pairs": 0,
+      "per_polarity": [
+       8,
+       8
+      ],
+      "per_verb": [
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       4,
+       0,
+       0
+      ],
+      "per_voice": [
+       8,
+       8
+      ]
+     },
+     "previous": 4
+    },
+    "mode0_swap_previous": {
+     "lemma": 45,
+     "missing": 6,
+     "new": {
+      "correct": 45,
+      "pairs": 0,
+      "per_polarity": [
+       22,
+       23
+      ],
+      "per_verb": [
+       0,
+       8,
+       6,
+       0,
+       0,
+       7,
+       3,
+       0,
+       8,
+       6,
+       3,
+       4
+      ],
+      "per_voice": [
+       26,
+       19
+      ]
+     },
+     "previous": 10
+    },
+    "mode0_swap_role": {
+     "lemma": 24,
+     "missing": 10,
+     "new": {
+      "correct": 24,
+      "pairs": 0,
+      "per_polarity": [
+       12,
+       12
+      ],
+      "per_verb": [
+       0,
+       8,
+       4,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       0,
+       8
+      ],
+      "per_voice": [
+       12,
+       12
+      ]
+     },
+     "previous": 16
+    },
+    "mode0_swap_specific": {
+     "lemma": 28,
+     "missing": 8,
+     "new": {
+      "correct": 28,
+      "pairs": 0,
+      "per_polarity": [
+       14,
+       14
+      ],
+      "per_verb": [
+       0,
+       8,
+       8,
+       0,
+       0,
+       0,
+       0,
+       0,
+       4,
+       4,
+       0,
+       4
+      ],
+      "per_voice": [
+       14,
+       14
+      ]
+     },
+     "previous": 16
+    },
+    "mode1_direct": {
+     "lemma": 20,
+     "missing": 10,
+     "new": {
+      "correct": 20,
+      "pairs": 0,
+      "per_polarity": [
+       10,
+       10
+      ],
+      "per_verb": [
+       0,
+       0,
+       0,
+       0,
+       4,
+       4,
+       0,
+       0,
+       8,
+       4,
+       0,
+       0
+      ],
+      "per_voice": [
+       10,
+       10
+      ]
+     },
+     "previous": 4
+    },
+    "mode1_full": {
+     "lemma": 30,
+     "missing": 19,
+     "new": {
+      "correct": 30,
+      "pairs": 1,
+      "per_polarity": [
+       15,
+       15
+      ],
+      "per_verb": [
+       0,
+       0,
+       0,
+       2,
+       4,
+       7,
+       0,
+       0,
+       4,
+       6,
+       3,
+       4
+      ],
+      "per_voice": [
+       16,
+       14
+      ]
+     },
+     "previous": 6
+    },
+    "mode1_global": {
+     "lemma": 24,
+     "missing": 10,
+     "new": {
+      "correct": 24,
+      "pairs": 0,
+      "per_polarity": [
+       12,
+       12
+      ],
+      "per_verb": [
+       0,
+       0,
+       0,
+       0,
+       8,
+       4,
+       0,
+       0,
+       8,
+       4,
+       0,
+       0
+      ],
+      "per_voice": [
+       12,
+       12
+      ]
+     },
+     "previous": 4
+    },
+    "mode1_previous": {
+     "lemma": 34,
+     "missing": 9,
+     "new": {
+      "correct": 34,
+      "pairs": 2,
+      "per_polarity": [
+       18,
+       16
+      ],
+      "per_verb": [
+       0,
+       6,
+       0,
+       0,
+       3,
+       8,
+       1,
+       0,
+       4,
+       10,
+       0,
+       2
+      ],
+      "per_voice": [
+       19,
+       15
+      ]
+     },
+     "previous": 10
+    },
+    "mode1_role": {
+     "lemma": 27,
+     "missing": 19,
+     "new": {
+      "correct": 27,
+      "pairs": 4,
+      "per_polarity": [
+       13,
+       14
+      ],
+      "per_verb": [
+       0,
+       0,
+       0,
+       0,
+       4,
+       4,
+       0,
+       0,
+       4,
+       8,
+       3,
+       4
+      ],
+      "per_voice": [
+       13,
+       14
+      ]
+     },
+     "previous": 4
+    },
+    "mode1_specific": {
+     "lemma": 32,
+     "missing": 14,
+     "new": {
+      "correct": 32,
+      "pairs": 0,
+      "per_polarity": [
+       16,
+       16
+      ],
+      "per_verb": [
+       0,
+       0,
+       0,
+       0,
+       8,
+       4,
+       0,
+       0,
+       8,
+       4,
+       0,
+       8
+      ],
+      "per_voice": [
+       16,
+       16
+      ]
+     },
+     "previous": 4
+    },
+    "mode1_swap_direct": {
+     "lemma": 24,
+     "missing": 10,
+     "new": {
+      "correct": 24,
+      "pairs": 0,
+      "per_polarity": [
+       12,
+       12
+      ],
+      "per_verb": [
+       0,
+       4,
+       0,
+       0,
+       0,
+       4,
+       4,
+       0,
+       0,
+       8,
+       0,
+       4
+      ],
+      "per_voice": [
+       12,
+       12
+      ]
+     },
+     "previous": 20
+    },
+    "mode1_swap_full": {
+     "lemma": 40,
+     "missing": 17,
+     "new": {
+      "correct": 40,
+      "pairs": 7,
+      "per_polarity": [
+       20,
+       20
+      ],
+      "per_verb": [
+       0,
+       8,
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       4,
+       9,
+       3,
+       8
+      ],
+      "per_voice": [
+       20,
+       20
+      ]
+     },
+     "previous": 12
+    },
+    "mode1_swap_global": {
+     "lemma": 8,
+     "missing": 10,
+     "new": {
+      "correct": 8,
+      "pairs": 0,
+      "per_polarity": [
+       4,
+       4
+      ],
+      "per_verb": [
+       0,
+       4,
+       0,
+       0,
+       0,
+       0,
+       4,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "per_voice": [
+       4,
+       4
+      ]
+     },
+     "previous": 12
+    },
+    "mode1_swap_previous": {
+     "lemma": 39,
+     "missing": 12,
+     "new": {
+      "correct": 39,
+      "pairs": 4,
+      "per_polarity": [
+       19,
+       20
+      ],
+      "per_verb": [
+       4,
+       12,
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       4,
+       6,
+       3,
+       2
+      ],
+      "per_voice": [
+       20,
+       19
+      ]
+     },
+     "previous": 12
+    },
+    "mode1_swap_role": {
+     "lemma": 24,
+     "missing": 19,
+     "new": {
+      "correct": 24,
+      "pairs": 0,
+      "per_polarity": [
+       12,
+       12
+      ],
+      "per_verb": [
+       0,
+       4,
+       0,
+       0,
+       0,
+       4,
+       0,
+       0,
+       4,
+       4,
+       0,
+       8
+      ],
+      "per_voice": [
+       12,
+       12
+      ]
+     },
+     "previous": 12
+    },
+    "mode1_swap_specific": {
+     "lemma": 32,
+     "missing": 14,
+     "new": {
+      "correct": 32,
+      "pairs": 4,
+      "per_polarity": [
+       16,
+       16
+      ],
+      "per_verb": [
+       4,
+       4,
+       0,
+       0,
+       0,
+       8,
+       0,
+       0,
+       0,
+       12,
+       0,
+       4
+      ],
+      "per_voice": [
+       16,
+       16
+      ]
+     },
+     "previous": 12
+    }
+   },
+   "keys": [
+    "break",
+    "lift",
+    "plant",
+    "beat",
+    "sign",
+    "cut",
+    "catch",
+    "hold",
+    "ring",
+    "issue",
+    "cast",
+    "strike"
+   ],
+   "language": {
+    "delta_ci": [
+     0.015625,
+     0.2604166666666667
+    ],
+    "loss": 1,
+    "tie": 5,
+    "win": 6
+   },
+   "sense": {
+    "mode0_flank": {
+     "correct": 46,
+     "pairs": 0,
+     "per_polarity": [
+      21,
+      25
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      5,
+      8,
+      3,
+      1,
+      7,
+      0,
+      6,
+      0,
+      0
+     ],
+     "per_voice": [
+      26,
+      20
+     ]
+    },
+    "mode0_full": {
+     "correct": 90,
+     "pairs": 16,
+     "per_polarity": [
+      45,
+      45
+     ],
+     "per_verb": [
+      4,
+      8,
+      16,
+      12,
+      4,
+      8,
+      8,
+      8,
+      0,
+      12,
+      2,
+      8
+     ],
+     "per_voice": [
+      44,
+      46
+     ]
+    },
+    "mode0_gloss": {
+     "correct": 87,
+     "pairs": 12,
+     "per_polarity": [
+      43,
+      44
+     ],
+     "per_verb": [
+      4,
+      4,
+      12,
+      12,
+      4,
+      8,
+      8,
+      8,
+      4,
+      12,
+      3,
+      8
+     ],
+     "per_voice": [
+      43,
+      44
+     ]
+    },
+    "mode0_old": {
+     "correct": 42,
+     "pairs": 0,
+     "per_polarity": [
+      18,
+      24
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      4,
+      7,
+      1,
+      1,
+      6,
+      0,
+      7,
+      0,
+      0
+     ],
+     "per_voice": [
+      22,
+      20
+     ]
+    },
+    "mode0_previous": {
+     "correct": 47,
+     "pairs": 0,
+     "per_polarity": [
+      21,
+      26
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      5,
+      8,
+      3,
+      1,
+      7,
+      0,
+      7,
+      0,
+      0
+     ],
+     "per_voice": [
+      26,
+      21
+     ]
+    },
+    "mode0_role": {
+     "correct": 87,
+     "pairs": 16,
+     "per_polarity": [
+      43,
+      44
+     ],
+     "per_verb": [
+      4,
+      8,
+      16,
+      12,
+      4,
+      8,
+      8,
+      8,
+      0,
+      12,
+      3,
+      4
+     ],
+     "per_voice": [
+      43,
+      44
+     ]
+    },
+    "mode0_split": {
+     "correct": 56,
+     "pairs": 12,
+     "per_polarity": [
+      28,
+      28
+     ],
+     "per_verb": [
+      4,
+      0,
+      16,
+      12,
+      4,
+      0,
+      4,
+      8,
+      0,
+      4,
+      0,
+      4
+     ],
+     "per_voice": [
+      28,
+      28
+     ]
+    },
+    "mode0_swap_flank": {
+     "correct": 46,
+     "pairs": 0,
+     "per_polarity": [
+      21,
+      25
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      5,
+      8,
+      3,
+      1,
+      7,
+      0,
+      6,
+      0,
+      0
+     ],
+     "per_voice": [
+      26,
+      20
+     ]
+    },
+    "mode0_swap_full": {
+     "correct": 8,
+     "pairs": 0,
+     "per_polarity": [
+      4,
+      4
+     ],
+     "per_verb": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      4
+     ],
+     "per_voice": [
+      4,
+      4
+     ]
+    },
+    "mode0_swap_gloss": {
+     "correct": 4,
+     "pairs": 0,
+     "per_polarity": [
+      2,
+      2
+     ],
+     "per_verb": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+     ],
+     "per_voice": [
+      2,
+      2
+     ]
+    },
+    "mode0_swap_old": {
+     "correct": 42,
+     "pairs": 0,
+     "per_polarity": [
+      18,
+      24
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      4,
+      7,
+      1,
+      1,
+      6,
+      0,
+      7,
+      0,
+      0
+     ],
+     "per_voice": [
+      22,
+      20
+     ]
+    },
+    "mode0_swap_previous": {
+     "correct": 47,
+     "pairs": 0,
+     "per_polarity": [
+      21,
+      26
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      5,
+      8,
+      3,
+      1,
+      7,
+      0,
+      7,
+      0,
+      0
+     ],
+     "per_voice": [
+      26,
+      21
+     ]
+    },
+    "mode0_swap_role": {
+     "correct": 4,
+     "pairs": 0,
+     "per_polarity": [
+      2,
+      2
+     ],
+     "per_verb": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+     ],
+     "per_voice": [
+      2,
+      2
+     ]
+    },
+    "mode0_swap_split": {
+     "correct": 4,
+     "pairs": 0,
+     "per_polarity": [
+      2,
+      2
+     ],
+     "per_verb": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+     ],
+     "per_voice": [
+      2,
+      2
+     ]
+    },
+    "mode1_flank": {
+     "correct": 46,
+     "pairs": 0,
+     "per_polarity": [
+      21,
+      25
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      5,
+      8,
+      3,
+      1,
+      7,
+      0,
+      6,
+      0,
+      0
+     ],
+     "per_voice": [
+      26,
+      20
+     ]
+    },
+    "mode1_full": {
+     "correct": 29,
+     "pairs": 4,
+     "per_polarity": [
+      15,
+      14
+     ],
+     "per_verb": [
+      0,
+      4,
+      4,
+      2,
+      0,
+      0,
+      0,
+      4,
+      0,
+      12,
+      3,
+      0
+     ],
+     "per_voice": [
+      15,
+      14
+     ]
+    },
+    "mode1_gloss": {
+     "correct": 15,
+     "pairs": 0,
+     "per_polarity": [
+      7,
+      8
+     ],
+     "per_verb": [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      3,
+      0
+     ],
+     "per_voice": [
+      7,
+      8
+     ]
+    },
+    "mode1_old": {
+     "correct": 42,
+     "pairs": 0,
+     "per_polarity": [
+      18,
+      24
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      4,
+      7,
+      1,
+      1,
+      6,
+      0,
+      7,
+      0,
+      0
+     ],
+     "per_voice": [
+      22,
+      20
+     ]
+    },
+    "mode1_previous": {
+     "correct": 47,
+     "pairs": 0,
+     "per_polarity": [
+      21,
+      26
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      5,
+      8,
+      3,
+      1,
+      7,
+      0,
+      7,
+      0,
+      0
+     ],
+     "per_voice": [
+      26,
+      21
+     ]
+    },
+    "mode1_role": {
+     "correct": 15,
+     "pairs": 4,
+     "per_polarity": [
+      7,
+      8
+     ],
+     "per_verb": [
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      8,
+      3,
+      0
+     ],
+     "per_voice": [
+      7,
+      8
+     ]
+    },
+    "mode1_split": {
+     "correct": 15,
+     "pairs": 4,
+     "per_polarity": [
+      7,
+      8
+     ],
+     "per_verb": [
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      8,
+      3,
+      0
+     ],
+     "per_voice": [
+      7,
+      8
+     ]
+    },
+    "mode1_swap_flank": {
+     "correct": 46,
+     "pairs": 0,
+     "per_polarity": [
+      21,
+      25
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      5,
+      8,
+      3,
+      1,
+      7,
+      0,
+      6,
+      0,
+      0
+     ],
+     "per_voice": [
+      26,
+      20
+     ]
+    },
+    "mode1_swap_full": {
+     "correct": 30,
+     "pairs": 0,
+     "per_polarity": [
+      14,
+      16
+     ],
+     "per_verb": [
+      0,
+      0,
+      4,
+      0,
+      4,
+      4,
+      0,
+      3,
+      6,
+      4,
+      3,
+      2
+     ],
+     "per_voice": [
+      16,
+      14
+     ]
+    },
+    "mode1_swap_gloss": {
+     "correct": 12,
+     "pairs": 0,
+     "per_polarity": [
+      6,
+      6
+     ],
+     "per_verb": [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      4,
+      0,
+      0
+     ],
+     "per_voice": [
+      6,
+      6
+     ]
+    },
+    "mode1_swap_old": {
+     "correct": 42,
+     "pairs": 0,
+     "per_polarity": [
+      18,
+      24
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      4,
+      7,
+      1,
+      1,
+      6,
+      0,
+      7,
+      0,
+      0
+     ],
+     "per_voice": [
+      22,
+      20
+     ]
+    },
+    "mode1_swap_previous": {
+     "correct": 47,
+     "pairs": 0,
+     "per_polarity": [
+      21,
+      26
+     ],
+     "per_verb": [
+      0,
+      8,
+      8,
+      5,
+      8,
+      3,
+      1,
+      7,
+      0,
+      7,
+      0,
+      0
+     ],
+     "per_voice": [
+      26,
+      21
+     ]
+    },
+    "mode1_swap_role": {
+     "correct": 8,
+     "pairs": 0,
+     "per_polarity": [
+      4,
+      4
+     ],
+     "per_verb": [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0
+     ],
+     "per_voice": [
+      4,
+      4
+     ]
+    },
+    "mode1_swap_split": {
+     "correct": 12,
+     "pairs": 0,
+     "per_polarity": [
+      6,
+      6
+     ],
+     "per_verb": [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      4
+     ],
+     "per_voice": [
+      6,
+      6
+     ]
+    }
+   }
+  },
+  "fit": {
+   "entries": 12076,
+   "positive": 3320,
+   "roles": 9022,
+   "rows": 122822,
+   "seeds": 8571,
+   "total_weight": 390554.28125
+  },
+  "natural": {
+   "gate_names": [
+    "old",
+    "both",
+    "licensed",
+    "licensed_right",
+    "licensed_null",
+    "local",
+    "local_right",
+    "local_null"
+   ],
+   "gated": {
+    "all": {
+     "docs": {
+      "ci": [
+       -0.0022063922675696714,
+       0.0013853828614979146
+      ],
+      "drops": 23,
+      "groups": 66,
+      "wins": 27
+     },
+     "drop": 89,
+     "gain": 83,
+     "hits": [
+      7350,
+      7215,
+      7344,
+      7342,
+      7342,
+      7347,
+      7346,
+      7342
+     ],
+     "n": 15415
+    },
+    "disjoint": {
+     "docs": {
+      "ci": [
+       -0.025791681461235477,
+       0.0
+      ],
+      "drops": 3,
+      "groups": 62,
+      "wins": 0
+     },
+     "drop": 4,
+     "gain": 0,
+     "hits": [
+      156,
+      133,
+      152,
+      152,
+      154,
+      153,
+      153,
+      155
+     ],
+     "n": 349
+    },
+    "other": {
+     "docs": {
+      "ci": [
+       -0.002973753360707879,
+       0.0018757826645756227
+      ],
+      "drops": 23,
+      "groups": 66,
+      "wins": 27
+     },
+     "drop": 89,
+     "gain": 83,
+     "hits": [
+      6625,
+      6585,
+      6619,
+      6617,
+      6617,
+      6622,
+      6621,
+      6617
+     ],
+     "n": 11396
+    },
+    "touched": {
+     "docs": {
+      "ci": [
+       -0.012520110210012071,
+       0.007820547824619122
+      ],
+      "drops": 23,
+      "groups": 66,
+      "wins": 27
+     },
+     "drop": 89,
+     "gain": 83,
+     "hits": [
+      1302,
+      1296,
+      1296,
+      1294,
+      1294,
+      1299,
+      1298,
+      1294
+     ],
+     "n": 2742
+    }
+   },
+   "methods": [
+    "base",
+    "right",
+    "both",
+    "none",
+    "permuted",
+    "fixed",
+    "large"
+   ],
+   "natural": {
+    "all": {
+     "by_doc": {
+      "ci": [
+       -0.01405320671238173,
+       -0.003677446010870517
+      ],
+      "drops": 39,
+      "groups": 66,
+      "wins": 20
+     },
+     "by_root": {
+      "ci": [
+       -0.017089937601471566,
+       0.00042115061254543063
+      ],
+      "drops": 146,
+      "groups": 1535,
+      "wins": 127
+     },
+     "correct": [
+      7350,
+      7264,
+      7215,
+      7309,
+      7146,
+      6363,
+      5847
+     ],
+     "gains": 359,
+     "lost": 494,
+     "n": 15415
+    },
+    "be": {
+     "by_doc": {
+      "ci": [
+       -0.04801076448556714,
+       -0.019560877869274573
+      ],
+      "drops": 42,
+      "groups": 66,
+      "wins": 13
+     },
+     "by_root": {
+      "ci": [
+       -0.03381986472054112,
+       -0.03381986472054112
+      ],
+      "drops": 1,
+      "groups": 1,
+      "wins": 0
+     },
+     "correct": [
+      725,
+      667,
+      630,
+      720,
+      585,
+      585,
+      571
+     ],
+     "gains": 96,
+     "lost": 191,
+     "n": 2809
+    },
+    "multi": {
+     "by_doc": {
+      "ci": [
+       -0.015729299940534916,
+       -0.004139993461974024
+      ],
+      "drops": 39,
+      "groups": 66,
+      "wins": 20
+     },
+     "by_root": {
+      "ci": [
+       -0.01845886151043495,
+       0.0003880982328261761
+      ],
+      "drops": 146,
+      "groups": 1225,
+      "wins": 127
+     },
+     "correct": [
+      6886,
+      6800,
+      6751,
+      6845,
+      6682,
+      5899,
+      5383
+     ],
+     "gains": 359,
+     "lost": 494,
+     "n": 13693
+    },
+    "no_overlap": {
+     "by_doc": {
+      "ci": [
+       -0.10278186274509803,
+       -0.030862900715841884
+      ],
+      "drops": 17,
+      "groups": 62,
+      "wins": 3
+     },
+     "by_root": {
+      "ci": [
+       -0.08638913197640206,
+       0.007195547909498493
+      ],
+      "drops": 5,
+      "groups": 98,
+      "wins": 2
+     },
+     "correct": [
+      156,
+      132,
+      133,
+      151,
+      133,
+      126,
+      122
+     ],
+     "gains": 7,
+     "lost": 30,
+     "n": 349
+    },
+    "noun_right": {
+     "by_doc": {
+      "ci": [
+       -0.017632133960872716,
+       -0.002403012692444168
+      ],
+      "drops": 33,
+      "groups": 66,
+      "wins": 26
+     },
+     "by_root": {
+      "ci": [
+       -0.02161829925370108,
+       0.002399600918426431
+      ],
+      "drops": 126,
+      "groups": 1283,
+      "wins": 110
+     },
+     "correct": [
+      4133,
+      4058,
+      4047,
+      4112,
+      4019,
+      3146,
+      2630
+     ],
+     "gains": 279,
+     "lost": 365,
+     "n": 8631
+    },
+    "other": {
+     "by_doc": {
+      "ci": [
+       -0.008840880256949303,
+       0.0015520051088736785
+      ],
+      "drops": 34,
+      "groups": 66,
+      "wins": 28
+     },
+     "by_root": {
+      "ci": [
+       -0.008726984410338806,
+       0.001398488734743565
+      ],
+      "drops": 145,
+      "groups": 1462,
+      "wins": 127
+     },
+     "correct": [
+      6625,
+      6597,
+      6585,
+      6589,
+      6561,
+      5778,
+      5276
+     ],
+     "gains": 263,
+     "lost": 303,
+     "n": 11396
+    },
+    "other_disjoint": {
+     "by_doc": {
+      "ci": [
+       -0.0750046992481203,
+       0.007246376811594203
+      ],
+      "drops": 4,
+      "groups": 47,
+      "wins": 1
+     },
+     "by_root": {
+      "ci": [
+       -0.08403361344537816,
+       0.01639682969787293
+      ],
+      "drops": 4,
+      "groups": 97,
+      "wins": 2
+     },
+     "correct": [
+      75,
+      69,
+      71,
+      74,
+      73,
+      64,
+      61
+     ],
+     "gains": 2,
+     "lost": 6,
+     "n": 133
+    }
+   },
+   "weights": [
+    1.784225300180752,
+    -0.04402545955121041,
+    1.0316125828854368,
+    0.032526287035159036
+   ]
+  },
+  "profiles": {
+   "aligned": 9022,
+   "ambiguous": 1390,
+   "arcs": 150105,
+   "blocked_clauses": 2538,
+   "entries": 13176,
+   "held": 116,
+   "mass": 1661737,
+   "sense_types": 9022,
+   "unique": [
+    17697,
+    17288,
+    16335,
+    23698
+   ],
+   "uses": [
+    17980,
+    17600,
+    18058,
+    30219
+   ],
+   "verb_types": 3926
+  },
+  "restore": {
+   "original": {
+    "day": [
+     320,
+     180
+    ],
+    "patient": [
+     320,
+     180
+    ],
+    "remove": [
+     320,
+     192
+    ],
+    "source_predicate": [
+     320,
+     180
+    ],
+    "toggle": [
+     320,
+     176
+    ],
+    "voice": [
+     320,
+     176
+    ]
+   },
+   "updated": {
+    "day": [
+     320,
+     192
+    ],
+    "patient": [
+     320,
+     192
+    ],
+    "remove": [
+     320,
+     192
+    ],
+    "source_predicate": [
+     320,
+     192
+    ],
+    "toggle": [
+     320,
+     192
+    ],
+    "voice": [
+     320,
+     192
+    ]
+   }
+  },
+  "sets": {
+   "permuted": {
+    "alternatives": 11280,
+    "entries": 10996,
+    "rows": 508,
+    "width": [
+     5,
+     49
+    ]
+   },
+   "trained": {
+    "alternatives": 11280,
+    "entries": 10996,
+    "rows": 508,
+    "width": [
+     5,
+     49
+    ]
+   }
+  },
+  "transfer": {
+   "amount": {
+    "abstain": 14,
+    "plural": 72,
+    "roots": [
+     12,
+     24,
+     22,
+     24,
+     24
+    ],
+    "success": 106
+   },
+   "before_new": {
+    "abstain": 20,
+    "plural": 68,
+    "roots": [
+     12,
+     18,
+     22,
+     24,
+     24
+    ],
+    "success": 100
+   },
+   "before_old": {
+    "abstain": 32,
+    "plural": 60,
+    "roots": [
+     12,
+     18,
+     10,
+     24,
+     24
+    ],
+    "success": 88
+   },
+   "packet_new": {
+    "abstain": 14,
+    "plural": 72,
+    "roots": [
+     12,
+     24,
+     22,
+     24,
+     24
+    ],
+    "success": 106
+   },
+   "packet_old": {
+    "abstain": 26,
+    "plural": 60,
+    "roots": [
+     12,
+     18,
+     10,
+     24,
+     24
+    ],
+    "success": 88
+   },
+   "time": {
+    "abstain": 14,
+    "plural": 72,
+    "roots": [
+     12,
+     24,
+     22,
+     24,
+     24
+    ],
+    "success": 106
+   },
+   "toggle": {
+    "abstain": 14,
+    "plural": 72,
+    "roots": [
+     12,
+     24,
+     22,
+     24,
+     24
+    ],
+    "success": 106
+   },
+   "voice": {
+    "abstain": 14,
+    "plural": 72,
+    "roots": [
+     12,
+     24,
+     22,
+     24,
+     24
+    ],
+    "success": 106
+   }
+  },
+  "transfer_verbs": [
+   "spread",
+   "shut",
+   "spring",
+   "split",
+   "hit"
+  ]
+ },
+ "verification": {
+  "actor_intervention": {
+   "replace0": 252,
+   "replace0_neg": 252,
+   "replace0_no_verb": 252,
+   "replace0_voice": 252,
+   "replace1": 252,
+   "validity_only": 252
+  },
+  "collision": {
+   "C": 144,
+   "P": 144,
+   "full_packet": 144,
+   "g": 132,
+   "p": 144,
+   "pw": 144,
+   "res": 144
+  },
+  "frozen": {
+   "1810": {
+    "gain": 14,
+    "kept": 106
+   },
+   "1817": {
+    "gain": 12,
+    "kept": 252
+   }
+  },
+  "intervened": 252,
+  "lexical": {
+   "aligned": 131,
+   "compatible": 131,
+   "off_in_old": 143,
+   "old_compatibility_gap": 1,
+   "picked_nonmatching_when_right": 7,
+   "scores": {
+    "empty": {
+     "english": 0,
+     "joint": 0,
+     "pairs": 0,
+     "previous": 0,
+     "previous_silent": 320,
+     "silent": 192
+    },
+    "locked": {
+     "english": 70,
+     "joint": 58,
+     "pairs": 4,
+     "previous": 41,
+     "previous_silent": 128,
+     "silent": 54
+    },
+    "old": {
+     "english": 80,
+     "joint": 56,
+     "pairs": 4,
+     "previous": 52,
+     "previous_silent": 2,
+     "silent": 8
+    },
+    "swap": {
+     "english": 12,
+     "joint": 8,
+     "pairs": 0,
+     "previous": 9,
+     "previous_silent": 128,
+     "silent": 57
+    }
+   },
+   "valid": 188
+  },
+  "overlap": 1,
+  "tests": {
+   "1811": {
+    "events": 120,
+    "other": 0,
+    "report": {
+     "actor": {
+      "changed": 5,
+      "correct": 5
+     },
+     "amount": {
+      "changed": {
+       "hit": 80,
+       "n": 80,
+       "silent": 0
+      },
+      "false_accept": 0,
+      "hit": 120,
+      "known": {
+       "hit": 120,
+       "n": 120,
+       "silent": 0
+      },
+      "n": 120,
+      "other": {
+       "hit": 0,
+       "n": 0,
+       "silent": 0
+      },
+      "silent": 0
+     },
+     "before": {
+      "false_accept": 0,
+      "hit": 106,
+      "known": {
+       "hit": 106,
+       "n": 120,
+       "silent": 14
+      },
+      "n": 120,
+      "other": {
+       "hit": 0,
+       "n": 0,
+       "silent": 0
+      },
+      "silent": 14
+     },
+     "erase3": 120,
+     "erase5": 120,
+     "erase6": 120,
+     "intact": {
+      "by_root": {
+       "hit": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "shut": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "split": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "spread": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "spring": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       }
+      },
+      "false_accept": 0,
+      "hit": 120,
+      "known": {
+       "hit": 120,
+       "n": 120,
+       "silent": 0
+      },
+      "n": 120,
+      "other": {
+       "hit": 0,
+       "n": 0,
+       "silent": 0
+      },
+      "silent": 0
+     },
+     "time": {
+      "false_accept": 0,
+      "hit": 120,
+      "known": {
+       "hit": 120,
+       "n": 120,
+       "silent": 0
+      },
+      "n": 120,
+      "other": {
+       "hit": 0,
+       "n": 0,
+       "silent": 0
+      },
+      "silent": 0
+     },
+     "toggle": {
+      "false_accept": 0,
+      "hit": 120,
+      "known": {
+       "hit": 120,
+       "n": 120,
+       "silent": 0
+      },
+      "n": 120,
+      "other": {
+       "hit": 0,
+       "n": 0,
+       "silent": 0
+      },
+      "silent": 0
+     },
+     "voice": {
+      "false_accept": 0,
+      "hit": 120,
+      "known": {
+       "hit": 120,
+       "n": 120,
+       "silent": 0
+      },
+      "n": 120,
+      "other": {
+       "hit": 0,
+       "n": 0,
+       "silent": 0
+      },
+      "silent": 0
+     }
+    }
+   },
+   "1816": {
+    "events": 288,
+    "other": 96,
+    "report": {
+     "actor": {
+      "changed": 150,
+      "correct": 117
+     },
+     "amount": {
+      "changed": {
+       "hit": 136,
+       "n": 192,
+       "silent": 48
+      },
+      "false_accept": 0,
+      "hit": 204,
+      "known": {
+       "hit": 204,
+       "n": 264,
+       "silent": 48
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 72
+     },
+     "before": {
+      "false_accept": 0,
+      "hit": 200,
+      "known": {
+       "hit": 200,
+       "n": 264,
+       "silent": 52
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 76
+     },
+     "erase3": 384,
+     "erase5": 384,
+     "erase6": 384,
+     "intact": {
+      "by_root": {
+       "burst": {
+        "hit": 6,
+        "n": 24,
+        "silent": 6
+       },
+       "cut": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "hit": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "hurt": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "set": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "shut": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "sing": {
+        "hit": 6,
+        "n": 24,
+        "silent": 18
+       },
+       "sink": {
+        "hit": 6,
+        "n": 24,
+        "silent": 18
+       },
+       "split": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "spread": {
+        "hit": 0,
+        "n": 24,
+        "silent": 24
+       },
+       "spring": {
+        "hit": 18,
+        "n": 24,
+        "silent": 6
+       },
+       "swing": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       }
+      },
+      "false_accept": 0,
+      "hit": 204,
+      "known": {
+       "hit": 204,
+       "n": 264,
+       "silent": 48
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 72
+     },
+     "time": {
+      "false_accept": 0,
+      "hit": 204,
+      "known": {
+       "hit": 204,
+       "n": 264,
+       "silent": 48
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 72
+     },
+     "toggle": {
+      "false_accept": 0,
+      "hit": 204,
+      "known": {
+       "hit": 204,
+       "n": 264,
+       "silent": 48
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 72
+     },
+     "voice": {
+      "false_accept": 0,
+      "hit": 210,
+      "known": {
+       "hit": 210,
+       "n": 264,
+       "silent": 48
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 72
+     }
+    }
+   },
+   "1818": {
+    "events": 288,
+    "other": 96,
+    "report": {
+     "actor": {
+      "changed": 165,
+      "correct": 165
+     },
+     "amount": {
+      "changed": {
+       "hit": 176,
+       "n": 192,
+       "silent": 16
+      },
+      "false_accept": 0,
+      "hit": 264,
+      "known": {
+       "hit": 264,
+       "n": 264,
+       "silent": 0
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 24
+     },
+     "before": {
+      "false_accept": 0,
+      "hit": 252,
+      "known": {
+       "hit": 252,
+       "n": 264,
+       "silent": 12
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 36
+     },
+     "erase3": 384,
+     "erase5": 384,
+     "erase6": 384,
+     "intact": {
+      "by_root": {
+       "burst": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "cut": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "hit": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "hurt": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "set": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "shut": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "sing": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "sink": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "split": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "spread": {
+        "hit": 0,
+        "n": 24,
+        "silent": 24
+       },
+       "spring": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       },
+       "swing": {
+        "hit": 24,
+        "n": 24,
+        "silent": 0
+       }
+      },
+      "false_accept": 0,
+      "hit": 264,
+      "known": {
+       "hit": 264,
+       "n": 264,
+       "silent": 0
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 24
+     },
+     "reader_only": {
+      "false_accept": 0,
+      "hit": 216,
+      "known": {
+       "hit": 216,
+       "n": 264,
+       "silent": 36
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 60
+     },
+     "time": {
+      "false_accept": 0,
+      "hit": 264,
+      "known": {
+       "hit": 264,
+       "n": 264,
+       "silent": 0
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 24
+     },
+     "toggle": {
+      "false_accept": 0,
+      "hit": 264,
+      "known": {
+       "hit": 264,
+       "n": 264,
+       "silent": 0
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 24
+     },
+     "voice": {
+      "false_accept": 0,
+      "hit": 264,
+      "known": {
+       "hit": 264,
+       "n": 264,
+       "silent": 0
+      },
+      "n": 288,
+      "other": {
+       "hit": 0,
+       "n": 24,
+       "silent": 24
+      },
+      "silent": 24
+     }
+    }
+   },
+   "1826": {
+    "events": 576,
+    "other": 174,
+    "report": {
+     "actor": {
+      "changed": 51,
+      "correct": 51
+     },
+     "amount": {
+      "changed": {
+       "hit": 192,
+       "n": 384,
+       "silent": 192
+      },
+      "false_accept": 0,
+      "hit": 288,
+      "known": {
+       "hit": 288,
+       "n": 288,
+       "silent": 0
+      },
+      "n": 576,
+      "other": {
+       "hit": 0,
+       "n": 288,
+       "silent": 288
+      },
+      "silent": 288
+     },
+     "before": {
+      "false_accept": 0,
+      "hit": 276,
+      "known": {
+       "hit": 276,
+       "n": 288,
+       "silent": 12
+      },
+      "n": 576,
+      "other": {
+       "hit": 0,
+       "n": 288,
+       "silent": 288
+      },
+      "silent": 300
+     },
+     "erase3": 750,
+     "erase5": 750,
+     "erase6": 750,
+     "intact": {
+      "by_root": {
+       "burst": {
+        "hit": 48,
+        "n": 96,
+        "silent": 48
+       },
+       "drink": {
+        "hit": 48,
+        "n": 96,
+        "silent": 48
+       },
+       "sing": {
+        "hit": 48,
+        "n": 96,
+        "silent": 48
+       },
+       "sink": {
+        "hit": 48,
+        "n": 96,
+        "silent": 48
+       },
+       "spread": {
+        "hit": 48,
+        "n": 96,
+        "silent": 48
+       },
+       "spring": {
+        "hit": 48,
+        "n": 96,
+        "silent": 48
+       }
+      },
+      "false_accept": 0,
+      "hit": 288,
+      "known": {
+       "hit": 288,
+       "n": 288,
+       "silent": 0
+      },
+      "n": 576,
+      "other": {
+       "hit": 0,
+       "n": 288,
+       "silent": 288
+      },
+      "silent": 288
+     },
+     "original": {
+      "false_accept": 0,
+      "hit": 144,
+      "known": {
+       "hit": 144,
+       "n": 288,
+       "silent": 120
+      },
+      "n": 576,
+      "other": {
+       "hit": 0,
+       "n": 288,
+       "silent": 288
+      },
+      "silent": 408
+     },
+     "reader_only": {
+      "false_accept": 0,
+      "hit": 156,
+      "known": {
+       "hit": 156,
+       "n": 288,
+       "silent": 108
+      },
+      "n": 576,
+      "other": {
+       "hit": 0,
+       "n": 288,
+       "silent": 288
+      },
+      "silent": 396
+     },
+     "time": {
+      "false_accept": 0,
+      "hit": 288,
+      "known": {
+       "hit": 288,
+       "n": 288,
+       "silent": 0
+      },
+      "n": 576,
+      "other": {
+       "hit": 0,
+       "n": 288,
+       "silent": 288
+      },
+      "silent": 288
+     },
+     "toggle": {
+      "false_accept": 0,
+      "hit": 288,
+      "known": {
+       "hit": 288,
+       "n": 288,
+       "silent": 0
+      },
+      "n": 576,
+      "other": {
+       "hit": 0,
+       "n": 288,
+       "silent": 288
+      },
+      "silent": 288
+     },
+     "voice": {
+      "false_accept": 0,
+      "hit": 288,
+      "known": {
+       "hit": 288,
+       "n": 288,
+       "silent": 0
+      },
+      "n": 576,
+      "other": {
+       "hit": 0,
+       "n": 288,
+       "silent": 288
+      },
+      "silent": 288
+     }
+    }
+   }
+  }
+ }
+}
